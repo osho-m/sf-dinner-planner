@@ -1,0 +1,989 @@
+{
+ "request": {
+  "neighborhood": "Financial District",
+  "party_size": 2,
+  "cuisines": [],
+  "dietary": [
+   "kosher"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "12:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "kosher"
+  ],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Financial District",
+   "Chinatown",
+   "North Beach",
+   "Union Square",
+   "Nob Hill"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n621818322",
+    "name": "Akiko's Sushi Bar",
+    "website": "https://akikossushibar.com/",
+    "phone": "+1 415-989-8218",
+    "address": "542 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "sushi"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours '11:00-14:45,16:15-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-03"
+     },
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "kosher options: no kosher information; web check found nothing"
+   ],
+   "call_script": "Call Akiko's Sushi Bar at +1 415-989-8218: Do you have kosher options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n383502127",
+    "name": "Cafe Mason",
+    "website": "https://www.masondiner.com/",
+    "phone": "+1 415-544-0320",
+    "address": "320 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "international",
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours '06:00-14:30'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-26"
+     },
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "kosher options: no kosher information; web check found nothing"
+   ],
+   "call_script": "Call Cafe Mason at +1 415-544-0320: Do you have kosher options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n383507544",
+    "name": "Pinecrest Diner",
+    "website": "https://pinecrestdiner.com/",
+    "phone": "+1 415-885-6407",
+    "address": "401 Geary Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Mo-Su,PH 00:00+'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     },
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "kosher options: no kosher information; web check found nothing"
+   ],
+   "call_script": "Call Pinecrest Diner at +1 415-885-6407: Do you have kosher options for one of us? What on the menu works?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "Straight answer: I couldn't confirm a place near Financial District that serves kosher for 2 on Fri Dec 11 at 12:00 PM. These are the closest options worth a call.\nStart with Akiko's Sushi Bar (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Cafe Mason (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Pinecrest Diner (Union Square): nearby in Union Square; open at that time per listed hours.\nFor Akiko's Sushi Bar I couldn't confirm kosher options. Call +1 415-989-8218 before you go.\nFor Cafe Mason I couldn't confirm kosher options. Call +1 415-544-0320 before you go.\nFor Pinecrest Diner I couldn't confirm kosher options. Call +1 415-885-6407 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Akiko's Sushi Bar: diet:kosher: unknown (no kosher information)",
+  "Cafe Mason: diet:kosher: unknown (no kosher information)",
+  "Pinecrest Diner: diet:kosher: unknown (no kosher information)",
+  "Cotogna: diet:kosher: unknown (no kosher information)",
+  "Cotogna: hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown))",
+  "no place in my data near Financial District is confirmed for kosher"
+ ],
+ "trace": [
+  {
+   "id": "afd7df24",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Financial District",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [
+     "kosher"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "12:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 5.5
+  },
+  {
+   "id": "e8c06e82",
+   "parent": "afd7df24",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Financial District",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [
+     "kosher"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "12:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "kosher"
+    ],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Financial District",
+     "Chinatown",
+     "North Beach",
+     "Union Square",
+     "Nob Hill"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "a4e16c95",
+   "parent": "afd7df24",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Financial District",
+     "Chinatown",
+     "North Beach",
+     "Union Square",
+     "Nob Hill"
+    ],
+    "diets": [
+     "kosher"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 50,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not kosher"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "why": [
+       "listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Ryoko's",
+      "why": [
+       "listed hours 'Mo-Sa 18:00-23:30; Su 18:00-22:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "ABSteak",
+      "why": [
+       "listed hours 'Tu-Th 17:30-20:30; Fr,Sa 17:00-21:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Bouche",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Monte's Bar",
+      "why": [
+       "listed hours 'Mo-Su 16:00-22:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Akiko's Sushi Bar",
+      2.5
+     ],
+     [
+      "Cafe Mason",
+      2.5
+     ],
+     [
+      "Pinecrest Diner",
+      2.5
+     ],
+     [
+      "Cotogna",
+      2.0
+     ],
+     [
+      "Epic Steak",
+      2.0
+     ],
+     [
+      "Henry's Hunan",
+      2.0
+     ],
+     [
+      "Kokkari Estiatorio",
+      2.0
+     ],
+     [
+      "Per Diem",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 1.5
+  },
+  {
+   "id": "785b7dc4",
+   "parent": "afd7df24",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.0,
+   "input": {
+    "candidates": [
+     "Akiko's Sushi Bar",
+     "Cafe Mason",
+     "Pinecrest Diner",
+     "Cotogna",
+     "Epic Steak",
+     "Henry's Hunan",
+     "Kokkari Estiatorio",
+     "Per Diem"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Akiko's Sushi Bar": [
+      "diet:kosher: unknown (no kosher information)"
+     ],
+     "Cafe Mason": [
+      "diet:kosher: unknown (no kosher information)"
+     ],
+     "Pinecrest Diner": [
+      "diet:kosher: unknown (no kosher information)"
+     ],
+     "Cotogna": [
+      "diet:kosher: unknown (no kosher information)",
+      "hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown))"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d060cbc6",
+   "parent": "afd7df24",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.0,
+   "input": {
+    "restaurant": "Akiko's Sushi Bar",
+    "need": [
+     "diet:kosher"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bb44128b",
+   "parent": "d060cbc6",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.0,
+   "input": {
+    "query": "\"Akiko's Sushi Bar\" San Francisco kosher"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f8c4ab91",
+   "parent": "d060cbc6",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.1,
+   "input": {
+    "url": "https://akikossushibar.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c8890ca9",
+   "parent": "afd7df24",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.1,
+   "input": {
+    "restaurant": "Cafe Mason",
+    "need": [
+     "diet:kosher"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "372d1209",
+   "parent": "c8890ca9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.2,
+   "input": {
+    "query": "\"Cafe Mason\" San Francisco kosher"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7541dad3",
+   "parent": "c8890ca9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.2,
+   "input": {
+    "url": "https://www.masondiner.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d61dd46e",
+   "parent": "afd7df24",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.2,
+   "input": {
+    "restaurant": "Pinecrest Diner",
+    "need": [
+     "diet:kosher"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5f9bf8ef",
+   "parent": "d61dd46e",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.2,
+   "input": {
+    "query": "\"Pinecrest Diner\" San Francisco kosher"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "6eb99e98",
+   "parent": "d61dd46e",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.3,
+   "input": {
+    "url": "https://pinecrestdiner.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fc23addc",
+   "parent": "afd7df24",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.3,
+   "input": {
+    "restaurant": "Cotogna",
+    "need": [
+     "diet:kosher",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "ef582cfd",
+   "parent": "fc23addc",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.3,
+   "input": {
+    "query": "\"Cotogna\" San Francisco kosher hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "785ec216",
+   "parent": "fc23addc",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.4,
+   "input": {
+    "url": "https://www.cotognasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a858d7a6",
+   "parent": "afd7df24",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 2.4,
+   "input": {
+    "query": "kosher restaurant Financial District San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7fa0433e",
+   "parent": "a858d7a6",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.4,
+   "input": {
+    "query": "kosher restaurant Financial District San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4d1cfc11",
+   "parent": "afd7df24",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "area": [
+     "Tenderloin",
+     "Russian Hill",
+     "SoMa",
+     "Polk Gulch",
+     "Fisherman's Wharf",
+     "Civic Center",
+     "Mission Bay",
+     "Japantown",
+     "Hayes Valley",
+     "Pacific Heights",
+     "Cow Hollow",
+     "Marina"
+    ],
+    "diets": [
+     "kosher"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 51,
+    "excluded": [
+     {
+      "name": "Suppenk\u00fcche",
+      "why": [
+       "listed hours 'Mo-Th 17:00-21:00; Fr 17:00-22:00; Sa 15:00-22:00; Su 15:00-20:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Marrakech",
+      "why": [
+       "listed hours 'Su,Mo-Th 17:00-24:00; Fr-Sa 17:00-02:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Nara Sushi",
+      "why": [
+       "listed hours 'Su-Th 17:00-23:00; Fr,Sa 17:00-24:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Isa",
+      "why": [
+       "listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Abrazo",
+      "why": [
+       "listed hours 'Tu-Sa 17:30-22:00; Su 17:00-21:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Moya Cafe",
+      "why": [
+       "listed hours 'Mo-Sa 17:30-20:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Ristorante Parma",
+      "why": [
+       "listed hours 'Mo-Sa 17:00-22:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Morella",
+      "why": [
+       "listed hours 'Tu-Th 16:30-22:00; Fr 16:00-23:00; Sa 10:00-15:00,16:30-23:00; Su 10:00-15:00; 16:30-22:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Bistro Aix",
+      "why": [
+       "listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Tratto",
+      3.5
+     ],
+     [
+      "Giola Pizzeria",
+      2.5
+     ],
+     [
+      "Hazie's",
+      2.5
+     ],
+     [
+      "Pakwan",
+      2.0
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      2.0
+     ],
+     [
+      "Shalimar",
+      2.0
+     ],
+     [
+      "Son & Garden",
+      2.0
+     ],
+     [
+      "Zzan",
+      2.0
+     ],
+     [
+      "Asa Sushi",
+      1.0
+     ],
+     [
+      "Ben Thai Cafe",
+      1.0
+     ],
+     [
+      "Burma Love",
+      1.0
+     ],
+     [
+      "Chaat Corner",
+      1.0
+     ],
+     [
+      "Chao Pescao",
+      1.0
+     ],
+     [
+      "Colombini",
+      1.0
+     ],
+     [
+      "C\u00f4te Ouest Bistro",
+      1.0
+     ],
+     [
+      "Donburi Ya",
+      1.0
+     ],
+     [
+      "Fin Thai Eatery",
+      1.0
+     ],
+     [
+      "Hard Rock Cafe",
+      1.0
+     ],
+     [
+      "Himalayan Cuisine",
+      1.0
+     ],
+     [
+      "IHOP",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.5
+  },
+  {
+   "id": "90b741d6",
+   "parent": "afd7df24",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 4.1,
+   "found": []
+  },
+  {
+   "id": "03a3bd58",
+   "parent": "afd7df24",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 4.2,
+   "input": {
+    "ranked": [
+     "Akiko's Sushi Bar",
+     "Cafe Mason",
+     "Pinecrest Diner",
+     "Cotogna",
+     "Epic Steak",
+     "Henry's Hunan",
+     "Kokkari Estiatorio",
+     "Per Diem"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Akiko's Sushi Bar",
+     "Cafe Mason",
+     "Pinecrest Diner"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e55faffb",
+   "parent": "afd7df24",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 4.2,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Financial District",
+     "date": "2026-12-11",
+     "time": "12:00",
+     "holiday": null,
+     "diets": [
+      "kosher"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Akiko's Sushi Bar",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "sushi"
+      ],
+      "phone": "+1 415-989-8218",
+      "website": "https://akikossushibar.com/",
+      "why": [
+       "nearby in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:kosher": {
+        "status": "unknown",
+        "detail": "no kosher information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 12:00 PM per listed hours '11:00-14:45,16:15-22:00'"
+       }
+      },
+      "not_confirmed": [
+       "kosher options"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "international",
+       "mexican"
+      ],
+      "phone": "+1 415-544-0320",
+      "website": "https://www.masondiner.com/",
+      "why": [
+       "nearby in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:kosher": {
+        "status": "unknown",
+        "detail": "no kosher information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 12:00 PM per listed hours '06:00-14:30'"
+       }
+      },
+      "not_confirmed": [
+       "kosher options"
+      ]
+     },
+     {
+      "name": "Pinecrest Diner",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-885-6407",
+      "website": "https://pinecrestdiner.com/",
+      "why": [
+       "nearby in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:kosher": {
+        "status": "unknown",
+        "detail": "no kosher information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Mo-Su,PH 00:00+'"
+       }
+      },
+      "not_confirmed": [
+       "kosher options"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Financial District that serves kosher for 2 on Fri Dec 11 at 12:00 PM. These are the closest options worth a call.\nStart with Akiko's Sushi Bar (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Cafe Mason (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Pinecrest Diner (Union Square): nearby in Union Square; open at that time per listed hours.\nFor Akiko's Sushi Bar I couldn't confirm kosher options. Call +1 415-989-8218 before you go.\nFor Cafe Mason I couldn't confirm kosher options. Call +1 415-544-0320 before you go.\nFor Pinecrest Diner I couldn't confirm kosher options. Call +1 415-885-6407 before you go."
+   },
+   "latency_ms": 1.3
+  },
+  {
+   "id": "afa1f4f5",
+   "parent": "e55faffb",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 4.3,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Financial District\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"12:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"kosher\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Akiko's Sushi Bar\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"sushi\"\n   ],\n   \"phone\": \"+1 415-989-8218\",\n   \"website\": \"https://akikossushibar.com/\",\n   \"why\": [\n    \"nearby in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:kosher\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no kosher information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 12:00 PM per listed hours '11:00-14:45,16:15-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"kosher options\"\n   ]\n  },\n  {\n   \"name\": \"Cafe Mason\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"international\",\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-544-0320\",\n   \"website\": \"https://www.masondiner.com/\",\n   \"why\": [\n    \"nearby in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:kosher\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no kosher information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 12:00 PM per listed hours '06:00-14:30'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"kosher options\"\n   "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "5ba187565517",
+  "latency_ms": 6,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

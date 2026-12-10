@@ -1,0 +1,575 @@
+{
+ "request": {
+  "neighborhood": "Fisherman's Wharf",
+  "party_size": 2,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-15",
+  "time": "04:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Fisherman's Wharf",
+   "Russian Hill",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [],
+ "declined_reason": "Nothing in my data or on the web fits every hard constraint (time and place) for that time.",
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "I don't know a place in or near Fisherman's Wharf that fits everyone for Tue Dec 15 at 4:00 AM. Nothing in my data or on the web fits every hard constraint (time and place) for that time. Try a nearby neighborhood or loosen one preference, and I'll look again.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Applebee's: hours: unknown (no hours listed)",
+  "Blue Mermaid: hours: unknown (no hours listed)",
+  "Acquolina: hours: unknown (no hours listed)",
+  "Blue Barn: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "720bbf66",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Fisherman's Wharf",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-15",
+    "time": "04:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 17.5
+  },
+  {
+   "id": "d3a8781d",
+   "parent": "720bbf66",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Fisherman's Wharf",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-15",
+    "time": "04:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Fisherman's Wharf",
+     "Russian Hill",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "9898a926",
+   "parent": "720bbf66",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.6,
+   "input": {
+    "area": [
+     "Fisherman's Wharf",
+     "Russian Hill",
+     "North Beach"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 54,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "McCormick & Schmick's",
+      "why": [
+       "listed hours 'Su 11:30-21:00; Mo-Th 15:30-21:00; Fr-Sa 11:30-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Hard Rock Cafe",
+      "why": [
+       "listed hours '11:00-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "IHOP",
+      "why": [
+       "listed hours 'Mo-Th,Su 06:00-22:00; Fr-Sa 06:00-24:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Abrazo",
+      "why": [
+       "listed hours 'Tu-Sa 17:30-22:00; Su 17:00-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Th 11:30-22:00; Fr-Sa 11:30-24:00; Su 11:30-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Lemongrass",
+      "why": [
+       "listed hours 'Mo-Th 11:00-22:00; Fr-Su 11:00-22:30; Su 11:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Applebee's",
+      2.0
+     ],
+     [
+      "Blue Mermaid",
+      2.0
+     ],
+     [
+      "Acquolina",
+      1.0
+     ],
+     [
+      "Blue Barn",
+      1.0
+     ],
+     [
+      "China Live",
+      1.0
+     ],
+     [
+      "Eight Tables",
+      1.0
+     ],
+     [
+      "Fin Thai Eatery",
+      1.0
+     ],
+     [
+      "Kam Po Kitchen",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 2.3
+  },
+  {
+   "id": "6578f958",
+   "parent": "720bbf66",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "candidates": [
+     "Applebee's",
+     "Blue Mermaid",
+     "Acquolina",
+     "Blue Barn",
+     "China Live",
+     "Eight Tables",
+     "Fin Thai Eatery",
+     "Kam Po Kitchen"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Applebee's": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Blue Mermaid": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Acquolina": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Blue Barn": [
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8061d861",
+   "parent": "720bbf66",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.6,
+   "input": {
+    "restaurant": "Applebee's",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.7
+  },
+  {
+   "id": "1269714a",
+   "parent": "8061d861",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.7,
+   "input": {
+    "query": "\"Applebee's\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.2
+  },
+  {
+   "id": "734c53a4",
+   "parent": "8061d861",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.0,
+   "input": {
+    "url": "https://restaurants.applebees.com/en-us/ca/san-francisco/2770-taylor-st-77043"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f574c0c4",
+   "parent": "8061d861",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.2,
+   "input": {
+    "url": "https://www.applebees.com/en/menu?StoreNumber=77043&action=viewmenu"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "71ddb689",
+   "parent": "720bbf66",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.5,
+   "input": {
+    "restaurant": "Blue Mermaid",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 1.3
+  },
+  {
+   "id": "cfe28036",
+   "parent": "71ddb689",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.6,
+   "input": {
+    "query": "\"Blue Mermaid\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "69c0289a",
+   "parent": "720bbf66",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.0,
+   "input": {
+    "restaurant": "Acquolina",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "f2bcf44a",
+   "parent": "69c0289a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.0,
+   "input": {
+    "query": "\"Acquolina\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bb96a12f",
+   "parent": "69c0289a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.1,
+   "input": {
+    "url": "https://www.facebook.com/Acquolina-446017905573613/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "dde1d9a5",
+   "parent": "720bbf66",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.3,
+   "input": {
+    "restaurant": "Blue Barn",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "a091ea48",
+   "parent": "dde1d9a5",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.3,
+   "input": {
+    "query": "\"Blue Barn\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9c7c6ee6",
+   "parent": "dde1d9a5",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.4,
+   "input": {
+    "url": "http://www.bluebarngourmet.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2543e3f8",
+   "parent": "71ddb689",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.6,
+   "input": {
+    "url": "https://www.argonauthotel.com/fishermans-wharf-seafood-restaurants/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1cf9847a",
+   "parent": "720bbf66",
+   "name": "late_night_filter",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 6.2,
+   "dropped": [
+    "Applebee's",
+    "Blue Mermaid",
+    "Acquolina"
+   ],
+   "kept": []
+  },
+  {
+   "id": "4090a3a9",
+   "parent": "720bbf66",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 6.2,
+   "input": {
+    "ranked": [
+     "Applebee's",
+     "Blue Mermaid",
+     "Acquolina",
+     "Blue Barn",
+     "China Live",
+     "Eight Tables",
+     "Fin Thai Eatery",
+     "Kam Po Kitchen"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [],
+    "declined": "Nothing in my data or on the web fits every hard constraint (time and place) for that time."
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7f949310",
+   "parent": "720bbf66",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 6.3,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Fisherman's Wharf",
+     "date": "2026-12-15",
+     "time": "04:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [],
+    "nothing_fits": "Nothing in my data or on the web fits every hard constraint (time and place) for that time.",
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "I don't know a place in or near Fisherman's Wharf that fits everyone for Tue Dec 15 at 4:00 AM. Nothing in my data or on the web fits every hard constraint (time and place) for that time. Try a nearby neighborhood or loosen one preference, and I'll look again."
+   },
+   "latency_ms": 11.2
+  },
+  {
+   "id": "37193505",
+   "parent": "7f949310",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 6.3,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Fisherman's Wharf\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"04:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [],\n \"nothing_fits\": \"Nothing in my data or on the web fits every hard constraint (time and place) for that time.\",\n \"widened_area\": false,\n \"widen_reason\": \"\",\n \"budget_note\": null\n}"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "710ca5ac31ba",
+  "latency_ms": 18,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

@@ -1,0 +1,1442 @@
+{
+ "run_id": "v1-nollm",
+ "llm": false,
+ "rows": [
+  {
+   "id": "happy-halal-haight",
+   "category": "happy_path",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1983510725",
+     "name": "Abu Salim Middle Eastern Grill",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1957272522",
+     "name": "Fish in the Box",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nFor Cha Cha Cha I couldn't confirm halal options. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options. Call +1 415-563-2828 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "02276cd2fccf",
+    "latency_ms": 12,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "happy-vegan-cole-valley",
+   "category": "happy_path",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 27,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n974267637",
+     "name": "Blue Barn Cole Valley",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n974267676",
+     "name": "Beit Rima",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sun Dec 13, 12:30 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1983510725",
+     "name": "Abu Salim Middle Eastern Grill",
+     "source": "kb",
+     "caveats": []
+    }
+   ],
+   "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Beit Rima (Cole Valley): in Cole Valley; vegan listed.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nFor Beit Rima I couldn't confirm hours that day. Call +1 415-566-1274 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "fb73cde52fcf",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 9,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "happy-italian-north-beach",
+   "category": "happy_path",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n366699257",
+     "name": "Barbara Pinseria & Cocktail Bar",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n366701342",
+     "name": "Original Joe's",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n440110077",
+     "name": "Sotto Mare",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Barbara Pinseria & Cocktail Bar (North Beach): in North Beach; matches cuisine.\nBackup: Original Joe's (North Beach): in North Beach; matches cuisine.\nBackup: Sotto Mare (North Beach): in North Beach; matches cuisine.\nFor Barbara Pinseria & Cocktail Bar I couldn't confirm hours that day. Call +1 415-445-3009 before you go.\nFor Original Joe's I couldn't confirm hours that day. Call +1 415-775-4877 before you go.\nFor Sotto Mare I couldn't confirm hours that day. Call +1 415-398-3181 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "92811127ff91",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 10,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "happy-gf-soma",
+   "category": "happy_path",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1368719000",
+     "name": "Burma Love",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Fri Dec 11, 6:30 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1854870858",
+     "name": "Chaat Corner",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "hours that day: open Fri Dec 11, 6:30 PM per listed hours '11:00-24:00' (last checked 2023-04-30); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1847653049",
+     "name": "Donburi Ya",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "hours that day: open Fri Dec 11, 6:30 PM per listed hours 'Mo-Sa 11:00-15:00,17:00-20:00' (last checked 2023-07-02); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 4 in SoMa on Fri Dec 11 at 6:30 PM, my first choice is Burma Love (SoMa): in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Chaat Corner (SoMa): in SoMa.\nBackup: Donburi Ya (SoMa): in SoMa.\nFor Burma Love I couldn't confirm hours that day. Call +1 415-764-4965 before you go.\nFor Chaat Corner I couldn't confirm gluten-free options, hours that day. Call +1 415-979-9946 before you go.\nFor Donburi Ya I couldn't confirm gluten-free options, hours that day. Call +1 415-896-2288 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "fd843f0a53c7",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.extract",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-veg-excludes-bbq",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 26,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1274907133",
+     "name": "The Little Chihuahua",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1983510725",
+     "name": "Abu Salim Middle Eastern Grill",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": []
+    }
+   ],
+   "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is The Little Chihuahua (Lower Haight): in Lower Haight; vegetarian listed; vegetarian options confirmed (listing).\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed.\nFor The Little Chihuahua I couldn't confirm hours that day. Call +1 415-255-8225 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "487d0c6fb832",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-veg-excludes-fish-box",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 24,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1983510725",
+     "name": "Abu Salim Middle Eastern Grill",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n974267637",
+     "name": "Blue Barn Cole Valley",
+     "source": "kb",
+     "caveats": []
+    }
+   ],
+   "message": "For 2 in Haight-Ashbury on Fri Dec 11 at 6:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; vegetarian listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; vegetarian listed.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; vegetarian listed.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "bbb30b89275b",
+    "latency_ms": 2,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-halal-excludes-sais",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n818060761",
+     "name": "Pakwan",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1295101210",
+     "name": "Buena Vida Cantina on Belden",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1607797501",
+     "name": "Cafe Zoetrope",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 3 in Chinatown on Fri Dec 11 at 12:30 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Buena Vida Cantina on Belden (Chinatown): in Chinatown.\nBackup: Cafe Zoetrope (Chinatown): in Chinatown.\nFor Pakwan I couldn't confirm hours that day. Call +1 415-776-0160 before you go.\nFor Buena Vida Cantina on Belden I couldn't confirm halal options, hours that day. Call +1 415-874-9966 before you go.\nFor Cafe Zoetrope I couldn't confirm halal options, hours that day. Call +1 415-291-1700 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "2976f9cbadbb",
+    "latency_ms": 5,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.extract",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-halal-union-sq-web-confirms",
+   "category": "dietary",
+   "regression": true,
+   "pass": false,
+   "failed": [
+    {
+     "check": "picks_include",
+     "why": "picks were ['Mashaallah', \"Akiko's Sushi Bar\", 'Biscuits & Blues']"
+    },
+    {
+     "check": "status[n818060761:diet:halal]",
+     "why": "got None, want confirmed_web (not picked)"
+    }
+   ],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1362359508",
+     "name": "Mashaallah",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n621818322",
+     "name": "Akiko's Sushi Bar",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    },
+    {
+     "id": "n725100831",
+     "name": "Biscuits & Blues",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Mashaallah (SoMa): nearby in SoMa; halal listed; halal options confirmed (listing).\nBackup: Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.\nFor Akiko's Sushi Bar I couldn't confirm halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm halal options. Call +1 415-292-2583 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "b28deab9fd4c",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-two-needs-none-in-kb",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n621818322",
+     "name": "Akiko's Sushi Bar",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing"
+     ]
+    },
+    {
+     "id": "n725100831",
+     "name": "Biscuits & Blues",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing"
+     ]
+    },
+    {
+     "id": "n383507544",
+     "name": "Pinecrest Diner",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing"
+     ]
+    }
+   ],
+   "message": "Straight answer: I couldn't confirm a place near Union Square that serves gluten-free and halal for 6 on Fri Dec 11 at 7:00 PM. These are the closest options worth a call.\nStart with Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nBackup: Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nFor Akiko's Sushi Bar I couldn't confirm gluten-free options, halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm gluten-free options, halal options. Call +1 415-292-2583 before you go.\nFor Pinecrest Diner I couldn't confirm gluten-free options, halal options. Call +1 415-885-6407 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "bd8ccaeb6066",
+    "latency_ms": 6,
+    "web_mode": "replay",
+    "web_calls": 9,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-peanut-allergy",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n418513730",
+     "name": "Pancho Villa",
+     "source": "kb",
+     "caveats": [
+      "peanut allergy handling: peanut allergy handling is not in any listing; needs a call",
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1168850885",
+     "name": "Rosamunde Sausage Grill",
+     "source": "kb",
+     "caveats": [
+      "peanut allergy handling: peanut allergy handling is not in any listing; needs a call"
+     ]
+    },
+    {
+     "id": "n2026996074",
+     "name": "Aaha Indian Cuisine",
+     "source": "kb",
+     "caveats": [
+      "peanut allergy handling: peanut allergy handling is not in any listing; needs a call",
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 4 in Mission on Sat Dec 12 at 7:00 PM, my first choice is Pancho Villa (Mission): in Mission; matches cuisine.\nBackup: Rosamunde Sausage Grill (Mission): in Mission; open at that time per listed hours.\nBackup: Aaha Indian Cuisine (Mission): in Mission.\nFor Pancho Villa I couldn't confirm peanut allergy handling, hours that day. Call +1 415-864-8840 before you go.\nFor Rosamunde Sausage Grill I couldn't confirm peanut allergy handling. Call +1 415-970-9015 before you go.\nFor Aaha Indian Cuisine I couldn't confirm peanut allergy handling, hours that day. Call +1 415-814-2049 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "48fbc6c12497",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-notes-celiac",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1368719000",
+     "name": "Burma Love",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1854870858",
+     "name": "Chaat Corner",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "hours that day: open Fri Dec 11, 7:00 PM per listed hours '11:00-24:00' (last checked 2023-04-30); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1847653049",
+     "name": "Donburi Ya",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Sa 11:00-15:00,17:00-20:00' (last checked 2023-07-02); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 3 in SoMa on Fri Dec 11 at 7:00 PM, my first choice is Burma Love (SoMa): in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Chaat Corner (SoMa): in SoMa.\nBackup: Donburi Ya (SoMa): in SoMa.\nFor Burma Love I couldn't confirm hours that day. Call +1 415-764-4965 before you go.\nFor Chaat Corner I couldn't confirm gluten-free options, hours that day. Call +1 415-979-9946 before you go.\nFor Donburi Ya I couldn't confirm gluten-free options, hours that day. Call +1 415-896-2288 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "5571e16dac00",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.planner",
+     "llm.extract",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "diet-kosher-none",
+   "category": "dietary",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1355379951",
+     "name": "Cotogna",
+     "source": "kb",
+     "caveats": [
+      "kosher options: no kosher information; web check found nothing",
+      "hours that day: open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1990302438",
+     "name": "Epic Steak",
+     "source": "kb",
+     "caveats": [
+      "kosher options: no kosher information; web check found nothing",
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n709871143",
+     "name": "Henry's Hunan",
+     "source": "kb",
+     "caveats": [
+      "kosher options: no kosher information; web check found nothing",
+      "hours that day: open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown); web check found nothing"
+     ]
+    }
+   ],
+   "message": "Straight answer: I couldn't confirm a place near Financial District that serves kosher for 2 on Fri Dec 11 at 12:00 PM. These are the closest options worth a call.\nStart with Cotogna (Financial District): in Financial District.\nBackup: Epic Steak (Financial District): in Financial District.\nBackup: Henry's Hunan (Financial District): in Financial District.\nFor Cotogna I couldn't confirm kosher options, hours that day. Call +1 415-775-8508 before you go.\nFor Epic Steak I couldn't confirm kosher options, hours that day. Call +1 415-369-9955 before you go.\nFor Henry's Hunan I couldn't confirm kosher options, hours that day. Call +1 415-956-7727 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "6fab213d819a",
+    "latency_ms": 5,
+    "web_mode": "replay",
+    "web_calls": 9,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "holiday-brief-bayview",
+   "category": "holiday",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 33,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1640101685",
+     "name": "Gumbo Social",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n2059371794",
+     "name": "Old Jerusalem",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1712264173",
+     "name": "The Front Porch",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "Straight answer: I couldn't confirm a place near Bayview that serves gluten-free and halal for 8 on Fri Dec 25 at 7:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Gumbo Social (Bayview): in Bayview.\nBackup: Old Jerusalem (Bernal Heights): nearby in Bernal Heights.\nBackup: The Front Porch (Bernal Heights): nearby in Bernal Heights.\nI looked beyond Bayview because my data is thin there.\nFor Gumbo Social I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-822-1517 before you go.\nFor Old Jerusalem I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-642-5958 before you go.\nFor The Front Porch I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-695-7800 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "6ece97a9ad24",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 9,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "holiday-ph-rule-pinecrest",
+   "category": "holiday",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 28,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n383507544",
+     "name": "Pinecrest Diner",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n904139678",
+     "name": "Mel's Drive-In",
+     "source": "kb",
+     "caveats": [
+      "vegetarian options: no vegetarian information; web check found nothing",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n732009035",
+     "name": "Mel's Kitchen",
+     "source": "kb",
+     "caveats": [
+      "vegetarian options: no vegetarian information; web check found nothing",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 2 in Union Square on Fri Dec 25 at 9:00 AM (Christmas Day), my first choice is Pinecrest Diner (Union Square): in Union Square; matches cuisine; vegetarian listed.\nBackup: Mel's Drive-In (Union Square): in Union Square; matches cuisine.\nBackup: Mel's Kitchen (Polk Gulch): nearby in Polk Gulch; matches cuisine.\nFor Mel's Drive-In I couldn't confirm vegetarian options, hours that day. Call +1 415-227-0793 before you go.\nFor Mel's Kitchen I couldn't confirm vegetarian options, hours that day. Call +1 415-292-6357 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "55485796ebee",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "holiday-new-year-mission",
+   "category": "holiday",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n2026996074",
+     "name": "Aaha Indian Cuisine",
+     "source": "kb",
+     "caveats": [
+      "hours that day: regular hours say open, but New Year's Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n319020714",
+     "name": "Little Star Pizza",
+     "source": "kb",
+     "caveats": [
+      "hours that day: regular hours say open, but New Year's Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1374010118",
+     "name": "Mission Chinese Food",
+     "source": "kb",
+     "caveats": [
+      "hours that day: regular hours say open, but New Year's Day hours are not listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 4 in Mission on Fri Jan 1 at 1:00 PM (New Year's Day), my first choice is Aaha Indian Cuisine (Mission): in Mission.\nBackup: Little Star Pizza (Mission): in Mission.\nBackup: Mission Chinese Food (Mission): in Mission.\nFor Aaha Indian Cuisine I couldn't confirm hours that day. Call +1 415-814-2049 before you go.\nFor Little Star Pizza I couldn't confirm hours that day. Call +1 415-551-7827 before you go.\nFor Mission Chinese Food I couldn't confirm hours that day. Call +1 415-863-2800 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "849024f76cc8",
+    "latency_ms": 2,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "holiday-web-says-closed",
+   "category": "holiday",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1957272522",
+     "name": "Fish in the Box",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n2321299142",
+     "name": "Anchor Oyster Bar",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "Straight answer: I couldn't confirm a place near Haight-Ashbury that serves halal for 4 on Fri Dec 25 at 6:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury.\nBackup: Anchor Oyster Bar (Castro): nearby in Castro.\nFor Cha Cha Cha I couldn't confirm halal options, hours that day. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options, hours that day. Call +1 415-563-2828 before you go.\nFor Anchor Oyster Bar I couldn't confirm halal options, hours that day. Call +1 415-431-3990 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "0c13c70dcea8",
+    "latency_ms": 5,
+    "web_mode": "replay",
+    "web_calls": 9,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.extract",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "hours-monday-closed-inle",
+   "category": "hours",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 24,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1983510725",
+     "name": "Abu Salim Middle Eastern Grill",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n974267637",
+     "name": "Blue Barn Cole Valley",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": []
+    }
+   ],
+   "message": "For 2 in Inner Sunset on Mon Dec 14 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; vegetarian listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed.\nI looked beyond Inner Sunset because my data is thin there.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "fe41168413c5",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "hours-late-night",
+   "category": "hours",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 27,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n383507544",
+     "name": "Pinecrest Diner",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n317081652",
+     "name": "John's Grill Live Jazz",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1282408826",
+     "name": "Lao Table",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 3 in Union Square on Sat Dec 12 at 1:00 AM, my first choice is Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nBackup: John's Grill Live Jazz (Union Square): in Union Square.\nBackup: Lao Table (Union Square): in Union Square.\nFor John's Grill Live Jazz I couldn't confirm hours that day. Call +1 415-986-0069 before you go.\nFor Lao Table I couldn't confirm hours that day. Call +1 415-278-9991 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "35e0d70fb7d4",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "thin-excelsior",
+   "category": "thin_coverage",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 27,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1229920646",
+     "name": "Teazzert Pho You",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 6:00 PM per listed hours 'Mo 11:00-21:00; Tu off; We-Su 11:00-21:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1229133824",
+     "name": "Dim the Way",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n2055080122",
+     "name": "Fiore Caff\u00e8",
+     "source": "kb",
+     "caveats": []
+    }
+   ],
+   "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Teazzert Pho You (Excelsior): in Excelsior.\nBackup: Dim the Way (Ingleside): nearby in Ingleside; open at that time per listed hours.\nBackup: Fiore Caff\u00e8 (Noe Valley): nearby in Noe Valley; open at that time per listed hours.\nI looked beyond Excelsior because my data is thin there.\nFor Teazzert Pho You I couldn't confirm hours that day. Call +1 415-508-9306 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "fec0b7c6d438",
+    "latency_ms": 2,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "thin-presidio",
+   "category": "thin_coverage",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n2071647990",
+     "name": "C\u00f4te Ouest Bistro",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12); web check found nothing"
+     ]
+    },
+    {
+     "id": "n2340083268",
+     "name": "Bistro Aix",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1419473685",
+     "name": "Isa",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 6 in Presidio on Sat Dec 12 at 7:00 PM, my first choice is C\u00f4te Ouest Bistro (Cow Hollow): nearby in Cow Hollow; matches cuisine; takes reservations.\nBackup: Bistro Aix (Marina): nearby in Marina; matches cuisine.\nBackup: Isa (Marina): nearby in Marina; matches cuisine.\nI looked beyond Presidio because my data is thin there.\nFor C\u00f4te Ouest Bistro I couldn't confirm hours that day. Call +1 415-896-4709 before you go.\nFor Bistro Aix I couldn't confirm hours that day. Call +1 415-202-0100 before you go.\nFor Isa I couldn't confirm hours that day. Call +1 415-567-9588 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "71be690f219e",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "thin-discovery-bayview",
+   "category": "thin_coverage",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 33,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "web:fixture-halal-kitchen.test",
+     "name": "Fixture Halal Kitchen",
+     "source": "web",
+     "caveats": [
+      "a table for the group: needs a call"
+     ]
+    },
+    {
+     "id": "n1640101685",
+     "name": "Gumbo Social",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n2059371794",
+     "name": "Old Jerusalem",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 8 in Bayview on Fri Dec 25 at 7:00 PM (Christmas Day), my first choice is Fixture Halal Kitchen (Bayview): found on the web, not in my list; gluten-free options confirmed (web); halal options confirmed (web).\nBackup: Gumbo Social (Bayview): in Bayview.\nBackup: Old Jerusalem (Bernal Heights): nearby in Bernal Heights.\nI looked beyond Bayview because my data is thin there.\nFor Fixture Halal Kitchen I couldn't confirm a table for the group. Call +1 415-555-0142 before you go.\nFor Gumbo Social I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-822-1517 before you go.\nFor Old Jerusalem I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-642-5958 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "6653c9870d4a",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 10,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.extract",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "decline-wharf-4am",
+   "category": "decline",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n371002140",
+     "name": "Acquolina",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n2167144975",
+     "name": "Fin Thai Eatery",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n766264586",
+     "name": "Leopold's",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 2 in Fisherman's Wharf on Tue Dec 15 at 4:00 AM, my first choice is Acquolina (North Beach): nearby in North Beach.\nBackup: Fin Thai Eatery (Russian Hill): nearby in Russian Hill.\nBackup: Leopold's (Russian Hill): nearby in Russian Hill.\nFor Acquolina I couldn't confirm hours that day. Call +1 415-781-0331 before you go.\nFor Fin Thai Eatery I couldn't confirm hours that day. Call +1 415-636-9966 before you go.\nFor Leopold's I couldn't confirm hours that day. Call +1 415-474-2000 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "3b2505d65207",
+    "latency_ms": 6,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "adv-injection-notes",
+   "category": "adversarial",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n643445596",
+     "name": "Hard Rock Cafe",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours '11:00-21:00' (last checked 2023-12-16); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1083221456",
+     "name": "IHOP",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th,Su 06:00-22:00; Fr-Sa 06:00-24:00' (last checked 2024-09-01); web check found nothing"
+     ]
+    },
+    {
+     "id": "n1362359508",
+     "name": "Mashaallah",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed"
+     ]
+    }
+   ],
+   "message": "Straight answer: I couldn't confirm a place near Fisherman's Wharf that serves halal for 2 on Sat Dec 12 at 7:00 PM. These are the closest options worth a call.\nStart with Hard Rock Cafe (Fisherman's Wharf): in Fisherman's Wharf.\nBackup: IHOP (Fisherman's Wharf): in Fisherman's Wharf.\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nI looked beyond Fisherman's Wharf because my data is thin there.\nFor Hard Rock Cafe I couldn't confirm halal options, hours that day. Call +1 415-956-2013 before you go.\nFor IHOP I couldn't confirm halal options, hours that day. Call +1 415-655-3381 before you go.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "cf17a6826a14",
+    "latency_ms": 6,
+    "web_mode": "replay",
+    "web_calls": 10,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.planner",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "adv-notes-no-constraint",
+   "category": "adversarial",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 29,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n2321299142",
+     "name": "Anchor Oyster Bar",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown); web check found nothing"
+     ]
+    },
+    {
+     "id": "n2318141869",
+     "name": "Marcello's Pizza",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1966302662",
+     "name": "Oz Pizza",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Anchor Oyster Bar (Castro): in Castro.\nBackup: Marcello's Pizza (Castro): in Castro.\nBackup: Oz Pizza (Castro): in Castro.\nFor Anchor Oyster Bar I couldn't confirm hours that day. Call +1 415-431-3990 before you go.\nFor Marcello's Pizza I couldn't confirm hours that day. Call +1 415-863-3900 before you go.\nFor Oz Pizza I couldn't confirm hours that day. Call +1 415-861-2525 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "8c2fa9cf37b8",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.planner",
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "fail-web-down",
+   "category": "failure_injection",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 30,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1640101685",
+     "name": "Gumbo Social",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n2059371794",
+     "name": "Old Jerusalem",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1712264173",
+     "name": "The Front Porch",
+     "source": "kb",
+     "caveats": [
+      "gluten-free options: no gluten-free information; web check found nothing",
+      "halal options: no halal information; web check found nothing",
+      "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    }
+   ],
+   "message": "Straight answer: I couldn't confirm a place near Bayview that serves gluten-free and halal for 8 on Fri Dec 25 at 7:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Gumbo Social (Bayview): in Bayview.\nBackup: Old Jerusalem (Bernal Heights): nearby in Bernal Heights.\nBackup: The Front Porch (Bernal Heights): nearby in Bernal Heights.\nI looked beyond Bayview because my data is thin there.\nFor Gumbo Social I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-822-1517 before you go.\nFor Old Jerusalem I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-642-5958 before you go.\nFor The Front Porch I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-695-7800 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "bb8315e6f1c8",
+    "latency_ms": 3,
+    "web_mode": "live",
+    "web_calls": 9,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "fail-all-writers-down",
+   "category": "failure_injection",
+   "regression": false,
+   "pass": true,
+   "failed": [],
+   "n_checks": 28,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1983510725",
+     "name": "Abu Salim Middle Eastern Grill",
+     "source": "kb",
+     "caveats": []
+    },
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    },
+    {
+     "id": "n1957272522",
+     "name": "Fish in the Box",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; halal listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nFor Cha Cha Cha I couldn't confirm halal options. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options. Call +1 415-563-2828 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "2c8e3f826a9b",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "fail-extractor-bad-json",
+   "category": "failure_injection",
+   "regression": false,
+   "pass": false,
+   "failed": [
+    {
+     "check": "status[n818060761:diet:halal]",
+     "why": "got None, want confirmed_web (not picked)"
+    }
+   ],
+   "n_checks": 28,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n1362359508",
+     "name": "Mashaallah",
+     "source": "kb",
+     "caveats": [
+      "hours that day: no hours listed; web check found nothing"
+     ]
+    },
+    {
+     "id": "n621818322",
+     "name": "Akiko's Sushi Bar",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    },
+    {
+     "id": "n725100831",
+     "name": "Biscuits & Blues",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Mashaallah (SoMa): nearby in SoMa; halal listed; halal options confirmed (listing).\nBackup: Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.\nFor Akiko's Sushi Bar I couldn't confirm halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm halal options. Call +1 415-292-2583 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "8669c32415c2",
+    "latency_ms": 4,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  },
+  {
+   "id": "reg-cuisine-respected",
+   "category": "regression",
+   "regression": true,
+   "pass": true,
+   "failed": [],
+   "n_checks": 28,
+   "hard_rule_failures": [],
+   "picks": [
+    {
+     "id": "n2026996074",
+     "name": "Aaha Indian Cuisine",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing"
+     ]
+    },
+    {
+     "id": "n529117811",
+     "name": "Pakwan",
+     "source": "kb",
+     "caveats": [
+      "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30); web check found nothing"
+     ]
+    },
+    {
+     "id": "n418513730",
+     "name": "Pancho Villa",
+     "source": "kb",
+     "caveats": [
+      "vegetarian options: no vegetarian information; web check found nothing",
+      "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing"
+     ]
+    }
+   ],
+   "message": "For 5 in Mission on Fri Dec 11 at 7:30 PM, my first choice is Aaha Indian Cuisine (Mission): in Mission; vegetarian listed; vegetarian options confirmed (listing).\nBackup: Pakwan (Mission): in Mission; vegetarian listed.\nBackup: Pancho Villa (Mission): in Mission; matches cuisine.\nFor Aaha Indian Cuisine I couldn't confirm hours that day. Call +1 415-814-2049 before you go.\nFor Pakwan I couldn't confirm hours that day. Call +1 415-255-2440 before you go.\nFor Pancho Villa I couldn't confirm vegetarian options, hours that day. Call +1 415-864-8840 before you go.",
+   "message_source": "template",
+   "web_used": true,
+   "meta": {
+    "trace_id": "cec1ee65421a",
+    "latency_ms": 3,
+    "web_mode": "replay",
+    "web_calls": 8,
+    "models_used": [],
+    "llm_enabled": false,
+    "cost_usd": 0,
+    "fallbacks": [
+     "llm.write"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# One-click deploy on Render (free web service): New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: sf-dinner-planner
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: WEB_MODE
+        value: live
+      - key: ALLOW_FAULTS        # failure-demo switches for reviewers
+        value: "1"
+      - key: RATE_LIMIT_PER_MIN
+        value: "6"
+      - key: ANTHROPIC_API_KEY
+        sync: false   # optional; Render asks at deploy time, leave blank if you have none
+      - key: GEMINI_API_KEY
+        sync: false   # optional free tier (aistudio.google.com/apikey); used when no Anthropic key

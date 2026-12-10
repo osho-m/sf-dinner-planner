@@ -1,0 +1,724 @@
+{
+ "request": {
+  "neighborhood": "Mission",
+  "party_size": 4,
+  "cuisines": [
+   "mexican"
+  ],
+  "dietary": [],
+  "allergies": [
+   "peanut"
+  ],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [
+   "peanut"
+  ],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [
+   "mexican"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Mission",
+   "Potrero Hill"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n418513730",
+    "name": "Pancho Villa",
+    "website": "https://sfpanchovilla.com/",
+    "phone": "+1 415-864-8840",
+    "address": "3071 16th Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "allergy:peanut",
+      "status": "unknown",
+      "detail": "peanut allergy handling is not in any listing; needs a call",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-02"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-02"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "peanut allergy handling: peanut allergy handling is not in any listing; needs a call",
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing"
+   ],
+   "call_script": "Call Pancho Villa at +1 415-864-8840: One of us has a peanut allergy. Can the kitchen prepare dishes without it and avoid cross-contact? Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1168850885",
+    "name": "Rosamunde Sausage Grill",
+    "website": "https://rosamundesausagegrill.com/",
+    "phone": "+1 415-970-9015",
+    "address": "2832 Mission Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "german",
+     "grill"
+    ],
+    "source": "kb",
+    "score": 3.5,
+    "reasons": [
+     "in Mission",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "allergy:peanut",
+      "status": "unknown",
+      "detail": "peanut allergy handling is not in any listing; needs a call",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Th-Sa 11:30-24:00; Su-We 11:30-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-24"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "peanut allergy handling: peanut allergy handling is not in any listing; needs a call"
+   ],
+   "call_script": "Call Rosamunde Sausage Grill at +1 415-970-9015: One of us has a peanut allergy. Can the kitchen prepare dishes without it and avoid cross-contact?"
+  },
+  {
+   "candidate": {
+    "id": "n2026996074",
+    "name": "Aaha Indian Cuisine",
+    "website": "https://www.aahasfo.com/",
+    "phone": "+1 415-814-2049",
+    "address": "3316 17th Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "indian"
+    ],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "in Mission"
+    ],
+    "evidence": [
+     {
+      "field": "allergy:peanut",
+      "status": "unknown",
+      "detail": "peanut allergy handling is not in any listing; needs a call",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     }
+    ]
+   },
+   "why": [
+    "in Mission"
+   ],
+   "caveats": [
+    "peanut allergy handling: peanut allergy handling is not in any listing; needs a call",
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing"
+   ],
+   "call_script": "Call Aaha Indian Cuisine at +1 415-814-2049: One of us has a peanut allergy. Can the kitchen prepare dishes without it and avoid cross-contact? Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 4 in Mission on Sat Dec 12 at 7:00 PM, my first choice is Pancho Villa (Mission): in Mission; matches cuisine.\nBackup: Rosamunde Sausage Grill (Mission): in Mission; open at that time per listed hours.\nBackup: Aaha Indian Cuisine (Mission): in Mission.\nFor Pancho Villa I couldn't confirm peanut allergy handling, hours that day. Call +1 415-864-8840 before you go.\nFor Rosamunde Sausage Grill I couldn't confirm peanut allergy handling. Call +1 415-970-9015 before you go.\nFor Aaha Indian Cuisine I couldn't confirm peanut allergy handling, hours that day. Call +1 415-814-2049 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Pancho Villa: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02))",
+  "Aaha Indian Cuisine: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30))",
+  "Delfina: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 16:30-22:00; Su 16:30-21:00' (last checked date unknown))",
+  "Flour + Water: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours '17:00-20:30' (last checked 2023-02-14))"
+ ],
+ "trace": [
+  {
+   "id": "24a6b460",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 4,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [],
+    "allergies": [
+     "peanut"
+    ],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 2.6
+  },
+  {
+   "id": "396db277",
+   "parent": "24a6b460",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 4,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [],
+    "allergies": [
+     "peanut"
+    ],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [
+     "peanut"
+    ],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [
+     "mexican"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "5fb7c2f5",
+   "parent": "24a6b460",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "diets": [],
+    "cuisines": [
+     "mexican"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 14,
+    "excluded": [
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Pancho Villa",
+      5.0
+     ],
+     [
+      "Rosamunde Sausage Grill",
+      3.5
+     ],
+     [
+      "Aaha Indian Cuisine",
+      2.0
+     ],
+     [
+      "Delfina",
+      2.0
+     ],
+     [
+      "Flour + Water",
+      2.0
+     ],
+     [
+      "Heirloom Cafe",
+      2.0
+     ],
+     [
+      "Little Star Pizza",
+      2.0
+     ],
+     [
+      "Mission Chinese Food",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "1c1e77b4",
+   "parent": "24a6b460",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 0.9,
+   "input": {
+    "candidates": [
+     "Pancho Villa",
+     "Rosamunde Sausage Grill",
+     "Aaha Indian Cuisine",
+     "Delfina",
+     "Flour + Water",
+     "Heirloom Cafe",
+     "Little Star Pizza",
+     "Mission Chinese Food"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Pancho Villa": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02))"
+     ],
+     "Aaha Indian Cuisine": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30))"
+     ],
+     "Delfina": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 16:30-22:00; Su 16:30-21:00' (last checked date unknown))"
+     ],
+     "Flour + Water": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours '17:00-20:30' (last checked 2023-02-14))"
+     ]
+    },
+    "kb_enough_for": [
+     "Rosamunde Sausage Grill"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "077af642",
+   "parent": "24a6b460",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.0,
+   "input": {
+    "restaurant": "Pancho Villa",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "105fa5d2",
+   "parent": "077af642",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.0,
+   "input": {
+    "query": "\"Pancho Villa\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6debe426",
+   "parent": "077af642",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "url": "https://sfpanchovilla.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "194c1fd9",
+   "parent": "24a6b460",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.1,
+   "input": {
+    "restaurant": "Aaha Indian Cuisine",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2c6cdf07",
+   "parent": "194c1fd9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "query": "\"Aaha Indian Cuisine\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "efe30c92",
+   "parent": "194c1fd9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "url": "https://www.aahasfo.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e389e65c",
+   "parent": "24a6b460",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "restaurant": "Delfina",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "60f4cd10",
+   "parent": "e389e65c",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "query": "\"Delfina\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "510a3449",
+   "parent": "e389e65c",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "url": "https://www.delfinasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "eb4f14d1",
+   "parent": "24a6b460",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "restaurant": "Flour + Water",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "fe22ed1f",
+   "parent": "eb4f14d1",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "query": "\"Flour + Water\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "19e87fff",
+   "parent": "eb4f14d1",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "url": "https://flourandwater.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5e09847f",
+   "parent": "24a6b460",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.4,
+   "input": {
+    "ranked": [
+     "Pancho Villa",
+     "Rosamunde Sausage Grill",
+     "Aaha Indian Cuisine",
+     "Delfina",
+     "Flour + Water",
+     "Heirloom Cafe",
+     "Little Star Pizza",
+     "Mission Chinese Food"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pancho Villa",
+     "Rosamunde Sausage Grill",
+     "Aaha Indian Cuisine"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "733fc37e",
+   "parent": "24a6b460",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.5,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Mission",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [
+      "peanut"
+     ],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pancho Villa",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-864-8840",
+      "website": "https://sfpanchovilla.com/",
+      "why": [
+       "in Mission",
+       "matches cuisine"
+      ],
+      "checks": {
+       "allergy:peanut": {
+        "status": "unknown",
+        "detail": "peanut allergy handling is not in any listing; needs a call"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "peanut allergy handling",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Rosamunde Sausage Grill",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "german",
+       "grill"
+      ],
+      "phone": "+1 415-970-9015",
+      "website": "https://rosamundesausagegrill.com/",
+      "why": [
+       "in Mission",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "allergy:peanut": {
+        "status": "unknown",
+        "detail": "peanut allergy handling is not in any listing; needs a call"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Th-Sa 11:30-24:00; Su-We 11:30-22:00'"
+       }
+      },
+      "not_confirmed": [
+       "peanut allergy handling"
+      ]
+     },
+     {
+      "name": "Aaha Indian Cuisine",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "indian"
+      ],
+      "phone": "+1 415-814-2049",
+      "website": "https://www.aahasfo.com/",
+      "why": [
+       "in Mission"
+      ],
+      "checks": {
+       "allergy:peanut": {
+        "status": "unknown",
+        "detail": "peanut allergy handling is not in any listing; needs a call"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "peanut allergy handling",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Mission on Sat Dec 12 at 7:00 PM, my first choice is Pancho Villa (Mission): in Mission; matches cuisine.\nBackup: Rosamunde Sausage Grill (Mission): in Mission; open at that time per listed hours.\nBackup: Aaha Indian Cuisine (Mission): in Mission.\nFor Pancho Villa I couldn't confirm peanut allergy handling, hours that day. Call +1 415-864-8840 before you go.\nFor Rosamunde Sausage Grill I couldn't confirm peanut allergy handling. Call +1 415-970-9015 before you go.\nFor Aaha Indian Cuisine I couldn't confirm peanut allergy handling, hours that day. Call +1 415-814-2049 before you go."
+   },
+   "latency_ms": 1.1
+  },
+  {
+   "id": "c9bfd42f",
+   "parent": "733fc37e",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.5,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [\n   \"peanut\"\n  ],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pancho Villa\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-864-8840\",\n   \"website\": \"https://sfpanchovilla.com/\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"allergy:peanut\": {\n     \"status\": \"unknown\",\n     \"detail\": \"peanut allergy handling is not in any listing; needs a call\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"peanut allergy handling\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Rosamunde Sausage Grill\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"german\",\n    \"grill\"\n   ],\n   \"phone\": \"+1 415-970-9015\",\n   \"website\": \"https://rosamundesausagegrill.com/\",\n   \"why\": [\n    \"in Mission\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"allergy:peanut\": {\n     \"status\": \"unknown\",\n     \"detail\": \"peanut allergy handling is not in any listing; needs a call\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Th-Sa 11:30-24:00; Su-We 11"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "6d0c395ab893",
+  "latency_ms": 3,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

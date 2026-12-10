@@ -1,0 +1,576 @@
+{
+ "request": {
+  "neighborhood": "Haight-Ashbury",
+  "party_size": 2,
+  "cuisines": [
+   "japanese"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "18:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [
+   "japanese"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Haight-Ashbury",
+   "Cole Valley",
+   "NoPa",
+   "Castro",
+   "Lower Haight"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n6780093104",
+    "name": "Ginza",
+    "website": "https://ginzasanfrancisco.com",
+    "phone": "+1 415-742-0552",
+    "address": "1793 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "japanese"
+    ],
+    "source": "kb",
+    "score": 10.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "matches cuisine",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Fr 12:00-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n4624481516",
+    "name": "Shizen",
+    "website": "https://www.shizensf.com/",
+    "phone": "+1 415-678-5767",
+    "address": "370 14th Street",
+    "neighborhood": "Lower Haight",
+    "cuisines": [
+     "sushi",
+     "japanese",
+     "ramen"
+    ],
+    "source": "kb",
+    "score": 9.5,
+    "reasons": [
+     "nearby in Lower Haight",
+     "matches cuisine",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-09"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Th 17:00-21:30; Fr-Sa 16:00-22:00; Su 16:30-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-09"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Lower Haight",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 7.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "For 2 in Haight-Ashbury on Fri Dec 11 at 6:00 PM, my first choice is Ginza (Haight-Ashbury): in Haight-Ashbury; matches cuisine; vegetarian listed.\nBackup: Shizen (Lower Haight): nearby in Lower Haight; matches cuisine.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; vegetarian listed.",
+ "message_source": "template",
+ "web_used": false,
+ "web_reasons": [],
+ "trace": [
+  {
+   "id": "57383a14",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 2,
+    "cuisines": [
+     "japanese"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 15.3
+  },
+  {
+   "id": "714bf139",
+   "parent": "57383a14",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 2,
+    "cuisines": [
+     "japanese"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [
+     "japanese"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "4200b8c7",
+   "parent": "57383a14",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.6,
+   "input": {
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "japanese"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 63,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 11, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Memphis Minnie's BBQ Joint",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Fish in the Box",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "4505 Burgers & BBQ",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Paula's Cafe",
+      "why": [
+       "listed hours 'Su-Th 09:00-15:30; Fr,Sa 09:00-17:30' say closed Fri Dec 11, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Sandy's Muffulettas",
+      "why": [
+       "listed hours 'Mo,We-Th 11:00-16:00; Tu off; Fr-Su 11:00-17:00' say closed Fri Dec 11, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Bacon Bacon",
+      "why": [
+       "listed hours 'Mo-Su 08:00-14:00' say closed Fri Dec 11, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Early to Rise",
+      "why": [
+       "listed hours 'Mo-Fr 08:00-13:30; Sa-Su 08:00-14:30' say closed Fri Dec 11, 6:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Ginza",
+      10.5
+     ],
+     [
+      "Shizen",
+      9.5
+     ],
+     [
+      "Abu Salim Middle Eastern Grill",
+      7.5
+     ],
+     [
+      "Cha Cha Cha",
+      7.5
+     ],
+     [
+      "Om Indian Cuisine",
+      7.5
+     ],
+     [
+      "Papa's Kitchen",
+      7.5
+     ],
+     [
+      "Blue Barn Cole Valley",
+      6.5
+     ],
+     [
+      "Brenda's Meat & Three",
+      6.5
+     ]
+    ]
+   },
+   "latency_ms": 3.1
+  },
+  {
+   "id": "6ac1647a",
+   "parent": "57383a14",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 3.8,
+   "input": {
+    "candidates": [
+     "Ginza",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Om Indian Cuisine",
+     "Papa's Kitchen",
+     "Blue Barn Cole Valley",
+     "Brenda's Meat & Three"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {},
+    "kb_enough_for": [
+     "Ginza",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Om Indian Cuisine",
+     "Papa's Kitchen",
+     "Blue Barn Cole Valley",
+     "Brenda's Meat & Three"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e448c19b",
+   "parent": "57383a14",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.9,
+   "input": {
+    "ranked": [
+     "Ginza",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Om Indian Cuisine",
+     "Papa's Kitchen",
+     "Blue Barn Cole Valley",
+     "Brenda's Meat & Three"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Ginza",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d665a772",
+   "parent": "57383a14",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.9,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Haight-Ashbury",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "holiday": null,
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Ginza",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "japanese"
+      ],
+      "phone": "+1 415-742-0552",
+      "website": "https://ginzasanfrancisco.com",
+      "why": [
+       "in Haight-Ashbury",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Fr 12:00-22:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Shizen",
+      "neighborhood": "Lower Haight",
+      "cuisines": [
+       "sushi",
+       "japanese",
+       "ramen"
+      ],
+      "phone": "+1 415-678-5767",
+      "website": "https://www.shizensf.com/",
+      "why": [
+       "nearby in Lower Haight",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Th 17:00-21:30; Fr-Sa 16:00-22:00; Su 16:30-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "in Haight-Ashbury",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in Haight-Ashbury on Fri Dec 11 at 6:00 PM, my first choice is Ginza (Haight-Ashbury): in Haight-Ashbury; matches cuisine; vegetarian listed.\nBackup: Shizen (Lower Haight): nearby in Lower Haight; matches cuisine.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; vegetarian listed."
+   },
+   "latency_ms": 11.4
+  },
+  {
+   "id": "24789b70",
+   "parent": "d665a772",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 4.0,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Ginza\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"japanese\"\n   ],\n   \"phone\": \"+1 415-742-0552\",\n   \"website\": \"https://ginzasanfrancisco.com\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 6:00 PM per listed hours 'Mo-Fr 12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Shizen\",\n   \"neighborhood\": \"Lower Haight\",\n   \"cuisines\": [\n    \"sushi\",\n    \"japanese\",\n    \"ramen\"\n   ],\n   \"phone\": \"+1 415-678-5767\",\n   \"website\": \"https://www.shizensf.com/\",\n   \"why\": [\n    \"nearby in Lower Haight\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 6:00 PM per listed hours 'Mo-Th 17:00-21:30; Fr-Sa 16:00-22:00; Su 16:3"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "3bc41176f4a3",
+  "latency_ms": 15,
+  "web_mode": "replay",
+  "web_calls": 0,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

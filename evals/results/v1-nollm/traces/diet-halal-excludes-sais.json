@@ -1,0 +1,891 @@
+{
+ "request": {
+  "neighborhood": "Chinatown",
+  "party_size": 3,
+  "cuisines": [],
+  "dietary": [
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "12:30",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 3,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Chinatown",
+   "North Beach",
+   "Union Square",
+   "Financial District",
+   "Nob Hill",
+   "Polk Gulch",
+   "Russian Hill",
+   "Tenderloin"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n818060761",
+    "name": "Pakwan",
+    "website": "https://pakwanrestaurant.com/oferrell/",
+    "phone": "+1 415-776-0160",
+    "address": "501 O'Farrell Street",
+    "neighborhood": "Tenderloin",
+    "cuisines": [
+     "indian",
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Tenderloin",
+     "halal listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2025-06-29)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_web",
+      "detail": "page mentions halal",
+      "source": "https://pakwanrestaurant.com/oferrell/",
+      "quote": "All the meat we serve is halal (zabiha).",
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Tenderloin",
+    "halal listed (needs re-check)",
+    "halal options confirmed (web)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+   ],
+   "call_script": "Call Pakwan at +1 415-776-0160: Are you open on Friday, December 11 around 12:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1295101210",
+    "name": "Buena Vida Cantina on Belden",
+    "website": "https://cantinaonbelden.com/",
+    "phone": "+1 415-874-9966",
+    "address": "56 Belden Place",
+    "neighborhood": "Chinatown",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Chinatown"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Chinatown"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Buena Vida Cantina on Belden at +1 415-874-9966: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 12:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1607797501",
+    "name": "Cafe Zoetrope",
+    "website": "https://www.cafecoppola.com/cafezoetrope/",
+    "phone": "+1 415-291-1700",
+    "address": "916 Kearny Street",
+    "neighborhood": "Chinatown",
+    "cuisines": [
+     "italian"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Chinatown"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Chinatown"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Cafe Zoetrope at +1 415-291-1700: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 12:30, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 3 in Chinatown on Fri Dec 11 at 12:30 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Buena Vida Cantina on Belden (Chinatown): in Chinatown.\nBackup: Cafe Zoetrope (Chinatown): in Chinatown.\nFor Pakwan I couldn't confirm hours that day. Call +1 415-776-0160 before you go.\nFor Buena Vida Cantina on Belden I couldn't confirm halal options, hours that day. Call +1 415-874-9966 before you go.\nFor Cafe Zoetrope I couldn't confirm halal options, hours that day. Call +1 415-291-1700 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Pakwan: diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
+  "Pakwan: hours: stale_kb (open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))",
+  "Pharaohs Mediterranean Sandwiches: diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+  "Pharaohs Mediterranean Sandwiches: hours: unknown (no hours listed)",
+  "Buena Vida Cantina on Belden: diet:halal: unknown (no halal information)",
+  "Buena Vida Cantina on Belden: hours: stale_kb (open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown))",
+  "Cafe Zoetrope: diet:halal: unknown (no halal information)",
+  "Cafe Zoetrope: hours: stale_kb (open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown))"
+ ],
+ "trace": [
+  {
+   "id": "8bd264fe",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Chinatown",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "12:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 4.5
+  },
+  {
+   "id": "1b915b2e",
+   "parent": "8bd264fe",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Chinatown",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "12:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 3,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Chinatown",
+     "North Beach",
+     "Union Square",
+     "Financial District",
+     "Nob Hill",
+     "Polk Gulch",
+     "Russian Hill",
+     "Tenderloin"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "b913efd3",
+   "parent": "8bd264fe",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Chinatown",
+     "North Beach",
+     "Union Square",
+     "Financial District",
+     "Nob Hill",
+     "Polk Gulch",
+     "Russian Hill",
+     "Tenderloin"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 69,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "why": [
+       "listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Marrakech",
+      "why": [
+       "listed hours 'Su,Mo-Th 17:00-24:00; Fr-Sa 17:00-02:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Nara Sushi",
+      "why": [
+       "listed hours 'Su-Th 17:00-23:00; Fr,Sa 17:00-24:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Ryoko's",
+      "why": [
+       "listed hours 'Mo-Sa 18:00-23:30; Su 18:00-22:30' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Abrazo",
+      "why": [
+       "listed hours 'Tu-Sa 17:30-22:00; Su 17:00-21:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "ABSteak",
+      "why": [
+       "listed hours 'Tu-Th 17:30-20:30; Fr,Sa 17:00-21:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Bouche",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' say closed Fri Dec 11, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Monte's Bar",
+      "why": [
+       "listed hours 'Mo-Su 16:00-22:00' say closed Fri Dec 11, 12:30 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Buena Vida Cantina on Belden",
+      3.0
+     ],
+     [
+      "Cafe Zoetrope",
+      3.0
+     ],
+     [
+      "Leleka",
+      3.0
+     ],
+     [
+      "SAJJ Mediterranean",
+      3.0
+     ],
+     [
+      "Akiko's Sushi Bar",
+      2.5
+     ],
+     [
+      "Cafe Mason",
+      2.5
+     ],
+     [
+      "Pakwan",
+      2.5
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      2.5
+     ]
+    ]
+   },
+   "latency_ms": 2.0
+  },
+  {
+   "id": "d0aa38aa",
+   "parent": "8bd264fe",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.5,
+   "input": {
+    "candidates": [
+     "Buena Vida Cantina on Belden",
+     "Cafe Zoetrope",
+     "Leleka",
+     "SAJJ Mediterranean",
+     "Akiko's Sushi Bar",
+     "Cafe Mason",
+     "Pakwan",
+     "Pharaohs Mediterranean Sandwiches"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Pakwan": [
+      "diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
+      "hours: stale_kb (open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))"
+     ],
+     "Pharaohs Mediterranean Sandwiches": [
+      "diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+      "hours: unknown (no hours listed)"
+     ],
+     "Buena Vida Cantina on Belden": [
+      "diet:halal: unknown (no halal information)",
+      "hours: stale_kb (open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown))"
+     ],
+     "Cafe Zoetrope": [
+      "diet:halal: unknown (no halal information)",
+      "hours: stale_kb (open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown))"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c1acddde",
+   "parent": "8bd264fe",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.5,
+   "input": {
+    "restaurant": "Pakwan",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_web",
+      "detail": "page mentions halal",
+      "source": "https://pakwanrestaurant.com/oferrell/",
+      "quote": "All the meat we serve is halal (zabiha).",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "6b366ea8",
+   "parent": "c1acddde",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.5,
+   "input": {
+    "query": "\"Pakwan\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "d3bc84cf",
+   "parent": "c1acddde",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "url": "https://pakwanrestaurant.com/oferrell/"
+   },
+   "status": "ok",
+   "output": "195 chars",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "a04bb3e1",
+   "parent": "c1acddde",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://pakwanrestaurant.com/oferrell/",
+    "fields": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "diet:halal",
+     "status": "confirmed_web",
+     "detail": "page mentions halal",
+     "source": "https://pakwanrestaurant.com/oferrell/",
+     "quote": "All the meat we serve is halal (zabiha).",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.2
+  },
+  {
+   "id": "77c96ee6",
+   "parent": "a04bb3e1",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 2.8,
+   "input": {
+    "user": "Restaurant: Pakwan\nURL: https://pakwanrestaurant.com/oferrell/\nQuestions (use the part before ':' as field):\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Pakwan O'Farrell. Pakistani and Indian food. All the meat we serve is halal (zabiha). Vegetarian curries every day. Open daily 11am to 11pm."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "01a4eaaa",
+   "parent": "8bd264fe",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "restaurant": "Pharaohs Mediterranean Sandwiches",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "37c541d4",
+   "parent": "01a4eaaa",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "query": "\"Pharaohs Mediterranean Sandwiches\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "10571089",
+   "parent": "01a4eaaa",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "http://pharaohssf.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d7c59b5e",
+   "parent": "8bd264fe",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "restaurant": "Buena Vida Cantina on Belden",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "64ace57a",
+   "parent": "d7c59b5e",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "\"Buena Vida Cantina on Belden\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0683f708",
+   "parent": "d7c59b5e",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://cantinaonbelden.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f1e671a9",
+   "parent": "8bd264fe",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.2,
+   "input": {
+    "restaurant": "Cafe Zoetrope",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a43a4600",
+   "parent": "f1e671a9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "\"Cafe Zoetrope\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7f261ae7",
+   "parent": "f1e671a9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "url": "https://www.cafecoppola.com/cafezoetrope/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "48449809",
+   "parent": "8bd264fe",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.3,
+   "input": {
+    "ranked": [
+     "Pakwan",
+     "Buena Vida Cantina on Belden",
+     "Cafe Zoetrope",
+     "Leleka",
+     "SAJJ Mediterranean",
+     "Akiko's Sushi Bar",
+     "Cafe Mason",
+     "Pharaohs Mediterranean Sandwiches"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pakwan",
+     "Buena Vida Cantina on Belden",
+     "Cafe Zoetrope"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f0218939",
+   "parent": "8bd264fe",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.4,
+   "input": {
+    "group": {
+     "size": 3,
+     "neighborhood": "Chinatown",
+     "date": "2026-12-11",
+     "time": "12:30",
+     "holiday": null,
+     "diets": [
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pakwan",
+      "neighborhood": "Tenderloin",
+      "cuisines": [
+       "indian",
+       "pakistani"
+      ],
+      "phone": "+1 415-776-0160",
+      "website": "https://pakwanrestaurant.com/oferrell/",
+      "why": [
+       "nearby in Tenderloin",
+       "halal listed (needs re-check)",
+       "halal options confirmed (web)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "confirmed_web",
+        "detail": "page mentions halal"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Buena Vida Cantina on Belden",
+      "neighborhood": "Chinatown",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-874-9966",
+      "website": "https://cantinaonbelden.com/",
+      "why": [
+       "in Chinatown"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Cafe Zoetrope",
+      "neighborhood": "Chinatown",
+      "cuisines": [
+       "italian"
+      ],
+      "phone": "+1 415-291-1700",
+      "website": "https://www.cafecoppola.com/cafezoetrope/",
+      "why": [
+       "in Chinatown"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 3 in Chinatown on Fri Dec 11 at 12:30 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Buena Vida Cantina on Belden (Chinatown): in Chinatown.\nBackup: Cafe Zoetrope (Chinatown): in Chinatown.\nFor Pakwan I couldn't confirm hours that day. Call +1 415-776-0160 before you go.\nFor Buena Vida Cantina on Belden I couldn't confirm halal options, hours that day. Call +1 415-874-9966 before you go.\nFor Cafe Zoetrope I couldn't confirm halal options, hours that day. Call +1 415-291-1700 before you go."
+   },
+   "latency_ms": 1.1
+  },
+  {
+   "id": "d71c6125",
+   "parent": "f0218939",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.5,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Chinatown\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"12:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Buena Vida Cantina on Belden\",\n   \"neighborhood\": \"Chinatown\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-874-9966\",\n   \"website\": \"https://cantinaonbelden.com/\",\n   \"why\": [\n    \"in Chinatown\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 12:30 PM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown); web check found nothing\"\n    }\n "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "2976f9cbadbb",
+  "latency_ms": 5,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.extract",
+   "llm.write"
+  ]
+ }
+}

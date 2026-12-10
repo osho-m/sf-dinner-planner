@@ -1,0 +1,1209 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 6,
+  "cuisines": [],
+  "dietary": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 6,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1368719000",
+    "name": "Burma Love",
+    "website": "https://www.burmalove.co/",
+    "phone": "+1 415-764-4965",
+    "address": "8 Mint Plaza",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "burmese"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in SoMa",
+     "gluten-free listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "stale_kb",
+      "detail": "listed as gluten-free (last checked 2025-11-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_web",
+      "detail": "page mentions gluten-free",
+      "source": "https://www.burmalove.co/",
+      "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "gluten-free listed (needs re-check)",
+    "gluten-free options confirmed (web)"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+   ],
+   "call_script": "Call Burma Love at +1 415-764-4965: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n818060761",
+    "name": "Pakwan",
+    "website": "https://pakwanrestaurant.com/oferrell/",
+    "phone": "+1 415-776-0160",
+    "address": "501 O'Farrell Street",
+    "neighborhood": "Tenderloin",
+    "cuisines": [
+     "indian",
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Tenderloin",
+     "halal listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2025-06-29)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_web",
+      "detail": "page mentions halal",
+      "source": "https://pakwanrestaurant.com/oferrell/",
+      "quote": "All the meat we serve is halal (zabiha).",
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Tenderloin",
+    "halal listed (needs re-check)",
+    "halal options confirmed (web)"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+   ],
+   "call_script": "Call Pakwan at +1 415-776-0160: Do you have gluten-free options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1362359508",
+    "name": "Mashaallah",
+    "website": "https://www.mashallahhalalfood.com",
+    "phone": "+1 510-685-5254",
+    "address": "315 5th Street",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "nearby in SoMa",
+     "halal listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-25"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Mashaallah at +1 510-685-5254: Do you have gluten-free options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "Straight answer: I couldn't confirm a place near Union Square that serves gluten-free and halal for 6 on Fri Dec 11 at 7:00 PM. These are the closest options worth a call.\nStart with Burma Love (SoMa): nearby in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nFor Burma Love I couldn't confirm halal options, hours that day. Call +1 415-764-4965 before you go.\nI couldn't confirm gluten-free options, hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Mashaallah: diet:gluten_free: unknown (no gluten-free information)",
+  "Mashaallah: hours: unknown (no hours listed)",
+  "Burma Love: diet:gluten_free: stale_kb (listed as gluten-free (last checked 2025-11-10))",
+  "Burma Love: diet:halal: unknown (no halal information)",
+  "Burma Love: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10))",
+  "Pakwan: diet:gluten_free: unknown (no gluten-free information)",
+  "Pakwan: diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
+  "Pakwan: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))",
+  "Pharaohs Mediterranean Sandwiches: diet:gluten_free: unknown (no gluten-free information)",
+  "Pharaohs Mediterranean Sandwiches: diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+  "Pharaohs Mediterranean Sandwiches: hours: unknown (no hours listed)",
+  "no place in my data near Union Square is confirmed for gluten_free, halal"
+ ],
+ "trace": [
+  {
+   "id": "df9fff2b",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 6,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 7.0
+  },
+  {
+   "id": "ffe72783",
+   "parent": "df9fff2b",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 6,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 6,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "123040cc",
+   "parent": "df9fff2b",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 74,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "SAJJ Mediterranean",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Mashaallah",
+      5.0
+     ],
+     [
+      "Burma Love",
+      4.0
+     ],
+     [
+      "Pakwan",
+      4.0
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      4.0
+     ],
+     [
+      "Akiko's Sushi Bar",
+      3.5
+     ],
+     [
+      "Biscuits & Blues",
+      3.5
+     ],
+     [
+      "Pinecrest Diner",
+      3.5
+     ],
+     [
+      "Caf\u00e9 de la Presse",
+      3.0
+     ]
+    ]
+   },
+   "latency_ms": 2.4
+  },
+  {
+   "id": "b20bd1c6",
+   "parent": "df9fff2b",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "candidates": [
+     "Mashaallah",
+     "Burma Love",
+     "Pakwan",
+     "Pharaohs Mediterranean Sandwiches",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Caf\u00e9 de la Presse"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Mashaallah": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Burma Love": [
+      "diet:gluten_free: stale_kb (listed as gluten-free (last checked 2025-11-10))",
+      "diet:halal: unknown (no halal information)",
+      "hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10))"
+     ],
+     "Pakwan": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
+      "hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))"
+     ],
+     "Pharaohs Mediterranean Sandwiches": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "94e4bad6",
+   "parent": "df9fff2b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "restaurant": "Mashaallah",
+    "need": [
+     "diet:gluten_free",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "56db27bd",
+   "parent": "94e4bad6",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "query": "\"Mashaallah\" San Francisco gluten-free hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "3dc638f6",
+   "parent": "94e4bad6",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "https://www.mashallahhalalfood.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "25bc5e8a",
+   "parent": "df9fff2b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.2,
+   "input": {
+    "restaurant": "Burma Love",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_web",
+      "detail": "page mentions gluten-free",
+      "source": "https://www.burmalove.co/",
+      "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "b1777600",
+   "parent": "25bc5e8a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "\"Burma Love\" San Francisco gluten-free halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "6be9dd36",
+   "parent": "25bc5e8a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://www.burmalove.co/"
+   },
+   "status": "ok",
+   "output": "183 chars",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "32ef1b4c",
+   "parent": "25bc5e8a",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 3.3,
+   "input": {
+    "url": "https://www.burmalove.co/",
+    "fields": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "diet:gluten_free",
+     "status": "confirmed_web",
+     "detail": "page mentions gluten-free",
+     "source": "https://www.burmalove.co/",
+     "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "8e6baf5b",
+   "parent": "32ef1b4c",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 3.4,
+   "input": {
+    "user": "Restaurant: Burma Love\nURL: https://www.burmalove.co/\nQuestions (use the part before ':' as field):\n- diet:gluten_free: does the restaurant serve gluten-free food?\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Burma Love, Mint Plaza. Many dishes are gluten-free; ask your server for the gluten-free menu. Vegan options marked on the menu."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5104d2b0",
+   "parent": "df9fff2b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.5,
+   "input": {
+    "restaurant": "Pakwan",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_web",
+      "detail": "page mentions halal",
+      "source": "https://pakwanrestaurant.com/oferrell/",
+      "quote": "All the meat we serve is halal (zabiha).",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "eaabc135",
+   "parent": "5104d2b0",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.5,
+   "input": {
+    "query": "\"Pakwan\" San Francisco gluten-free halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4b1988a2",
+   "parent": "5104d2b0",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.6,
+   "input": {
+    "url": "https://pakwanrestaurant.com/oferrell/"
+   },
+   "status": "ok",
+   "output": "195 chars",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d708ea22",
+   "parent": "5104d2b0",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 3.6,
+   "input": {
+    "url": "https://pakwanrestaurant.com/oferrell/",
+    "fields": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "diet:halal",
+     "status": "confirmed_web",
+     "detail": "page mentions halal",
+     "source": "https://pakwanrestaurant.com/oferrell/",
+     "quote": "All the meat we serve is halal (zabiha).",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6d4dca74",
+   "parent": "d708ea22",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 3.6,
+   "input": {
+    "user": "Restaurant: Pakwan\nURL: https://pakwanrestaurant.com/oferrell/\nQuestions (use the part before ':' as field):\n- diet:gluten_free: does the restaurant serve gluten-free food?\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Pakwan O'Farrell. Pakistani and Indian food. All the meat we serve is halal (zabiha). Vegetarian curries every day. Open daily 11am to 11pm."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9abf159d",
+   "parent": "df9fff2b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.7,
+   "input": {
+    "restaurant": "Pharaohs Mediterranean Sandwiches",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "28e1f17e",
+   "parent": "9abf159d",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.7,
+   "input": {
+    "query": "\"Pharaohs Mediterranean Sandwiches\" San Francisco gluten-free halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "aaac2171",
+   "parent": "9abf159d",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.8,
+   "input": {
+    "url": "http://pharaohssf.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ff99f7fe",
+   "parent": "df9fff2b",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 3.8,
+   "input": {
+    "query": "gluten-free halal restaurant Union Square San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "28877e41",
+   "parent": "ff99f7fe",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.8,
+   "input": {
+    "query": "gluten-free halal restaurant Union Square San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9b0c8313",
+   "parent": "df9fff2b",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 4.0,
+   "input": {
+    "area": [
+     "Russian Hill",
+     "Hayes Valley",
+     "Japantown",
+     "Mission Bay",
+     "Fisherman's Wharf",
+     "Pacific Heights",
+     "Lower Haight",
+     "Cow Hollow",
+     "NoPa",
+     "Marina",
+     "Potrero Hill",
+     "Mission"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 52,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Town's End Restaurant & Bakery",
+      "why": [
+       "listed hours '08:00-14:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Hazie's",
+      3.5
+     ],
+     [
+      "Giola Pizzeria",
+      2.5
+     ],
+     [
+      "Nara",
+      2.5
+     ],
+     [
+      "Rosamunde Sausage Grill",
+      2.5
+     ],
+     [
+      "Abrazo",
+      2.0
+     ],
+     [
+      "C\u00f4te Ouest Bistro",
+      2.0
+     ],
+     [
+      "Fin Thai Eatery",
+      2.0
+     ],
+     [
+      "Lemongrass",
+      2.0
+     ],
+     [
+      "Leopold's",
+      2.0
+     ],
+     [
+      "McCormick & Schmick's",
+      2.0
+     ],
+     [
+      "Aaha Indian Cuisine",
+      1.0
+     ],
+     [
+      "Asa Sushi",
+      1.0
+     ],
+     [
+      "Beit Rima",
+      1.0
+     ],
+     [
+      "Bistro Aix",
+      1.0
+     ],
+     [
+      "Delfina",
+      1.0
+     ],
+     [
+      "El Rancho Grande",
+      1.0
+     ],
+     [
+      "Flour + Water",
+      1.0
+     ],
+     [
+      "Goat Hill Pizza",
+      1.0
+     ],
+     [
+      "Hard Rock Cafe",
+      1.0
+     ],
+     [
+      "Heirloom Cafe",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.6
+  },
+  {
+   "id": "03076ba5",
+   "parent": "df9fff2b",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 5.7,
+   "found": []
+  },
+  {
+   "id": "59b24bdb",
+   "parent": "df9fff2b",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 5.7,
+   "input": {
+    "ranked": [
+     "Burma Love",
+     "Pakwan",
+     "Mashaallah",
+     "Pharaohs Mediterranean Sandwiches",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Caf\u00e9 de la Presse"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Burma Love",
+     "Pakwan",
+     "Mashaallah"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fe5a1efa",
+   "parent": "df9fff2b",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 5.8,
+   "input": {
+    "group": {
+     "size": 6,
+     "neighborhood": "Union Square",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "gluten_free",
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Burma Love",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "burmese"
+      ],
+      "phone": "+1 415-764-4965",
+      "website": "https://www.burmalove.co/",
+      "why": [
+       "nearby in SoMa",
+       "gluten-free listed (needs re-check)",
+       "gluten-free options confirmed (web)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "confirmed_web",
+        "detail": "page mentions gluten-free"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Pakwan",
+      "neighborhood": "Tenderloin",
+      "cuisines": [
+       "indian",
+       "pakistani"
+      ],
+      "phone": "+1 415-776-0160",
+      "website": "https://pakwanrestaurant.com/oferrell/",
+      "why": [
+       "nearby in Tenderloin",
+       "halal listed (needs re-check)",
+       "halal options confirmed (web)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "confirmed_web",
+        "detail": "page mentions halal"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Mashaallah",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "pakistani"
+      ],
+      "phone": "+1 510-685-5254",
+      "website": "https://www.mashallahhalalfood.com",
+      "why": [
+       "nearby in SoMa",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Union Square that serves gluten-free and halal for 6 on Fri Dec 11 at 7:00 PM. These are the closest options worth a call.\nStart with Burma Love (SoMa): nearby in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nFor Burma Love I couldn't confirm halal options, hours that day. Call +1 415-764-4965 before you go.\nI couldn't confirm gluten-free options, hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254."
+   },
+   "latency_ms": 1.2
+  },
+  {
+   "id": "213a71ef",
+   "parent": "fe5a1efa",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 5.9,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 6,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"gluten_free\",\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Burma Love\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"burmese\"\n   ],\n   \"phone\": \"+1 415-764-4965\",\n   \"website\": \"https://www.burmalove.co/\",\n   \"why\": [\n    \"nearby in SoMa\",\n    \"gluten-free listed (needs re-check)\",\n    \"gluten-free options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions gluten-free\"\n    },\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"halal options\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \""
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "d74a7849c149",
+  "latency_ms": 7,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.extract",
+   "llm.extract",
+   "llm.write"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: lint
+        run: pip install ruff && ruff check app evals tests kb
+      - run: python -m pytest -q tests
+      - name: offline evals (deterministic tiers, replayed web)
+        run: python -m evals.run --llm off --out ci
+      - name: regression gate
+        run: python -m evals.gate evals/results/ci

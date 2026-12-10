@@ -1,0 +1,1009 @@
+{
+ "request": {
+  "neighborhood": "Financial District",
+  "party_size": 2,
+  "cuisines": [],
+  "dietary": [
+   "kosher"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "12:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "kosher"
+  ],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Financial District",
+   "Chinatown",
+   "North Beach",
+   "Union Square",
+   "Nob Hill"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1355379951",
+    "name": "Cotogna",
+    "website": "https://www.cotognasf.com/",
+    "phone": "+1 415-775-8508",
+    "address": "490 Pacific Avenue",
+    "neighborhood": "Financial District",
+    "cuisines": [
+     "italian"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Financial District"
+    ],
+    "evidence": [
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Financial District"
+   ],
+   "caveats": [
+    "kosher options: no kosher information; web check found nothing",
+    "hours that day: open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Cotogna at +1 415-775-8508: Do you have kosher options for one of us? What on the menu works? Are you open on Friday, December 11 around 12:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1990302438",
+    "name": "Epic Steak",
+    "website": "https://www.epicsteak.com/",
+    "phone": "+1 415-369-9955",
+    "address": "369 The Embarcadero",
+    "neighborhood": "Financial District",
+    "cuisines": [],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Financial District"
+    ],
+    "evidence": [
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Financial District"
+   ],
+   "caveats": [
+    "kosher options: no kosher information; web check found nothing",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Epic Steak at +1 415-369-9955: Do you have kosher options for one of us? What on the menu works? Are you open on Friday, December 11 around 12:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n709871143",
+    "name": "Henry's Hunan",
+    "website": "https://www.henryshunanrestaurant.com/",
+    "phone": "+1 415-956-7727",
+    "address": null,
+    "neighborhood": "Financial District",
+    "cuisines": [],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Financial District"
+    ],
+    "evidence": [
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:kosher",
+      "status": "unknown",
+      "detail": "no kosher information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Financial District"
+   ],
+   "caveats": [
+    "kosher options: no kosher information; web check found nothing",
+    "hours that day: open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Henry's Hunan at +1 415-956-7727: Do you have kosher options for one of us? What on the menu works? Are you open on Friday, December 11 around 12:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "Straight answer: I couldn't confirm a place near Financial District that serves kosher for 2 on Fri Dec 11 at 12:00 PM. These are the closest options worth a call.\nStart with Cotogna (Financial District): in Financial District.\nBackup: Epic Steak (Financial District): in Financial District.\nBackup: Henry's Hunan (Financial District): in Financial District.\nFor Cotogna I couldn't confirm kosher options, hours that day. Call +1 415-775-8508 before you go.\nFor Epic Steak I couldn't confirm kosher options, hours that day. Call +1 415-369-9955 before you go.\nFor Henry's Hunan I couldn't confirm kosher options, hours that day. Call +1 415-956-7727 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Cotogna: diet:kosher: unknown (no kosher information)",
+  "Cotogna: hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown))",
+  "Epic Steak: diet:kosher: unknown (no kosher information)",
+  "Epic Steak: hours: unknown (no hours listed)",
+  "Henry's Hunan: diet:kosher: unknown (no kosher information)",
+  "Henry's Hunan: hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown))",
+  "Kokkari Estiatorio: diet:kosher: unknown (no kosher information)",
+  "Kokkari Estiatorio: hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-14:30,17:00-22:00; Fr 11:30-14:30,17:00-23:00; Sa,Su 17:00-23:00' (last checked date unknown))",
+  "no place in my data near Financial District is confirmed for kosher"
+ ],
+ "trace": [
+  {
+   "id": "94969064",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Financial District",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [
+     "kosher"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "12:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 5.2
+  },
+  {
+   "id": "d7528fe5",
+   "parent": "94969064",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Financial District",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [
+     "kosher"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "12:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "kosher"
+    ],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Financial District",
+     "Chinatown",
+     "North Beach",
+     "Union Square",
+     "Nob Hill"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "ae810172",
+   "parent": "94969064",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Financial District",
+     "Chinatown",
+     "North Beach",
+     "Union Square",
+     "Nob Hill"
+    ],
+    "diets": [
+     "kosher"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 50,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not kosher"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "why": [
+       "listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Ryoko's",
+      "why": [
+       "listed hours 'Mo-Sa 18:00-23:30; Su 18:00-22:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "ABSteak",
+      "why": [
+       "listed hours 'Tu-Th 17:30-20:30; Fr,Sa 17:00-21:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Bouche",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Monte's Bar",
+      "why": [
+       "listed hours 'Mo-Su 16:00-22:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Cotogna",
+      3.0
+     ],
+     [
+      "Epic Steak",
+      3.0
+     ],
+     [
+      "Henry's Hunan",
+      3.0
+     ],
+     [
+      "Kokkari Estiatorio",
+      3.0
+     ],
+     [
+      "Per Diem",
+      3.0
+     ],
+     [
+      "Schroeder's Restaurant",
+      3.0
+     ],
+     [
+      "Tadich Grill",
+      3.0
+     ],
+     [
+      "Yank Sing",
+      3.0
+     ]
+    ]
+   },
+   "latency_ms": 1.4
+  },
+  {
+   "id": "ceb4ca32",
+   "parent": "94969064",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.8,
+   "input": {
+    "candidates": [
+     "Cotogna",
+     "Epic Steak",
+     "Henry's Hunan",
+     "Kokkari Estiatorio",
+     "Per Diem",
+     "Schroeder's Restaurant",
+     "Tadich Grill",
+     "Yank Sing"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Cotogna": [
+      "diet:kosher: unknown (no kosher information)",
+      "hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown))"
+     ],
+     "Epic Steak": [
+      "diet:kosher: unknown (no kosher information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Henry's Hunan": [
+      "diet:kosher: unknown (no kosher information)",
+      "hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown))"
+     ],
+     "Kokkari Estiatorio": [
+      "diet:kosher: unknown (no kosher information)",
+      "hours: stale_kb (open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-14:30,17:00-22:00; Fr 11:30-14:30,17:00-23:00; Sa,Su 17:00-23:00' (last checked date unknown))"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fbc5c65b",
+   "parent": "94969064",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.9,
+   "input": {
+    "restaurant": "Cotogna",
+    "need": [
+     "diet:kosher",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "73e68847",
+   "parent": "fbc5c65b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.9,
+   "input": {
+    "query": "\"Cotogna\" San Francisco kosher hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "d8c99dc5",
+   "parent": "fbc5c65b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.9,
+   "input": {
+    "url": "https://www.cotognasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7f37ea61",
+   "parent": "94969064",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.0,
+   "input": {
+    "restaurant": "Epic Steak",
+    "need": [
+     "diet:kosher",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e059f8d2",
+   "parent": "7f37ea61",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.0,
+   "input": {
+    "query": "\"Epic Steak\" San Francisco kosher hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "86c5f323",
+   "parent": "7f37ea61",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.0,
+   "input": {
+    "url": "https://www.epicsteak.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d975053f",
+   "parent": "94969064",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.1,
+   "input": {
+    "restaurant": "Henry's Hunan",
+    "need": [
+     "diet:kosher",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "eb06ad7e",
+   "parent": "d975053f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.1,
+   "input": {
+    "query": "\"Henry's Hunan\" San Francisco kosher hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "da44c2f6",
+   "parent": "d975053f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.1,
+   "input": {
+    "url": "https://www.henryshunanrestaurant.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ecb8c5f8",
+   "parent": "94969064",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.2,
+   "input": {
+    "restaurant": "Kokkari Estiatorio",
+    "need": [
+     "diet:kosher",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "4aeee110",
+   "parent": "ecb8c5f8",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.2,
+   "input": {
+    "query": "\"Kokkari Estiatorio\" San Francisco kosher hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4be56443",
+   "parent": "ecb8c5f8",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.2,
+   "input": {
+    "url": "https://kokkari.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "3efd8d5b",
+   "parent": "94969064",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 2.2,
+   "input": {
+    "query": "kosher restaurant Financial District San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e3bef1c9",
+   "parent": "3efd8d5b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.3,
+   "input": {
+    "query": "kosher restaurant Financial District San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d2deccd2",
+   "parent": "94969064",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 2.4,
+   "input": {
+    "area": [
+     "Tenderloin",
+     "Russian Hill",
+     "SoMa",
+     "Polk Gulch",
+     "Fisherman's Wharf",
+     "Civic Center",
+     "Mission Bay",
+     "Japantown",
+     "Hayes Valley",
+     "Pacific Heights",
+     "Cow Hollow",
+     "Marina"
+    ],
+    "diets": [
+     "kosher"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 51,
+    "excluded": [
+     {
+      "name": "Suppenk\u00fcche",
+      "why": [
+       "listed hours 'Mo-Th 17:00-21:00; Fr 17:00-22:00; Sa 15:00-22:00; Su 15:00-20:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Marrakech",
+      "why": [
+       "listed hours 'Su,Mo-Th 17:00-24:00; Fr-Sa 17:00-02:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Nara Sushi",
+      "why": [
+       "listed hours 'Su-Th 17:00-23:00; Fr,Sa 17:00-24:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Isa",
+      "why": [
+       "listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Abrazo",
+      "why": [
+       "listed hours 'Tu-Sa 17:30-22:00; Su 17:00-21:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Moya Cafe",
+      "why": [
+       "listed hours 'Mo-Sa 17:30-20:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Ristorante Parma",
+      "why": [
+       "listed hours 'Mo-Sa 17:00-22:30' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Morella",
+      "why": [
+       "listed hours 'Tu-Th 16:30-22:00; Fr 16:00-23:00; Sa 10:00-15:00,16:30-23:00; Su 10:00-15:00; 16:30-22:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     },
+     {
+      "name": "Bistro Aix",
+      "why": [
+       "listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' say closed Fri Dec 11, 12:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Tratto",
+      4.5
+     ],
+     [
+      "Pakwan",
+      3.0
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      3.0
+     ],
+     [
+      "Shalimar",
+      3.0
+     ],
+     [
+      "Son & Garden",
+      3.0
+     ],
+     [
+      "Zzan",
+      3.0
+     ],
+     [
+      "Giola Pizzeria",
+      2.5
+     ],
+     [
+      "Hazie's",
+      2.5
+     ],
+     [
+      "Asa Sushi",
+      1.0
+     ],
+     [
+      "Ben Thai Cafe",
+      1.0
+     ],
+     [
+      "Burma Love",
+      1.0
+     ],
+     [
+      "Chaat Corner",
+      1.0
+     ],
+     [
+      "Chao Pescao",
+      1.0
+     ],
+     [
+      "Colombini",
+      1.0
+     ],
+     [
+      "C\u00f4te Ouest Bistro",
+      1.0
+     ],
+     [
+      "Donburi Ya",
+      1.0
+     ],
+     [
+      "Fin Thai Eatery",
+      1.0
+     ],
+     [
+      "Hard Rock Cafe",
+      1.0
+     ],
+     [
+      "Himalayan Cuisine",
+      1.0
+     ],
+     [
+      "IHOP",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.5
+  },
+  {
+   "id": "ca436fa4",
+   "parent": "94969064",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 4.0,
+   "found": []
+  },
+  {
+   "id": "f3615704",
+   "parent": "94969064",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 4.0,
+   "input": {
+    "ranked": [
+     "Cotogna",
+     "Epic Steak",
+     "Henry's Hunan",
+     "Kokkari Estiatorio",
+     "Per Diem",
+     "Schroeder's Restaurant",
+     "Tadich Grill",
+     "Yank Sing"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Cotogna",
+     "Epic Steak",
+     "Henry's Hunan"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "38474bca",
+   "parent": "94969064",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 4.0,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Financial District",
+     "date": "2026-12-11",
+     "time": "12:00",
+     "holiday": null,
+     "diets": [
+      "kosher"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Cotogna",
+      "neighborhood": "Financial District",
+      "cuisines": [
+       "italian"
+      ],
+      "phone": "+1 415-775-8508",
+      "website": "https://www.cotognasf.com/",
+      "why": [
+       "in Financial District"
+      ],
+      "checks": {
+       "diet:kosher": {
+        "status": "unknown",
+        "detail": "no kosher information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "kosher options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Epic Steak",
+      "neighborhood": "Financial District",
+      "cuisines": [],
+      "phone": "+1 415-369-9955",
+      "website": "https://www.epicsteak.com/",
+      "why": [
+       "in Financial District"
+      ],
+      "checks": {
+       "diet:kosher": {
+        "status": "unknown",
+        "detail": "no kosher information; web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "kosher options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Henry's Hunan",
+      "neighborhood": "Financial District",
+      "cuisines": [],
+      "phone": "+1 415-956-7727",
+      "website": "https://www.henryshunanrestaurant.com/",
+      "why": [
+       "in Financial District"
+      ],
+      "checks": {
+       "diet:kosher": {
+        "status": "unknown",
+        "detail": "no kosher information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 12:00 PM per listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "kosher options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Financial District that serves kosher for 2 on Fri Dec 11 at 12:00 PM. These are the closest options worth a call.\nStart with Cotogna (Financial District): in Financial District.\nBackup: Epic Steak (Financial District): in Financial District.\nBackup: Henry's Hunan (Financial District): in Financial District.\nFor Cotogna I couldn't confirm kosher options, hours that day. Call +1 415-775-8508 before you go.\nFor Epic Steak I couldn't confirm kosher options, hours that day. Call +1 415-369-9955 before you go.\nFor Henry's Hunan I couldn't confirm kosher options, hours that day. Call +1 415-956-7727 before you go."
+   },
+   "latency_ms": 1.1
+  },
+  {
+   "id": "2492920d",
+   "parent": "38474bca",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 4.1,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Financial District\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"12:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"kosher\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Cotogna\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-775-8508\",\n   \"website\": \"https://www.cotognasf.com/\",\n   \"why\": [\n    \"in Financial District\"\n   ],\n   \"checks\": {\n    \"diet:kosher\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no kosher information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 12:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 17:00-21:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"kosher options\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Epic Steak\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [],\n   \"phone\": \"+1 415-369-9955\",\n   \"website\": \"https://www.epicsteak.com/\",\n   \"why\": [\n    \"in Financial District\"\n   ],\n   \"checks\": {\n    \"diet:kosher\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no kosher information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"kosher options\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "6fab213d819a",
+  "latency_ms": 5,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

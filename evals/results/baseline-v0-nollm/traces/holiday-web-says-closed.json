@@ -1,0 +1,1002 @@
+{
+ "request": {
+  "neighborhood": "Haight-Ashbury",
+  "party_size": 4,
+  "cuisines": [],
+  "dietary": [
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-25",
+  "time": "18:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 4,
+  "when_is_holiday": "Christmas Day",
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Haight-Ashbury",
+   "Cole Valley",
+   "NoPa",
+   "Castro",
+   "Lower Haight"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1932984609",
+    "name": "Cha Cha Cha",
+    "website": "https://www.chachachasf.com/",
+    "phone": "+1 415-386-7670",
+    "address": "1801 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "caribbean",
+     "cuban",
+     "tapas"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Haight-Ashbury"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Cha Cha Cha at +1 415-386-7670: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 25 (Christmas Day) around 18:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1957272522",
+    "name": "Fish in the Box",
+    "website": "https://www.fishinthebox-sf.com/",
+    "phone": "+1 415-563-2828",
+    "address": "800 Masonic Avenue",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "japanese",
+     "sushi",
+     "poke",
+     "donburi"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Haight-Ashbury"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-21"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-21"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Fish in the Box at +1 415-563-2828: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 25 (Christmas Day) around 18:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2321299142",
+    "name": "Anchor Oyster Bar",
+    "website": "http://anchoroysterbar.com",
+    "phone": "+1 415-431-3990",
+    "address": "579 Castro Street",
+    "neighborhood": "Castro",
+    "cuisines": [
+     "seafood"
+    ],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in Castro"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Castro"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Anchor Oyster Bar at +1 415-431-3990: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 25 (Christmas Day) around 18:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "Straight answer: I couldn't confirm a place near Haight-Ashbury that serves halal for 4 on Fri Dec 25 at 6:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury.\nBackup: Anchor Oyster Bar (Castro): nearby in Castro.\nFor Cha Cha Cha I couldn't confirm halal options, hours that day. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options, hours that day. Call +1 415-563-2828 before you go.\nFor Anchor Oyster Bar I couldn't confirm halal options, hours that day. Call +1 415-431-3990 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Abu Salim Middle Eastern Grill: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Cha Cha Cha: diet:halal: unknown (no halal information)",
+  "Cha Cha Cha: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Fish in the Box: diet:halal: unknown (no halal information)",
+  "Fish in the Box: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Anchor Oyster Bar: diet:halal: unknown (no halal information)",
+  "Anchor Oyster Bar: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "no place in my data near Haight-Ashbury is confirmed for halal"
+ ],
+ "trace": [
+  {
+   "id": "4fbb0690",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 4,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 6.1
+  },
+  {
+   "id": "85ac0fde",
+   "parent": "4fbb0690",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 4,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 4,
+    "when_is_holiday": "Christmas Day",
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "3bbd8800",
+   "parent": "4fbb0690",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 23,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 25, 6:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Abu Salim Middle Eastern Grill",
+      5.5
+     ],
+     [
+      "Cha Cha Cha",
+      3.0
+     ],
+     [
+      "Fish in the Box",
+      3.0
+     ],
+     [
+      "Anchor Oyster Bar",
+      1.0
+     ],
+     [
+      "Beit Rima",
+      1.0
+     ],
+     [
+      "Beit Rima",
+      1.0
+     ],
+     [
+      "Blue Barn Cole Valley",
+      1.0
+     ],
+     [
+      "Dinosaurs",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 0.8
+  },
+  {
+   "id": "97bae3a8",
+   "parent": "4fbb0690",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "candidates": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Anchor Oyster Bar",
+     "Beit Rima",
+     "Beit Rima",
+     "Blue Barn Cole Valley",
+     "Dinosaurs"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Abu Salim Middle Eastern Grill": [
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Cha Cha Cha": [
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Fish in the Box": [
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Anchor Oyster Bar": [
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8277f34f",
+   "parent": "4fbb0690",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "restaurant": "Abu Salim Middle Eastern Grill",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "hours",
+      "status": "contradicted",
+      "detail": "page says closed on Christmas Day",
+      "source": "https://www.abusalimsf.com/home",
+      "quote": "Holiday notice: we are closed on Christmas Day (December 25) and reopen December 26.",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 1.0
+  },
+  {
+   "id": "58993cc6",
+   "parent": "8277f34f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "query": "\"Abu Salim Middle Eastern Grill\" San Francisco Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "da65f8a9",
+   "parent": "8277f34f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "url": "https://www.abusalimsf.com/home"
+   },
+   "status": "ok",
+   "output": "216 chars",
+   "latency_ms": 0.4
+  },
+  {
+   "id": "24eec4a8",
+   "parent": "8277f34f",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 2.0,
+   "input": {
+    "url": "https://www.abusalimsf.com/home",
+    "fields": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "hours",
+     "status": "contradicted",
+     "detail": "page says closed on Christmas Day",
+     "source": "https://www.abusalimsf.com/home",
+     "quote": "Holiday notice: we are closed on Christmas Day (December 25) and reopen December 26.",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "cb7e95df",
+   "parent": "24eec4a8",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 2.0,
+   "input": {
+    "user": "Restaurant: Abu Salim Middle Eastern Grill\nURL: https://www.abusalimsf.com/home\nQuestions (use the part before ':' as field):\n- hours: is it open on Christmas Day?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Abu Salim Middle Eastern Grill. Halal Middle Eastern grill on Haight Street. Holiday notice: we are closed on Christmas Day (December 25) and reopen December 26."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2ebfa76b",
+   "parent": "4fbb0690",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.3,
+   "input": {
+    "restaurant": "Cha Cha Cha",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "fcfdbb4b",
+   "parent": "2ebfa76b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.3,
+   "input": {
+    "query": "\"Cha Cha Cha\" San Francisco halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f7ec7b3b",
+   "parent": "2ebfa76b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.4,
+   "input": {
+    "url": "https://www.chachachasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "6e6445e4",
+   "parent": "4fbb0690",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "restaurant": "Fish in the Box",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "647fb2b7",
+   "parent": "6e6445e4",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "query": "\"Fish in the Box\" San Francisco halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c0c6eccf",
+   "parent": "6e6445e4",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "url": "https://www.fishinthebox-sf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8b872ee1",
+   "parent": "4fbb0690",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Anchor Oyster Bar",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bece2564",
+   "parent": "8b872ee1",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Anchor Oyster Bar\" San Francisco halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e6bc36fa",
+   "parent": "8b872ee1",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "http://anchoroysterbar.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a55cb332",
+   "parent": "4fbb0690",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "query": "halal restaurant Haight-Ashbury San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "9db42e21",
+   "parent": "a55cb332",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "query": "halal restaurant Haight-Ashbury San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5667782c",
+   "parent": "4fbb0690",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "area": [
+     "Inner Sunset",
+     "Inner Richmond",
+     "Hayes Valley",
+     "Japantown",
+     "Noe Valley",
+     "Forest Hill",
+     "Pacific Heights",
+     "Civic Center",
+     "Mission",
+     "Cow Hollow",
+     "Polk Gulch",
+     "Tenderloin"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 55,
+    "excluded": [
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 25, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Subs, Inc.",
+      "why": [
+       "listed hours 'Mo-Su 10:30-18:00' say closed Fri Dec 25, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Pancake Boy",
+      "why": [
+       "listed hours 'Mo-Su 09:00-14:00' say closed Fri Dec 25, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Art's Cafe",
+      "why": [
+       "listed hours 'Tu-Su 07:30-15:00' say closed Fri Dec 25, 6:00 PM"
+      ]
+     },
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 25, 6:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Inle Burmese Cuisine",
+      3.0
+     ],
+     [
+      "Aaha Indian Cuisine",
+      1.0
+     ],
+     [
+      "B Star",
+      1.0
+     ],
+     [
+      "Barney's Gourmet Hamburgers",
+      1.0
+     ],
+     [
+      "Ben Thai Cafe",
+      1.0
+     ],
+     [
+      "Bonita",
+      1.0
+     ],
+     [
+      "Burma Superstar",
+      1.0
+     ],
+     [
+      "Cantina Los Mayos",
+      1.0
+     ],
+     [
+      "Chao Pescao",
+      1.0
+     ],
+     [
+      "Chouchou",
+      1.0
+     ],
+     [
+      "Colombini",
+      1.0
+     ],
+     [
+      "C\u00f4te Ouest Bistro",
+      1.0
+     ],
+     [
+      "Delfina",
+      1.0
+     ],
+     [
+      "Fiore Caff\u00e8",
+      1.0
+     ],
+     [
+      "Flour + Water",
+      1.0
+     ],
+     [
+      "Genki Ramen",
+      1.0
+     ],
+     [
+      "Giola Pizzeria",
+      1.0
+     ],
+     [
+      "Giorgio's Pizza",
+      1.0
+     ],
+     [
+      "Hazie's",
+      1.0
+     ],
+     [
+      "Heirloom Cafe",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.6
+  },
+  {
+   "id": "a2603188",
+   "parent": "4fbb0690",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 4.7,
+   "found": []
+  },
+  {
+   "id": "d965e75c",
+   "parent": "4fbb0690",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 4.7,
+   "input": {
+    "ranked": [
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Anchor Oyster Bar",
+     "Beit Rima",
+     "Beit Rima",
+     "Blue Barn Cole Valley",
+     "Dinosaurs"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Anchor Oyster Bar"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f30e6acc",
+   "parent": "4fbb0690",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 4.8,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Haight-Ashbury",
+     "date": "2026-12-25",
+     "time": "18:00",
+     "holiday": "Christmas Day",
+     "diets": [
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Cha Cha Cha",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "caribbean",
+       "cuban",
+       "tapas"
+      ],
+      "phone": "+1 415-386-7670",
+      "website": "https://www.chachachasf.com/",
+      "why": [
+       "in Haight-Ashbury"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Fish in the Box",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "japanese",
+       "sushi",
+       "poke",
+       "donburi"
+      ],
+      "phone": "+1 415-563-2828",
+      "website": "https://www.fishinthebox-sf.com/",
+      "why": [
+       "in Haight-Ashbury"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Anchor Oyster Bar",
+      "neighborhood": "Castro",
+      "cuisines": [
+       "seafood"
+      ],
+      "phone": "+1 415-431-3990",
+      "website": "http://anchoroysterbar.com",
+      "why": [
+       "nearby in Castro"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Haight-Ashbury that serves halal for 4 on Fri Dec 25 at 6:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury.\nBackup: Anchor Oyster Bar (Castro): nearby in Castro.\nFor Cha Cha Cha I couldn't confirm halal options, hours that day. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options, hours that day. Call +1 415-563-2828 before you go.\nFor Anchor Oyster Bar I couldn't confirm halal options, hours that day. Call +1 415-431-3990 before you go."
+   },
+   "latency_ms": 1.4
+  },
+  {
+   "id": "8c1839be",
+   "parent": "f30e6acc",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 4.9,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-25\",\n  \"time\": \"18:00\",\n  \"holiday\": \"Christmas Day\",\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but Christmas Day hours are not listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"halal options\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Fish in the Box\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"japanese\",\n    \"sushi\",\n    \"poke\",\n    \"donburi\"\n   ],\n   \"phone\": \"+1 415-563-2828\",\n   \"website\": \"https://www.fishinthebox-sf.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but Christmas Day hours are not listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\""
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "560601cc39fc",
+  "latency_ms": 6,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.extract",
+   "llm.write"
+  ]
+ }
+}

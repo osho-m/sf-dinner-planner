@@ -1,0 +1,733 @@
+{
+ "request": {
+  "neighborhood": "Presidio",
+  "party_size": 6,
+  "cuisines": [
+   "french"
+  ],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 6,
+  "when_is_holiday": null,
+  "cuisines": [
+   "french"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Presidio"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n2071647990",
+    "name": "C\u00f4te Ouest Bistro",
+    "website": "https://www.coteouestbistro.com",
+    "phone": "+1 415-896-4709",
+    "address": "2953 Baker Street",
+    "neighborhood": "Cow Hollow",
+    "cuisines": [
+     "french"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "nearby in Cow Hollow",
+     "matches cuisine",
+     "takes reservations"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2024-07-12"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2024-07-12"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Cow Hollow",
+    "matches cuisine",
+    "takes reservations"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12); web check found nothing"
+   ],
+   "call_script": "Call C\u00f4te Ouest Bistro at +1 415-896-4709: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2340083268",
+    "name": "Bistro Aix",
+    "website": "https://www.bistroaix.com/",
+    "phone": "+1 415-202-0100",
+    "address": null,
+    "neighborhood": "Marina",
+    "cuisines": [
+     "french"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Marina",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Marina",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Bistro Aix at +1 415-202-0100: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1419473685",
+    "name": "Isa",
+    "website": "https://www.isarestaurant.com/",
+    "phone": "+1 415-567-9588",
+    "address": "3324 Steiner Street",
+    "neighborhood": "Marina",
+    "cuisines": [
+     "french"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Marina",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Marina",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Isa at +1 415-567-9588: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": true,
+ "message": "For 6 in Presidio on Sat Dec 12 at 7:00 PM, my first choice is C\u00f4te Ouest Bistro (Cow Hollow): nearby in Cow Hollow; matches cuisine; takes reservations.\nBackup: Bistro Aix (Marina): nearby in Marina; matches cuisine.\nBackup: Isa (Marina): nearby in Marina; matches cuisine.\nI looked beyond Presidio because my data is thin there.\nI couldn't confirm hours that day for these, so call ahead: C\u00f4te Ouest Bistro +1 415-896-4709; Bistro Aix +1 415-202-0100; Isa +1 415-567-9588.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "C\u00f4te Ouest Bistro: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12))",
+  "Bistro Aix: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown))",
+  "Isa: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown))",
+  "Sonamu: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Tu,Th-Su 11:30-22:00; We off' (last checked 2024-10-15))"
+ ],
+ "trace": [
+  {
+   "id": "0a62dd9a",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Presidio",
+    "party_size": 6,
+    "cuisines": [
+     "french"
+    ],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 2.7
+  },
+  {
+   "id": "714dafd0",
+   "parent": "0a62dd9a",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Presidio",
+    "party_size": 6,
+    "cuisines": [
+     "french"
+    ],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 6,
+    "when_is_holiday": null,
+    "cuisines": [
+     "french"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Presidio"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "32084cb0",
+   "parent": "0a62dd9a",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Presidio"
+    ],
+    "diets": [],
+    "cuisines": [
+     "french"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 1,
+    "excluded": [
+     {
+      "name": "Ironwoods",
+      "why": [
+       "listed hours 'Mo-Su 07:30-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "4dd659e7",
+   "parent": "0a62dd9a",
+   "name": "widen_area",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 0.5,
+   "reason": "only 0 candidates in ['Presidio']"
+  },
+  {
+   "id": "35c49c51",
+   "parent": "0a62dd9a",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.5,
+   "input": {
+    "area": [
+     "Presidio",
+     "Inner Richmond",
+     "Cow Hollow",
+     "Marina",
+     "Pacific Heights",
+     "Outer Richmond",
+     "NoPa"
+    ],
+    "diets": [],
+    "cuisines": [
+     "french"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 25,
+    "excluded": [
+     {
+      "name": "Ironwoods",
+      "why": [
+       "listed hours 'Mo-Su 07:30-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Lou's Cafe",
+      "why": [
+       "listed hours 'Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su 09:00-16:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "C\u00f4te Ouest Bistro",
+      5.0
+     ],
+     [
+      "Bistro Aix",
+      4.0
+     ],
+     [
+      "Isa",
+      4.0
+     ],
+     [
+      "Cantina Los Mayos",
+      2.5
+     ],
+     [
+      "Sonamu",
+      2.0
+     ],
+     [
+      "Asa Sushi",
+      1.0
+     ],
+     [
+      "B Star",
+      1.0
+     ],
+     [
+      "Burma Superstar",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 0.8
+  },
+  {
+   "id": "e14c8f24",
+   "parent": "0a62dd9a",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "candidates": [
+     "C\u00f4te Ouest Bistro",
+     "Bistro Aix",
+     "Isa",
+     "Cantina Los Mayos",
+     "Sonamu",
+     "Asa Sushi",
+     "B Star",
+     "Burma Superstar"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "C\u00f4te Ouest Bistro": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12))"
+     ],
+     "Bistro Aix": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown))"
+     ],
+     "Isa": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown))"
+     ],
+     "Sonamu": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Tu,Th-Su 11:30-22:00; We off' (last checked 2024-10-15))"
+     ]
+    },
+    "kb_enough_for": [
+     "Cantina Los Mayos"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e2b12d5b",
+   "parent": "0a62dd9a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "restaurant": "C\u00f4te Ouest Bistro",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7a4eb642",
+   "parent": "e2b12d5b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "query": "\"C\u00f4te Ouest Bistro\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ca42d72e",
+   "parent": "e2b12d5b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.4,
+   "input": {
+    "url": "https://www.coteouestbistro.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0a03729a",
+   "parent": "0a62dd9a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.5,
+   "input": {
+    "restaurant": "Bistro Aix",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "912e3640",
+   "parent": "0a03729a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.5,
+   "input": {
+    "query": "\"Bistro Aix\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "bcbb2cdb",
+   "parent": "0a03729a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.5,
+   "input": {
+    "url": "https://www.bistroaix.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9ae6704f",
+   "parent": "0a62dd9a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "restaurant": "Isa",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5cd91c9b",
+   "parent": "9ae6704f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "query": "\"Isa\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "286cf7fd",
+   "parent": "9ae6704f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "url": "https://www.isarestaurant.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "31d39ced",
+   "parent": "0a62dd9a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "restaurant": "Sonamu",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "89994b51",
+   "parent": "31d39ced",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "query": "\"Sonamu\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "293fed30",
+   "parent": "31d39ced",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.7,
+   "input": {
+    "url": "https://www.sonamusf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "68433d92",
+   "parent": "0a62dd9a",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.7,
+   "input": {
+    "ranked": [
+     "C\u00f4te Ouest Bistro",
+     "Bistro Aix",
+     "Isa",
+     "Cantina Los Mayos",
+     "Sonamu",
+     "Asa Sushi",
+     "B Star",
+     "Burma Superstar"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "C\u00f4te Ouest Bistro",
+     "Bistro Aix",
+     "Isa"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e12dd610",
+   "parent": "0a62dd9a",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.8,
+   "input": {
+    "group": {
+     "size": 6,
+     "neighborhood": "Presidio",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "C\u00f4te Ouest Bistro",
+      "neighborhood": "Cow Hollow",
+      "cuisines": [
+       "french"
+      ],
+      "phone": "+1 415-896-4709",
+      "website": "https://www.coteouestbistro.com",
+      "why": [
+       "nearby in Cow Hollow",
+       "matches cuisine",
+       "takes reservations"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Bistro Aix",
+      "neighborhood": "Marina",
+      "cuisines": [
+       "french"
+      ],
+      "phone": "+1 415-202-0100",
+      "website": "https://www.bistroaix.com/",
+      "why": [
+       "nearby in Marina",
+       "matches cuisine"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Isa",
+      "neighborhood": "Marina",
+      "cuisines": [
+       "french"
+      ],
+      "phone": "+1 415-567-9588",
+      "website": "https://www.isarestaurant.com/",
+      "why": [
+       "nearby in Marina",
+       "matches cuisine"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 17:30-22:00;Sa 17:00-22:00;Su 17:00-21:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": true,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 6 in Presidio on Sat Dec 12 at 7:00 PM, my first choice is C\u00f4te Ouest Bistro (Cow Hollow): nearby in Cow Hollow; matches cuisine; takes reservations.\nBackup: Bistro Aix (Marina): nearby in Marina; matches cuisine.\nBackup: Isa (Marina): nearby in Marina; matches cuisine.\nI looked beyond Presidio because my data is thin there.\nI couldn't confirm hours that day for these, so call ahead: C\u00f4te Ouest Bistro +1 415-896-4709; Bistro Aix +1 415-202-0100; Isa +1 415-567-9588."
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "8b4dec41",
+   "parent": "e12dd610",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.9,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 6,\n  \"neighborhood\": \"Presidio\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"C\\u00f4te Ouest Bistro\",\n   \"neighborhood\": \"Cow Hollow\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-896-4709\",\n   \"website\": \"https://www.coteouestbistro.com\",\n   \"why\": [\n    \"nearby in Cow Hollow\",\n    \"matches cuisine\",\n    \"takes reservations\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Bistro Aix\",\n   \"neighborhood\": \"Marina\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-202-0100\",\n   \"website\": \"https://www.bistroaix.com/\",\n   \"why\": [\n    \"nearby in Marina\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Isa\",\n   \"neighborhood\": \"Marina\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-567-9588\",\n   \"websi"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "cbdbbbc7d1cb",
+  "latency_ms": 3,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

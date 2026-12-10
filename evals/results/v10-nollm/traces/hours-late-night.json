@@ -1,0 +1,778 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 3,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "01:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 3,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n383507544",
+    "name": "Pinecrest Diner",
+    "website": "https://pinecrestdiner.com/",
+    "phone": "+1 415-885-6407",
+    "address": "401 Geary Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 3.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "w247757127",
+    "name": "707 Sutter",
+    "website": "https://www.707suttersf.com/",
+    "phone": "+1 415-346-7979",
+    "address": "707 Sutter Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "korean"
+    ],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "in Union Square"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-01-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-01-10"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10); web check found nothing"
+   ],
+   "call_script": "Call 707 Sutter at +1 415-346-7979: Are you open on Saturday, December 12 around 01:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n904139678",
+    "name": "Mel's Drive-In",
+    "website": "https://melsdrive-in.com/",
+    "phone": "+1 415-227-0793",
+    "address": "801 Mission Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "in Union Square"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15)"
+   ],
+   "call_script": "Call Mel's Drive-In at +1 415-227-0793: Are you open on Saturday, December 12 around 01:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "For 3 in Union Square on Sat Dec 12 at 1:00 AM, my first choice is Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nBackup: 707 Sutter (Union Square): in Union Square.\nBackup: Mel's Drive-In (Union Square): in Union Square.\nI couldn't confirm hours that day for either, so call ahead: 707 Sutter +1 415-346-7979; Mel's Drive-In +1 415-227-0793.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "707 Sutter: hours: stale_kb (open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10))",
+  "Fogo de Ch\u00e3o: hours: unknown (listed hours 'Mo-Fr 10:30-14:00 open \"Lunch\", Mo-Th 16:30-22:00 open \"Dinner\", Fr 16:30-22:30 open \"Dinner\", Sa 14:00-22:30 open \"Dinner\", Su 14:00-21:00 open \"Dinner\", Sa-Su 11:30-14:00 open \"Brunch\"' do not cover that day)",
+  "John's Grill Live Jazz: hours: unknown (no hours listed)",
+  "Lao Table: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "23f043b5",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "01:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 24.4
+  },
+  {
+   "id": "6d0ebf28",
+   "parent": "23f043b5",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "01:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 3,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "5c40a746",
+   "parent": "23f043b5",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.7,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 223,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Tommy's Joynt",
+      "why": [
+       "listed hours 'Su-We 12:00-19:00; Th,Fr 12:00-24:00; Sa 13:00-24:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Ike's Kitchen",
+      "why": [
+       "listed hours 'Mo-Th 11:00-14:30,17:00-21:30; Fr,Sa 11:00-14:30,17:00-22:30; Su 17:00-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Son & Garden",
+      "why": [
+       "listed hours 'Mo-Th 09:00-15:00,17:00-21:00; Fr,Sa 09:00-15:00,17:00-21:30; Su 09:00-15:00,17:00-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Akiko's Sushi Bar",
+      "why": [
+       "listed hours '11:00-14:45,16:15-22:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Matador",
+      "why": [
+       "listed hours 'Su,Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed hours 'Mo-Sa 10:00-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Henry's Hunan",
+      "why": [
+       "listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' say closed Sat Dec 12, 1:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Pinecrest Diner",
+      3.5
+     ],
+     [
+      "707 Sutter",
+      2.0
+     ],
+     [
+      "Fogo de Ch\u00e3o",
+      2.0
+     ],
+     [
+      "John's Grill Live Jazz",
+      2.0
+     ],
+     [
+      "Lao Table",
+      2.0
+     ],
+     [
+      "Mehfil Indian Restaurant",
+      2.0
+     ],
+     [
+      "Mel's Drive-In",
+      2.0
+     ],
+     [
+      "One65 Bistro & Grill",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 8.2
+  },
+  {
+   "id": "e2dd148a",
+   "parent": "23f043b5",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 9.0,
+   "input": {
+    "candidates": [
+     "Pinecrest Diner",
+     "707 Sutter",
+     "Fogo de Ch\u00e3o",
+     "John's Grill Live Jazz",
+     "Lao Table",
+     "Mehfil Indian Restaurant",
+     "Mel's Drive-In",
+     "One65 Bistro & Grill"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "707 Sutter": [
+      "hours: stale_kb (open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10))"
+     ],
+     "Fogo de Ch\u00e3o": [
+      "hours: unknown (listed hours 'Mo-Fr 10:30-14:00 open \"Lunch\", Mo-Th 16:30-22:00 open \"Dinner\", Fr 16:30-22:30 open \"Dinner\", Sa 14:00-22:30 open \"Dinner\", Su 14:00-21:00 open \"Dinner\", Sa-Su 11:30-14:00 open \"Brunch\"' do not cover that day)"
+     ],
+     "John's Grill Live Jazz": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Lao Table": [
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Pinecrest Diner"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "bb872ef3",
+   "parent": "23f043b5",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.4,
+   "input": {
+    "restaurant": "707 Sutter",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "574a9fe2",
+   "parent": "bb872ef3",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.5,
+   "input": {
+    "query": "\"707 Sutter\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.2
+  },
+  {
+   "id": "6f088d6a",
+   "parent": "bb872ef3",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.7,
+   "input": {
+    "url": "https://www.707suttersf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "0c9bb9b5",
+   "parent": "bb872ef3",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.8,
+   "input": {
+    "url": "https://www.707suttersf.com/menu"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6aa52da9",
+   "parent": "23f043b5",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 10.1,
+   "input": {
+    "restaurant": "Fogo de Ch\u00e3o",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "6d110a82",
+   "parent": "6aa52da9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 10.2,
+   "input": {
+    "query": "\"Fogo de Ch\u00e3o\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "d6d7719c",
+   "parent": "6aa52da9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 10.3,
+   "input": {
+    "url": "https://fogodechao.com/location/san-francisco/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "75a38b02",
+   "parent": "23f043b5",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 10.4,
+   "input": {
+    "restaurant": "John's Grill Live Jazz",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "a531de26",
+   "parent": "75a38b02",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 10.4,
+   "input": {
+    "query": "\"John's Grill Live Jazz\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "41583920",
+   "parent": "75a38b02",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 10.5,
+   "input": {
+    "url": "https://www.johnsgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "9a4142d9",
+   "parent": "23f043b5",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 11.1,
+   "input": {
+    "restaurant": "Lao Table",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "a8c734be",
+   "parent": "9a4142d9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 11.1,
+   "input": {
+    "query": "\"Lao Table\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "ba1fb7db",
+   "parent": "9a4142d9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 11.2,
+   "input": {
+    "url": "https://laotablesf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8bb11aae",
+   "parent": "23f043b5",
+   "name": "late_night_filter",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 11.7,
+   "dropped": [
+    "Fogo de Ch\u00e3o"
+   ],
+   "kept": [
+    "Pinecrest Diner",
+    "707 Sutter",
+    "Mel's Drive-In"
+   ]
+  },
+  {
+   "id": "0783344c",
+   "parent": "23f043b5",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 11.7,
+   "input": {
+    "ranked": [
+     "Pinecrest Diner",
+     "707 Sutter",
+     "Fogo de Ch\u00e3o",
+     "John's Grill Live Jazz",
+     "Lao Table",
+     "Mehfil Indian Restaurant",
+     "Mel's Drive-In",
+     "One65 Bistro & Grill"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pinecrest Diner",
+     "707 Sutter",
+     "Mel's Drive-In"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "024b9ace",
+   "parent": "23f043b5",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 11.9,
+   "input": {
+    "group": {
+     "size": 3,
+     "neighborhood": "Union Square",
+     "date": "2026-12-12",
+     "time": "01:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pinecrest Diner",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-885-6407",
+      "website": "https://pinecrestdiner.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "707 Sutter",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "korean"
+      ],
+      "phone": "+1 415-346-7979",
+      "website": "https://www.707suttersf.com/",
+      "why": [
+       "in Union Square"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Mel's Drive-In",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-227-0793",
+      "website": "https://melsdrive-in.com/",
+      "why": [
+       "in Union Square"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15)"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 3 in Union Square on Sat Dec 12 at 1:00 AM, my first choice is Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nBackup: 707 Sutter (Union Square): in Union Square.\nBackup: Mel's Drive-In (Union Square): in Union Square.\nI couldn't confirm hours that day for either, so call ahead: 707 Sutter +1 415-346-7979; Mel's Drive-In +1 415-227-0793."
+   },
+   "latency_ms": 12.5
+  },
+  {
+   "id": "7793707e",
+   "parent": "024b9ace",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 11.9,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"01:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pinecrest Diner\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-885-6407\",\n   \"website\": \"https://pinecrestdiner.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"707 Sutter\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"korean\"\n   ],\n   \"phone\": \"+1 415-346-7979\",\n   \"website\": \"https://www.707suttersf.com/\",\n   \"why\": [\n    \"in Union Square\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Mel's Drive-In\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-227-0793\",\n   \"website\": \"https://melsdrive-in.com/\",\n   \"why\": [\n    \"in Union Square\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "2fc18fc4498a",
+  "latency_ms": 24,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

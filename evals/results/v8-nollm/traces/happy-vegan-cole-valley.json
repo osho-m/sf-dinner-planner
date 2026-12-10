@@ -1,0 +1,739 @@
+{
+ "request": {
+  "neighborhood": "Cole Valley",
+  "party_size": 3,
+  "cuisines": [],
+  "dietary": [
+   "vegan"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-13",
+  "time": "12:30",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegan"
+  ],
+  "allergies": [],
+  "party_size": 3,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Cole Valley",
+   "Haight-Ashbury",
+   "Castro",
+   "Inner Sunset"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n974267637",
+    "name": "Blue Barn Cole Valley",
+    "website": "http://bluebarngourmet.com",
+    "phone": "+1 415-742-5505",
+    "address": "901 Cole Street",
+    "neighborhood": "Cole Valley",
+    "cuisines": [
+     "salad",
+     "sandwich"
+    ],
+    "source": "kb",
+    "score": 7.5,
+    "reasons": [
+     "in Cole Valley",
+     "vegan listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegan",
+      "status": "confirmed_kb",
+      "detail": "listed as vegan",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-30"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-20:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-30"
+     }
+    ]
+   },
+   "why": [
+    "in Cole Valley",
+    "vegan listed",
+    "open at that time per listed hours",
+    "vegan options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 6.5,
+    "reasons": [
+     "nearby in Haight-Ashbury",
+     "vegan listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegan",
+      "status": "confirmed_kb",
+      "detail": "listed as vegan",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Haight-Ashbury",
+    "vegan listed",
+    "open at that time per listed hours",
+    "vegan options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1932984609",
+    "name": "Cha Cha Cha",
+    "website": "https://www.chachachasf.com/",
+    "phone": "+1 415-386-7670",
+    "address": "1801 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "caribbean",
+     "cuban",
+     "tapas"
+    ],
+    "source": "kb",
+    "score": 6.5,
+    "reasons": [
+     "nearby in Haight-Ashbury",
+     "vegan listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegan",
+      "status": "confirmed_kb",
+      "detail": "listed as vegan",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sun Dec 13, 12:30 PM per listed hours '12:00-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Haight-Ashbury",
+    "vegan listed",
+    "open at that time per listed hours",
+    "vegan options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Beit Rima: hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))",
+  "Dinosaurs: diet:vegan: stale_kb (listed as vegan (last checked date unknown))",
+  "Dinosaurs: hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 10:00-19:00' (last checked date unknown))",
+  "Art's Cafe: diet:vegan: unknown (no vegan information)",
+  "Art's Cafe: hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Tu-Su 07:30-15:00' (last checked 2026-01-13))",
+  "Marcello's Pizza: diet:vegan: unknown (no vegan information)",
+  "Marcello's Pizza: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "4d94273b",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Cole Valley",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [
+     "vegan"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-13",
+    "time": "12:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 6.8
+  },
+  {
+   "id": "991b9cb0",
+   "parent": "4d94273b",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Cole Valley",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [
+     "vegan"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-13",
+    "time": "12:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegan"
+    ],
+    "allergies": [],
+    "party_size": 3,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Cole Valley",
+     "Haight-Ashbury",
+     "Castro",
+     "Inner Sunset"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "613fa3b8",
+   "parent": "4d94273b",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.7,
+   "input": {
+    "area": [
+     "Cole Valley",
+     "Haight-Ashbury",
+     "Castro",
+     "Inner Sunset"
+    ],
+    "diets": [
+     "vegan"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 14,
+    "excluded": [
+     {
+      "name": "Fish in the Box",
+      "why": [
+       "listed hours 'Mo-Sa 11:30-14:00,16:30-20:30' say closed Sun Dec 13, 12:30 PM"
+      ]
+     },
+     {
+      "name": "Anchor Oyster Bar",
+      "why": [
+       "listed hours 'Mo, Th-Su 14:00-20:00' say closed Sun Dec 13, 12:30 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Blue Barn Cole Valley",
+      7.5
+     ],
+     [
+      "Abu Salim Middle Eastern Grill",
+      6.5
+     ],
+     [
+      "Cha Cha Cha",
+      6.5
+     ],
+     [
+      "Inle Burmese Cuisine",
+      6.5
+     ],
+     [
+      "Beit Rima",
+      6.0
+     ],
+     [
+      "Dinosaurs",
+      4.0
+     ],
+     [
+      "Art's Cafe",
+      1.0
+     ],
+     [
+      "Marcello's Pizza",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 0.8
+  },
+  {
+   "id": "ec63034e",
+   "parent": "4d94273b",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.5,
+   "input": {
+    "candidates": [
+     "Blue Barn Cole Valley",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Inle Burmese Cuisine",
+     "Beit Rima",
+     "Dinosaurs",
+     "Art's Cafe",
+     "Marcello's Pizza"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Beit Rima": [
+      "hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))"
+     ],
+     "Dinosaurs": [
+      "diet:vegan: stale_kb (listed as vegan (last checked date unknown))",
+      "hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 10:00-19:00' (last checked date unknown))"
+     ],
+     "Art's Cafe": [
+      "diet:vegan: unknown (no vegan information)",
+      "hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Tu-Su 07:30-15:00' (last checked 2026-01-13))"
+     ],
+     "Marcello's Pizza": [
+      "diet:vegan: unknown (no vegan information)",
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Blue Barn Cole Valley",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Inle Burmese Cuisine"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "34f36769",
+   "parent": "4d94273b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.9,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "49873fc2",
+   "parent": "34f36769",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.0,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "029de045",
+   "parent": "34f36769",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.1,
+   "input": {
+    "url": "https://beitrimasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4985e37f",
+   "parent": "4d94273b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "restaurant": "Dinosaurs",
+    "need": [
+     "diet:vegan",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "6cc4e01f",
+   "parent": "4985e37f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "query": "\"Dinosaurs\" San Francisco vegan hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "9d663b64",
+   "parent": "4d94273b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "restaurant": "Art's Cafe",
+    "need": [
+     "diet:vegan",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 1.6
+  },
+  {
+   "id": "b994ffd0",
+   "parent": "9d663b64",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "query": "\"Art's Cafe\" San Francisco vegan hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bc3ba514",
+   "parent": "9d663b64",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://www.sfartscafe.com/index.php"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.6
+  },
+  {
+   "id": "d128064d",
+   "parent": "4985e37f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "url": "https://www.eatdinosaurs.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e9f90130",
+   "parent": "9d663b64",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.9,
+   "input": {
+    "url": "https://foodeist.com/place/artscafe/menu"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.5
+  },
+  {
+   "id": "45fcc989",
+   "parent": "4d94273b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.0,
+   "input": {
+    "restaurant": "Marcello's Pizza",
+    "need": [
+     "diet:vegan",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "71ae3024",
+   "parent": "45fcc989",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.1,
+   "input": {
+    "query": "\"Marcello's Pizza\" San Francisco vegan hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5267b91d",
+   "parent": "45fcc989",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.2,
+   "input": {
+    "url": "https://marcellospizzasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "482cbb5b",
+   "parent": "4d94273b",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 5.1,
+   "input": {
+    "ranked": [
+     "Blue Barn Cole Valley",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Inle Burmese Cuisine",
+     "Beit Rima",
+     "Dinosaurs",
+     "Art's Cafe",
+     "Marcello's Pizza"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Blue Barn Cole Valley",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "352f3ce2",
+   "parent": "4d94273b",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 5.2,
+   "input": {
+    "group": {
+     "size": 3,
+     "neighborhood": "Cole Valley",
+     "date": "2026-12-13",
+     "time": "12:30",
+     "holiday": null,
+     "diets": [
+      "vegan"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Blue Barn Cole Valley",
+      "neighborhood": "Cole Valley",
+      "cuisines": [
+       "salad",
+       "sandwich"
+      ],
+      "phone": "+1 415-742-5505",
+      "website": "http://bluebarngourmet.com",
+      "why": [
+       "in Cole Valley",
+       "vegan listed",
+       "open at that time per listed hours",
+       "vegan options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegan": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegan"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-20:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "nearby in Haight-Ashbury",
+       "vegan listed",
+       "open at that time per listed hours",
+       "vegan options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegan": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegan"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Cha Cha Cha",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "caribbean",
+       "cuban",
+       "tapas"
+      ],
+      "phone": "+1 415-386-7670",
+      "website": "https://www.chachachasf.com/",
+      "why": [
+       "nearby in Haight-Ashbury",
+       "vegan listed",
+       "open at that time per listed hours",
+       "vegan options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegan": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegan"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sun Dec 13, 12:30 PM per listed hours '12:00-22:00'"
+       }
+      },
+      "not_confirmed": []
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed."
+   },
+   "latency_ms": 1.5
+  },
+  {
+   "id": "ffbba964",
+   "parent": "352f3ce2",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 5.5,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Cole Valley\",\n  \"date\": \"2026-12-13\",\n  \"time\": \"12:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegan\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"in Cole Valley\",\n    \"vegan listed\",\n    \"open at that time per listed hours\",\n    \"vegan options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegan\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegan\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"vegan listed\",\n    \"open at that time per listed hours\",\n    \"vegan options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegan\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegan\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-21:00'\""
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "5fd1df585461",
+  "latency_ms": 7,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

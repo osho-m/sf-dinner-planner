@@ -1,0 +1,827 @@
+{
+ "request": {
+  "neighborhood": "North Beach",
+  "party_size": 2,
+  "cuisines": [
+   "italian"
+  ],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [
+   "date_night"
+  ],
+  "date": "2026-12-15",
+  "time": "19:30",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [
+   "italian"
+  ],
+  "style": [
+   "date_night"
+  ],
+  "budget": "any",
+  "area": [
+   "North Beach",
+   "Chinatown",
+   "Russian Hill",
+   "Financial District",
+   "Nob Hill",
+   "Fisherman's Wharf",
+   "Union Square",
+   "Polk Gulch"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n366699257",
+    "name": "Barbara Pinseria & Cocktail Bar",
+    "website": "https://www.sfbarbara.com/",
+    "phone": "+1 415-445-3009",
+    "address": "431 Columbus Avenue",
+    "neighborhood": "North Beach",
+    "cuisines": [
+     "italian",
+     "pizza",
+     "pinsa"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in North Beach",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in North Beach",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Barbara Pinseria & Cocktail Bar at +1 415-445-3009: Are you open on Tuesday, December 15 around 19:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n366701342",
+    "name": "Original Joe's",
+    "website": "https://originaljoes.com/",
+    "phone": "+1 415-775-4877",
+    "address": "601 Union Street",
+    "neighborhood": "North Beach",
+    "cuisines": [
+     "italian",
+     "burger",
+     "pasta",
+     "steak"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in North Beach",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in North Beach",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Original Joe's at +1 415-775-4877: Are you open on Tuesday, December 15 around 19:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n440110077",
+    "name": "Sotto Mare",
+    "website": "https://www.sottomaresf.com/",
+    "phone": "+1 415-398-3181",
+    "address": "552 Green Street",
+    "neighborhood": "North Beach",
+    "cuisines": [
+     "italian",
+     "seafood"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in North Beach",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2023-05-27"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2023-05-27"
+     }
+    ]
+   },
+   "why": [
+    "in North Beach",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27); web check found nothing"
+   ],
+   "call_script": "Call Sotto Mare at +1 415-398-3181: Are you open on Tuesday, December 15 around 19:30, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Barbara Pinseria & Cocktail Bar (North Beach): in North Beach; matches cuisine.\nBackup: Original Joe's (North Beach): in North Beach; matches cuisine.\nBackup: Sotto Mare (North Beach): in North Beach; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Barbara Pinseria & Cocktail Bar +1 415-445-3009; Original Joe's +1 415-775-4877; Sotto Mare +1 415-398-3181.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Barbara Pinseria & Cocktail Bar: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown))",
+  "Original Joe's: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown))",
+  "Sotto Mare: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27))",
+  "Tommaso's Ristorante Italiano: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' (last checked date unknown))"
+ ],
+ "trace": [
+  {
+   "id": "d9e80824",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "North Beach",
+    "party_size": 2,
+    "cuisines": [
+     "italian"
+    ],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [
+     "date_night"
+    ],
+    "date": "2026-12-15",
+    "time": "19:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 3.9
+  },
+  {
+   "id": "a582dec7",
+   "parent": "d9e80824",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "North Beach",
+    "party_size": 2,
+    "cuisines": [
+     "italian"
+    ],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [
+     "date_night"
+    ],
+    "date": "2026-12-15",
+    "time": "19:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [
+     "italian"
+    ],
+    "style": [
+     "date_night"
+    ],
+    "budget": "any",
+    "area": [
+     "North Beach",
+     "Chinatown",
+     "Russian Hill",
+     "Financial District",
+     "Nob Hill",
+     "Fisherman's Wharf",
+     "Union Square",
+     "Polk Gulch"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "443f0088",
+   "parent": "d9e80824",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "North Beach",
+     "Chinatown",
+     "Russian Hill",
+     "Financial District",
+     "Nob Hill",
+     "Fisherman's Wharf",
+     "Union Square",
+     "Polk Gulch"
+    ],
+    "diets": [],
+    "cuisines": [
+     "italian"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 65,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Tommy's Joynt",
+      "why": [
+       "listed hours 'Su-We 12:00-19:00; Th,Fr 12:00-24:00; Sa 13:00-24:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Caf\u00e9 de la Presse",
+      "why": [
+       "listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "SAJJ Mediterranean",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Leleka",
+      "why": [
+       "listed hours 'Mo-We 11:00-14:00; Th, Fr 11:00-14:00, 17:00-20:00' say closed Tue Dec 15, 7:30 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Barbara Pinseria & Cocktail Bar",
+      5.0
+     ],
+     [
+      "Original Joe's",
+      5.0
+     ],
+     [
+      "Sotto Mare",
+      5.0
+     ],
+     [
+      "Tommaso's Ristorante Italiano",
+      5.0
+     ],
+     [
+      "Cafe Zoetrope",
+      4.0
+     ],
+     [
+      "Colombini",
+      4.0
+     ],
+     [
+      "Cotogna",
+      4.0
+     ],
+     [
+      "Per Diem",
+      4.0
+     ]
+    ]
+   },
+   "latency_ms": 2.0
+  },
+  {
+   "id": "a63f3110",
+   "parent": "d9e80824",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.5,
+   "input": {
+    "candidates": [
+     "Barbara Pinseria & Cocktail Bar",
+     "Original Joe's",
+     "Sotto Mare",
+     "Tommaso's Ristorante Italiano",
+     "Cafe Zoetrope",
+     "Colombini",
+     "Cotogna",
+     "Per Diem"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Barbara Pinseria & Cocktail Bar": [
+      "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown))"
+     ],
+     "Original Joe's": [
+      "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown))"
+     ],
+     "Sotto Mare": [
+      "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27))"
+     ],
+     "Tommaso's Ristorante Italiano": [
+      "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' (last checked date unknown))"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cc7d0249",
+   "parent": "d9e80824",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.5,
+   "input": {
+    "restaurant": "Barbara Pinseria & Cocktail Bar",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "c5705ac8",
+   "parent": "cc7d0249",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.5,
+   "input": {
+    "query": "\"Barbara Pinseria & Cocktail Bar\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a2279884",
+   "parent": "cc7d0249",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "url": "https://www.sfbarbara.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "431c6766",
+   "parent": "d9e80824",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "restaurant": "Original Joe's",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "3dd2942b",
+   "parent": "431c6766",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "query": "\"Original Joe's\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "412bdd51",
+   "parent": "431c6766",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "url": "https://originaljoes.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "13fe8813",
+   "parent": "431c6766",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "url": "https://originaljoes.com/north-beach/menu/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "dd1e4c7c",
+   "parent": "d9e80824",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.7,
+   "input": {
+    "restaurant": "Sotto Mare",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "c22a85e6",
+   "parent": "dd1e4c7c",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Sotto Mare\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ea6ccec6",
+   "parent": "dd1e4c7c",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://www.sottomaresf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8eed2374",
+   "parent": "dd1e4c7c",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://www.sottomaresf.com/menu"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b5345f23",
+   "parent": "d9e80824",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "restaurant": "Tommaso's Ristorante Italiano",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "4bcff6c0",
+   "parent": "b5345f23",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "query": "\"Tommaso's Ristorante Italiano\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c9650fda",
+   "parent": "b5345f23",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "url": "https://www.tommasos.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "1244800f",
+   "parent": "d9e80824",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.0,
+   "input": {
+    "ranked": [
+     "Barbara Pinseria & Cocktail Bar",
+     "Original Joe's",
+     "Sotto Mare",
+     "Tommaso's Ristorante Italiano",
+     "Cafe Zoetrope",
+     "Colombini",
+     "Cotogna",
+     "Per Diem"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Barbara Pinseria & Cocktail Bar",
+     "Original Joe's",
+     "Sotto Mare"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "93dc64c9",
+   "parent": "d9e80824",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "North Beach",
+     "date": "2026-12-15",
+     "time": "19:30",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "neighborhood": "North Beach",
+      "cuisines": [
+       "italian",
+       "pizza",
+       "pinsa"
+      ],
+      "phone": "+1 415-445-3009",
+      "website": "https://www.sfbarbara.com/",
+      "why": [
+       "in North Beach",
+       "matches cuisine"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "neighborhood": "North Beach",
+      "cuisines": [
+       "italian",
+       "burger",
+       "pasta",
+       "steak"
+      ],
+      "phone": "+1 415-775-4877",
+      "website": "https://originaljoes.com/",
+      "why": [
+       "in North Beach",
+       "matches cuisine"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "neighborhood": "North Beach",
+      "cuisines": [
+       "italian",
+       "seafood"
+      ],
+      "phone": "+1 415-398-3181",
+      "website": "https://www.sottomaresf.com/",
+      "why": [
+       "in North Beach",
+       "matches cuisine"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' (last checked 2023-05-27); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Barbara Pinseria & Cocktail Bar (North Beach): in North Beach; matches cuisine.\nBackup: Original Joe's (North Beach): in North Beach; matches cuisine.\nBackup: Sotto Mare (North Beach): in North Beach; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Barbara Pinseria & Cocktail Bar +1 415-445-3009; Original Joe's +1 415-775-4877; Sotto Mare +1 415-398-3181."
+   },
+   "latency_ms": 1.0
+  },
+  {
+   "id": "8a313c00",
+   "parent": "93dc64c9",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.1,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"North Beach\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Barbara Pinseria & Cocktail Bar\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\",\n    \"pizza\",\n    \"pinsa\"\n   ],\n   \"phone\": \"+1 415-445-3009\",\n   \"website\": \"https://www.sfbarbara.com/\",\n   \"why\": [\n    \"in North Beach\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Original Joe's\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\",\n    \"burger\",\n    \"pasta\",\n    \"steak\"\n   ],\n   \"phone\": \"+1 415-775-4877\",\n   \"website\": \"https://originaljoes.com/\",\n   \"why\": [\n    \"in North Beach\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Sotto Mare\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\",\n"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "da1a52fb00e6",
+  "latency_ms": 4,
+  "web_mode": "replay",
+  "web_calls": 10,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

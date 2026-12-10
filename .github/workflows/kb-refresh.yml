@@ -1,0 +1,40 @@
+name: kb-refresh
+# Weekly (and on demand): pull every SF restaurant with a website and phone from OpenStreetMap,
+# rebuild the KB, run the offline evals, and push the result to a branch for review.
+# Nothing lands on main without a person merging it, because new rows can change eval outcomes.
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # Mondays 09:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: refresh from Overpass and rebuild
+        run: |
+          cp kb/restaurants.json /tmp/old.json
+          python -m kb.ingest_overpass
+          python -m kb.build_kb > /dev/null
+          python -m kb.diff /tmp/old.json kb/restaurants.json | tee kb/refresh-report.md
+      - name: offline evals and gate against the new KB
+        id: evals
+        continue-on-error: true
+        run: |
+          python -m evals.run --llm off --out kb-refresh
+          python -m evals.gate evals/results/kb-refresh | tee -a kb/refresh-report.md
+      - name: push to a review branch
+        run: |
+          cat kb/refresh-report.md >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="kb-refresh/$(date -u +%Y-%m-%d)"
+          git checkout -b "$branch"
+          git add kb evals/results/kb-refresh
+          git commit -m "KB refresh $(date -u +%Y-%m-%d): gate ${{ steps.evals.outcome }}" || exit 0
+          git push -f origin "$branch"

@@ -1,0 +1,768 @@
+{
+ "request": {
+  "neighborhood": "Haight-Ashbury",
+  "party_size": 4,
+  "cuisines": [
+   "middle eastern"
+  ],
+  "dietary": [
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [
+   "middle eastern"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Haight-Ashbury",
+   "Cole Valley",
+   "NoPa",
+   "Castro",
+   "Lower Haight"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 10.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "matches cuisine",
+     "halal listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "matches cuisine",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n974267676",
+    "name": "Beit Rima",
+    "website": "https://beitrimasf.com/",
+    "phone": "+1 415-566-1274",
+    "address": "86 Carl Street",
+    "neighborhood": "Cole Valley",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Cole Valley",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-25"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-25"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Cole Valley",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25); web check found nothing"
+   ],
+   "call_script": "Call Beit Rima at +1 415-566-1274: Do you have halal options for one of us? What on the menu works? Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1106966263",
+    "name": "Beit Rima",
+    "website": "https://beitrimasf.com/locations/castro/",
+    "phone": "+1 415-703-0270",
+    "address": "138 Church Street",
+    "neighborhood": "Lower Haight",
+    "cuisines": [
+     "arab"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Lower Haight",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Lower Haight",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Beit Rima at +1 415-703-0270: Do you have halal options for one of us? What on the menu works? Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Beit Rima (Cole Valley): nearby in Cole Valley; matches cuisine.\nBackup: Beit Rima (Lower Haight): nearby in Lower Haight; matches cuisine.\nI couldn't confirm halal options, hours that day for either, so call ahead: Beit Rima +1 415-566-1274; Beit Rima +1 415-703-0270.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Beit Rima: diet:halal: unknown (no halal information)",
+  "Beit Rima: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))",
+  "Beit Rima: diet:halal: unknown (no halal information)",
+  "Beit Rima: hours: unknown (no hours listed)",
+  "Mezze and Mooore: diet:halal: unknown (no halal information)",
+  "Mezze and Mooore: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 12:00-21:00; Su off' (last checked 2026-01-24))",
+  "The House of Hummus: diet:halal: unknown (no halal information)",
+  "The House of Hummus: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:00-20:00' (last checked 2026-02-17))"
+ ],
+ "trace": [
+  {
+   "id": "62934928",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 4,
+    "cuisines": [
+     "middle eastern"
+    ],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 10.7
+  },
+  {
+   "id": "2ec02f3d",
+   "parent": "62934928",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 4,
+    "cuisines": [
+     "middle eastern"
+    ],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [
+     "middle eastern"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 3.6
+  },
+  {
+   "id": "0bea8477",
+   "parent": "62934928",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 3.8,
+   "input": {
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": [
+     "middle eastern"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 23,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Abu Salim Middle Eastern Grill",
+      10.5
+     ],
+     [
+      "Beit Rima",
+      4.0
+     ],
+     [
+      "Beit Rima",
+      4.0
+     ],
+     [
+      "Mezze and Mooore",
+      4.0
+     ],
+     [
+      "The House of Hummus",
+      4.0
+     ],
+     [
+      "Cha Cha Cha",
+      3.5
+     ],
+     [
+      "Fish in the Box",
+      3.5
+     ],
+     [
+      "Blue Barn Cole Valley",
+      2.5
+     ]
+    ]
+   },
+   "latency_ms": 2.7
+  },
+  {
+   "id": "8382c0c4",
+   "parent": "62934928",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 6.5,
+   "input": {
+    "candidates": [
+     "Abu Salim Middle Eastern Grill",
+     "Beit Rima",
+     "Beit Rima",
+     "Mezze and Mooore",
+     "The House of Hummus",
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Beit Rima": [
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Mezze and Mooore": [
+      "diet:halal: unknown (no halal information)",
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 12:00-21:00; Su off' (last checked 2026-01-24))"
+     ],
+     "The House of Hummus": [
+      "diet:halal: unknown (no halal information)",
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:00-20:00' (last checked 2026-02-17))"
+     ]
+    },
+    "kb_enough_for": [
+     "Abu Salim Middle Eastern Grill"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8a87d243",
+   "parent": "62934928",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.6,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "ba082517",
+   "parent": "8a87d243",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.6,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5249ce9d",
+   "parent": "8a87d243",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.8,
+   "input": {
+    "url": "https://beitrimasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "403cbb35",
+   "parent": "62934928",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.9,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6f3950a2",
+   "parent": "403cbb35",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.9,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b02ee833",
+   "parent": "403cbb35",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.9,
+   "input": {
+    "url": "https://beitrimasf.com/locations/castro/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "45e8a059",
+   "parent": "62934928",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 7.0,
+   "input": {
+    "restaurant": "Mezze and Mooore",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "d230fa8b",
+   "parent": "45e8a059",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 7.0,
+   "input": {
+    "query": "\"Mezze and Mooore\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b91e413e",
+   "parent": "45e8a059",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 7.0,
+   "input": {
+    "url": "https://www.mezzeandmooore.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "38e2f227",
+   "parent": "62934928",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 7.1,
+   "input": {
+    "restaurant": "The House of Hummus",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1c2b68de",
+   "parent": "38e2f227",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 7.1,
+   "input": {
+    "query": "\"The House of Hummus\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "095c3a57",
+   "parent": "38e2f227",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 7.1,
+   "input": {
+    "url": "https://houseofhummusca.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2fc43ad5",
+   "parent": "62934928",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 7.2,
+   "input": {
+    "ranked": [
+     "Abu Salim Middle Eastern Grill",
+     "Beit Rima",
+     "Beit Rima",
+     "Mezze and Mooore",
+     "The House of Hummus",
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Abu Salim Middle Eastern Grill",
+     "Beit Rima",
+     "Beit Rima"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cfe4bc3a",
+   "parent": "62934928",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 7.3,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Haight-Ashbury",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "in Haight-Ashbury",
+       "matches cuisine",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Beit Rima",
+      "neighborhood": "Cole Valley",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-566-1274",
+      "website": "https://beitrimasf.com/",
+      "why": [
+       "nearby in Cole Valley",
+       "matches cuisine"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Beit Rima",
+      "neighborhood": "Lower Haight",
+      "cuisines": [
+       "arab"
+      ],
+      "phone": "+1 415-703-0270",
+      "website": "https://beitrimasf.com/locations/castro/",
+      "why": [
+       "nearby in Lower Haight",
+       "matches cuisine"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Beit Rima (Cole Valley): nearby in Cole Valley; matches cuisine.\nBackup: Beit Rima (Lower Haight): nearby in Lower Haight; matches cuisine.\nI couldn't confirm halal options, hours that day for either, so call ahead: Beit Rima +1 415-566-1274; Beit Rima +1 415-703-0270."
+   },
+   "latency_ms": 3.4
+  },
+  {
+   "id": "a45c6b0b",
+   "parent": "cfe4bc3a",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 7.3,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Beit Rima\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-566-1274\",\n   \"website\": \"https://beitrimasf.com/\",\n   \"why\": [\n    \"nearby in Cole Valley\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25); web check found nothing\"\n    }\n   },\n   \"not_co"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "48c3ddd4d999",
+  "latency_ms": 11,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

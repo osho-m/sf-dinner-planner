@@ -1,0 +1,685 @@
+{
+ "request": {
+  "neighborhood": "Lower Haight",
+  "party_size": 4,
+  "cuisines": [
+   "american"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [
+   "american"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Lower Haight",
+   "Hayes Valley",
+   "NoPa",
+   "Castro",
+   "Civic Center",
+   "Japantown",
+   "Haight-Ashbury"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "w261725040",
+    "name": "Brenda's Meat & Three",
+    "website": "https://brendasmeatandthree.com/",
+    "phone": "+1 415-926-8657",
+    "address": "919 Divisadero Street",
+    "neighborhood": "NoPa",
+    "cuisines": [
+     "southern",
+     "comfort",
+     "american"
+    ],
+    "source": "kb",
+    "score": 9.5,
+    "reasons": [
+     "nearby in NoPa",
+     "matches cuisine",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-12-01"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-12-01"
+     }
+    ]
+   },
+   "why": [
+    "nearby in NoPa",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "w253224305",
+    "name": "1428 Haight",
+    "website": "https://1428haight.com/",
+    "phone": "+1 415-864-8484",
+    "address": "1428 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 8.0,
+    "reasons": [
+     "nearby in Haight-Ashbury",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-01-15"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-01-15"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-01-15"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Haight-Ashbury",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15); web check found nothing"
+   ],
+   "call_script": "Call 1428 Haight at +1 415-864-8484: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n4030526512",
+    "name": "Otra",
+    "website": "https://www.otrasf.com/",
+    "phone": "+1 415-500-2774",
+    "address": "682 Haight Street",
+    "neighborhood": "Lower Haight",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 7.5,
+    "reasons": [
+     "in Lower Haight",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-03"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr,Sa 10:30-15:00,16:30-22:00; Su 10:30-15:00,16:30-21:30'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-03"
+     }
+    ]
+   },
+   "why": [
+    "in Lower Haight",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.\nBackup: 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nFor 1428 Haight I couldn't confirm hours that day. Call +1 415-864-8484 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "1428 Haight: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))"
+ ],
+ "trace": [
+  {
+   "id": "d4eac7d5",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Lower Haight",
+    "party_size": 4,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 20.1
+  },
+  {
+   "id": "6ff59ccc",
+   "parent": "d4eac7d5",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Lower Haight",
+    "party_size": 4,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [
+     "american"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Lower Haight",
+     "Hayes Valley",
+     "NoPa",
+     "Castro",
+     "Civic Center",
+     "Japantown",
+     "Haight-Ashbury"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "d8d4ec71",
+   "parent": "d4eac7d5",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.6,
+   "input": {
+    "area": [
+     "Lower Haight",
+     "Hayes Valley",
+     "NoPa",
+     "Castro",
+     "Civic Center",
+     "Japantown",
+     "Haight-Ashbury"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "american"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 135,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Memphis Minnie's BBQ Joint",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Fish in the Box",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "4505 Burgers & BBQ",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Salty's",
+      "why": [
+       "listed hours 'Mo-Fr 07:00-14:30; Sa,Su off' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Espetus Churrascaria",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Sweet Maple",
+      "why": [
+       "listed hours 'Mo-Fr 08:00-14:30; Sa-Su 08:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "My Father\u2019s Kitchen",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-05:00, Sa 11:00-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Jin Mi Korean Cuisine",
+      "why": [
+       "listed hours 'Mo-Fr,Su 11:00-20:00; Sa off' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Paula's Cafe",
+      "why": [
+       "listed hours 'Su-Th 09:00-15:30; Fr,Sa 09:00-17:30' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Wise Sons Bagel & Bakery",
+      "why": [
+       "listed hours 'Mo-Su 07:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Ginza",
+      "why": [
+       "listed hours 'Mo-Fr 12:00-22:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sandy's Muffulettas",
+      "why": [
+       "listed hours 'Mo,We-Th 11:00-16:00; Tu off; Fr-Su 11:00-17:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Bacon Bacon",
+      "why": [
+       "listed hours 'Mo-Su 08:00-14:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Brenda's Meat & Three",
+      9.5
+     ],
+     [
+      "1428 Haight",
+      8.0
+     ],
+     [
+      "Otra",
+      7.5
+     ],
+     [
+      "Shizen",
+      7.5
+     ],
+     [
+      "Abu Salim Middle Eastern Grill",
+      6.5
+     ],
+     [
+      "Cha Cha Cha",
+      6.5
+     ],
+     [
+      "Om Indian Cuisine",
+      6.5
+     ],
+     [
+      "Papa's Kitchen",
+      6.5
+     ]
+    ]
+   },
+   "latency_ms": 6.9
+  },
+  {
+   "id": "174fe5b8",
+   "parent": "d4eac7d5",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 7.7,
+   "input": {
+    "candidates": [
+     "Brenda's Meat & Three",
+     "1428 Haight",
+     "Otra",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Om Indian Cuisine",
+     "Papa's Kitchen"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "1428 Haight": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))"
+     ]
+    },
+    "kb_enough_for": [
+     "Brenda's Meat & Three",
+     "Otra",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Om Indian Cuisine",
+     "Papa's Kitchen"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4317d4cf",
+   "parent": "d4eac7d5",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 7.8,
+   "input": {
+    "restaurant": "1428 Haight",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "5a88bb34",
+   "parent": "4317d4cf",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 7.9,
+   "input": {
+    "query": "\"1428 Haight\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "eea3c130",
+   "parent": "4317d4cf",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.0,
+   "input": {
+    "url": "https://1428haight.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c6a89a7e",
+   "parent": "d4eac7d5",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 8.1,
+   "input": {
+    "ranked": [
+     "Brenda's Meat & Three",
+     "1428 Haight",
+     "Otra",
+     "Shizen",
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Om Indian Cuisine",
+     "Papa's Kitchen"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Brenda's Meat & Three",
+     "1428 Haight",
+     "Otra"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c1fcf1f6",
+   "parent": "d4eac7d5",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 8.2,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Lower Haight",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Brenda's Meat & Three",
+      "neighborhood": "NoPa",
+      "cuisines": [
+       "southern",
+       "comfort",
+       "american"
+      ],
+      "phone": "+1 415-926-8657",
+      "website": "https://brendasmeatandthree.com/",
+      "why": [
+       "nearby in NoPa",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "1428 Haight",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-864-8484",
+      "website": "https://1428haight.com/",
+      "why": [
+       "nearby in Haight-Ashbury",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Otra",
+      "neighborhood": "Lower Haight",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-500-2774",
+      "website": "https://www.otrasf.com/",
+      "why": [
+       "in Lower Haight",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr,Sa 10:30-15:00,16:30-22:00; Su 10:30-15:00,16:30-21:30'"
+       }
+      },
+      "not_confirmed": []
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.\nBackup: 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nFor 1428 Haight I couldn't confirm hours that day. Call +1 415-864-8484 before you go."
+   },
+   "latency_ms": 11.9
+  },
+  {
+   "id": "a71458c2",
+   "parent": "c1fcf1f6",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 8.3,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Lower Haight\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Brenda's Meat & Three\",\n   \"neighborhood\": \"NoPa\",\n   \"cuisines\": [\n    \"southern\",\n    \"comfort\",\n    \"american\"\n   ],\n   \"phone\": \"+1 415-926-8657\",\n   \"website\": \"https://brendasmeatandthree.com/\",\n   \"why\": [\n    \"nearby in NoPa\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"1428 Haight\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-864-8484\",\n   \"website\": \"https://1428haight.com/\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "5fc312646a13",
+  "latency_ms": 20,
+  "web_mode": "replay",
+  "web_calls": 2,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

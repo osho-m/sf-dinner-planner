@@ -1,0 +1,838 @@
+{
+ "request": {
+  "neighborhood": "SoMa",
+  "party_size": 3,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:00",
+  "notes": "my sister is celiac, otherwise easy"
+ },
+ "constraints": {
+  "hard_diets": [
+   "gluten_free"
+  ],
+  "allergies": [],
+  "party_size": 3,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "SoMa",
+   "Tenderloin",
+   "Civic Center",
+   "Union Square",
+   "Mission Bay"
+  ],
+  "notes_derived": [
+   "diet:gluten_free (from notes)"
+  ]
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1368719000",
+    "name": "Burma Love",
+    "website": "https://www.burmalove.co/",
+    "phone": "+1 415-764-4965",
+    "address": "8 Mint Plaza",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "burmese"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in SoMa",
+     "gluten-free listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "stale_kb",
+      "detail": "listed as gluten-free (last checked 2025-11-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_web",
+      "detail": "page mentions gluten-free",
+      "source": "https://www.burmalove.co/",
+      "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     }
+    ]
+   },
+   "why": [
+    "in SoMa",
+    "gluten-free listed (needs re-check)",
+    "gluten-free options confirmed (web)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+   ],
+   "call_script": "Call Burma Love at +1 415-764-4965: Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n621818322",
+    "name": "Akiko's Sushi Bar",
+    "website": "https://akikossushibar.com/",
+    "phone": "+1 415-989-8218",
+    "address": "542 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "sushi"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-03"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing"
+   ],
+   "call_script": "Call Akiko's Sushi Bar at +1 415-989-8218: Do you have gluten-free options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n725100831",
+    "name": "Biscuits & Blues",
+    "website": "https://biscuitsandblues.com/",
+    "phone": "+1 415-292-2583",
+    "address": "401 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing"
+   ],
+   "call_script": "Call Biscuits & Blues at +1 415-292-2583: Do you have gluten-free options for one of us? What on the menu works?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 3 in SoMa on Fri Dec 11 at 7:00 PM, my first choice is Burma Love (SoMa): in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Akiko's Sushi Bar (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): nearby in Union Square; open at that time per listed hours.\nFor Burma Love I couldn't confirm hours that day. Call +1 415-764-4965 before you go.\nI couldn't confirm gluten-free options for either, so call ahead: Akiko's Sushi Bar +1 415-989-8218; Biscuits & Blues +1 415-292-2583.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Burma Love: diet:gluten_free: stale_kb (listed as gluten-free (last checked 2025-11-10))",
+  "Burma Love: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10))",
+  "Akiko's Sushi Bar: diet:gluten_free: unknown (no gluten-free information)",
+  "Biscuits & Blues: diet:gluten_free: unknown (no gluten-free information)",
+  "Moya Cafe: diet:gluten_free: unknown (no gluten-free information)"
+ ],
+ "trace": [
+  {
+   "id": "4050a091",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "SoMa",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": "my sister is celiac, otherwise easy"
+   },
+   "status": "ok",
+   "latency_ms": 4.0
+  },
+  {
+   "id": "c58791f2",
+   "parent": "4050a091",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "SoMa",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": "my sister is celiac, otherwise easy"
+   },
+   "status": "ok",
+   "notes_reader": "keywords",
+   "output": {
+    "hard_diets": [
+     "gluten_free"
+    ],
+    "allergies": [],
+    "party_size": 3,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "SoMa",
+     "Tenderloin",
+     "Civic Center",
+     "Union Square",
+     "Mission Bay"
+    ],
+    "notes_derived": [
+     "diet:gluten_free (from notes)"
+    ]
+   },
+   "latency_ms": 0.8
+  },
+  {
+   "id": "429683aa",
+   "parent": "c58791f2",
+   "name": "llm.planner",
+   "kind": "model",
+   "start_ms": 0.5,
+   "input": {
+    "user": "Note: 'my sister is celiac, otherwise easy'"
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "845bad96",
+   "parent": "4050a091",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.8,
+   "input": {
+    "area": [
+     "SoMa",
+     "Tenderloin",
+     "Civic Center",
+     "Union Square",
+     "Mission Bay"
+    ],
+    "diets": [
+     "gluten_free"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 44,
+    "excluded": [
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Town's End Restaurant & Bakery",
+      "why": [
+       "listed hours '08:00-14:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Burma Love",
+      5.0
+     ],
+     [
+      "Akiko's Sushi Bar",
+      2.5
+     ],
+     [
+      "Biscuits & Blues",
+      2.5
+     ],
+     [
+      "Moya Cafe",
+      2.5
+     ],
+     [
+      "Pinecrest Diner",
+      2.5
+     ],
+     [
+      "Tratto",
+      2.5
+     ],
+     [
+      "Chaat Corner",
+      2.0
+     ],
+     [
+      "Donburi Ya",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 1.3
+  },
+  {
+   "id": "8f153249",
+   "parent": "4050a091",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.3,
+   "input": {
+    "candidates": [
+     "Burma Love",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Moya Cafe",
+     "Pinecrest Diner",
+     "Tratto",
+     "Chaat Corner",
+     "Donburi Ya"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Burma Love": [
+      "diet:gluten_free: stale_kb (listed as gluten-free (last checked 2025-11-10))",
+      "hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10))"
+     ],
+     "Akiko's Sushi Bar": [
+      "diet:gluten_free: unknown (no gluten-free information)"
+     ],
+     "Biscuits & Blues": [
+      "diet:gluten_free: unknown (no gluten-free information)"
+     ],
+     "Moya Cafe": [
+      "diet:gluten_free: unknown (no gluten-free information)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "3a9e3e49",
+   "parent": "4050a091",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.3,
+   "input": {
+    "restaurant": "Burma Love",
+    "need": [
+     "diet:gluten_free",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_web",
+      "detail": "page mentions gluten-free",
+      "source": "https://www.burmalove.co/",
+      "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "3e11656e",
+   "parent": "3a9e3e49",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.3,
+   "input": {
+    "query": "\"Burma Love\" San Francisco gluten-free hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "34b2c748",
+   "parent": "3a9e3e49",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.4,
+   "input": {
+    "url": "https://www.burmalove.co/"
+   },
+   "status": "ok",
+   "output": "183 chars",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6a70cd44",
+   "parent": "3a9e3e49",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 2.5,
+   "input": {
+    "url": "https://www.burmalove.co/",
+    "fields": [
+     "diet:gluten_free",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "diet:gluten_free",
+     "status": "confirmed_web",
+     "detail": "page mentions gluten-free",
+     "source": "https://www.burmalove.co/",
+     "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "abcd6ac8",
+   "parent": "6a70cd44",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 2.5,
+   "input": {
+    "user": "Restaurant: Burma Love\nURL: https://www.burmalove.co/\nQuestions (use the part before ':' as field):\n- diet:gluten_free: does the restaurant serve gluten-free food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Burma Love, Mint Plaza. Many dishes are gluten-free; ask your server for the gluten-free menu. Vegan options marked on the menu."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "807bad03",
+   "parent": "4050a091",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "restaurant": "Akiko's Sushi Bar",
+    "need": [
+     "diet:gluten_free"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f7094970",
+   "parent": "807bad03",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "query": "\"Akiko's Sushi Bar\" San Francisco gluten-free"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7e5befd4",
+   "parent": "807bad03",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "url": "https://akikossushibar.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ad06c3ca",
+   "parent": "4050a091",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.7,
+   "input": {
+    "restaurant": "Biscuits & Blues",
+    "need": [
+     "diet:gluten_free"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "d46a87ab",
+   "parent": "ad06c3ca",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "query": "\"Biscuits & Blues\" San Francisco gluten-free"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "931173b0",
+   "parent": "ad06c3ca",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "url": "https://biscuitsandblues.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c29736bc",
+   "parent": "4050a091",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Moya Cafe",
+    "need": [
+     "diet:gluten_free"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "51e9c003",
+   "parent": "c29736bc",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Moya Cafe\" San Francisco gluten-free"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "913e9d18",
+   "parent": "c29736bc",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://eatmoya.square.site/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9c205049",
+   "parent": "4050a091",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 2.9,
+   "input": {
+    "ranked": [
+     "Burma Love",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Moya Cafe",
+     "Pinecrest Diner",
+     "Tratto",
+     "Chaat Corner",
+     "Donburi Ya"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Burma Love",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4d179927",
+   "parent": "4050a091",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "group": {
+     "size": 3,
+     "neighborhood": "SoMa",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "gluten_free"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Burma Love",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "burmese"
+      ],
+      "phone": "+1 415-764-4965",
+      "website": "https://www.burmalove.co/",
+      "why": [
+       "in SoMa",
+       "gluten-free listed (needs re-check)",
+       "gluten-free options confirmed (web)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "confirmed_web",
+        "detail": "page mentions gluten-free"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Akiko's Sushi Bar",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "sushi"
+      ],
+      "phone": "+1 415-989-8218",
+      "website": "https://akikossushibar.com/",
+      "why": [
+       "nearby in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "neighborhood": "Union Square",
+      "cuisines": [],
+      "phone": "+1 415-292-2583",
+      "website": "https://biscuitsandblues.com/",
+      "why": [
+       "nearby in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off'"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 3 in SoMa on Fri Dec 11 at 7:00 PM, my first choice is Burma Love (SoMa): in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Akiko's Sushi Bar (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): nearby in Union Square; open at that time per listed hours.\nFor Burma Love I couldn't confirm hours that day. Call +1 415-764-4965 before you go.\nI couldn't confirm gluten-free options for either, so call ahead: Akiko's Sushi Bar +1 415-989-8218; Biscuits & Blues +1 415-292-2583."
+   },
+   "latency_ms": 1.1
+  },
+  {
+   "id": "fcb7027f",
+   "parent": "4d179927",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.0,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"SoMa\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"gluten_free\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Burma Love\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"burmese\"\n   ],\n   \"phone\": \"+1 415-764-4965\",\n   \"website\": \"https://www.burmalove.co/\",\n   \"why\": [\n    \"in SoMa\",\n    \"gluten-free listed (needs re-check)\",\n    \"gluten-free options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions gluten-free\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Akiko's Sushi Bar\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"sushi\"\n   ],\n   \"phone\": \"+1 415-989-8218\",\n   \"website\": \"https://akikossushibar.com/\",\n   \"why\": [\n    \"nearby in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours '11:00-14:"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "1be17ae123e2",
+  "latency_ms": 4,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.planner",
+   "llm.extract",
+   "llm.write"
+  ]
+ }
+}

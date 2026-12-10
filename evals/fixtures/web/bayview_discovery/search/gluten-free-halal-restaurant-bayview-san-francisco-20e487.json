@@ -1,0 +1,16 @@
+{
+ "query": "gluten-free halal restaurant Bayview San Francisco",
+ "hits": [
+  {
+   "title": "Fixture Halal Kitchen | Bayview",
+   "url": "https://fixture-halal-kitchen.test/",
+   "snippet": "Halal kitchen on Third Street with a gluten-free menu."
+  },
+  {
+   "title": "Best halal in SF - Yelp",
+   "url": "https://www.yelp.com/search?find_desc=halal",
+   "snippet": "Aggregator page."
+  }
+ ],
+ "synthetic": true
+}

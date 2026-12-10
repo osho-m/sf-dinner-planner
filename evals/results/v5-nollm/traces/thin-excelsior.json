@@ -1,0 +1,691 @@
+{
+ "request": {
+  "neighborhood": "Excelsior",
+  "party_size": 4,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "18:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Excelsior",
+   "Glen Park"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1229133824",
+    "name": "Dim the Way",
+    "website": "https://www.dimtheway.com/",
+    "phone": "+1 415-964-7062",
+    "address": "1109 Ocean Avenue",
+    "neighborhood": "Ingleside",
+    "cuisines": [
+     "chinese",
+     "dim_sum"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Ingleside",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 09:00-19:00; Th Off'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-10-19"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Ingleside",
+    "open at that time per listed hours"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n2055080122",
+    "name": "Fiore Caff\u00e8",
+    "website": "https://www.ordercaffefioresf.com",
+    "phone": "+1 415-642-4822",
+    "address": "3599 24th Street",
+    "neighborhood": "Noe Valley",
+    "cuisines": [
+     "italian"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Noe Valley",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Tu-Sa 17:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-18"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Noe Valley",
+    "open at that time per listed hours"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n2054149090",
+    "name": "Zante Pizza & Indian Cuisine",
+    "website": "https://www.zantespizza.com/",
+    "phone": "+1 415-821-3949",
+    "address": "3489 Mission Street",
+    "neighborhood": "Bernal Heights",
+    "cuisines": [
+     "pizza",
+     "indian"
+    ],
+    "source": "kb",
+    "score": 2.5,
+    "reasons": [
+     "nearby in Bernal Heights",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 11:00-15:00,17:00-23:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-07"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Bernal Heights",
+    "open at that time per listed hours"
+   ],
+   "caveats": [],
+   "call_script": null
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": true,
+ "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Dim the Way (Ingleside): nearby in Ingleside; open at that time per listed hours.\nBackup: Fiore Caff\u00e8 (Noe Valley): nearby in Noe Valley; open at that time per listed hours.\nBackup: Zante Pizza & Indian Cuisine (Bernal Heights): nearby in Bernal Heights; open at that time per listed hours.\nI looked beyond Excelsior because my data is thin there.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Teazzert Pho You: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo 11:00-21:00; Tu off; We-Su 11:00-21:00' (last checked date unknown))",
+  "Barney's Gourmet Hamburgers: hours: unknown (no hours listed)",
+  "Bonita: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Su-Th 10:00-21:00; Fr-Sa 10:00-22:00' (last checked date unknown))",
+  "Novy: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "5aa85bec",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Excelsior",
+    "party_size": 4,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 2.1
+  },
+  {
+   "id": "64f6a45a",
+   "parent": "5aa85bec",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Excelsior",
+    "party_size": 4,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Excelsior",
+     "Glen Park"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "7948be12",
+   "parent": "5aa85bec",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.3,
+   "input": {
+    "area": [
+     "Excelsior",
+     "Glen Park"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 1,
+    "excluded": [],
+    "top": [
+     [
+      "Teazzert Pho You",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "42ad4e51",
+   "parent": "5aa85bec",
+   "name": "widen_area",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 0.5,
+   "reason": "only 1 candidates in ['Excelsior', 'Glen Park']"
+  },
+  {
+   "id": "e9c57f62",
+   "parent": "5aa85bec",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.5,
+   "input": {
+    "area": [
+     "Excelsior",
+     "Glen Park",
+     "Bernal Heights",
+     "Ingleside",
+     "Noe Valley"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 14,
+    "excluded": [
+     {
+      "name": "Subs, Inc.",
+      "why": [
+       "listed hours 'Mo-Su 10:30-18:00' say closed Sat Dec 12, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Pancake Boy",
+      "why": [
+       "listed hours 'Mo-Su 09:00-14:00' say closed Sat Dec 12, 6:00 PM"
+      ]
+     },
+     {
+      "name": "The Salad Place & Rotisserie",
+      "why": [
+       "listed hours 'Mo-Fr 08:00-16:00; Sa-Su 08:00-15:30' say closed Sat Dec 12, 6:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Dim the Way",
+      2.5
+     ],
+     [
+      "Fiore Caff\u00e8",
+      2.5
+     ],
+     [
+      "Zante Pizza & Indian Cuisine",
+      2.5
+     ],
+     [
+      "Teazzert Pho You",
+      2.0
+     ],
+     [
+      "Barney's Gourmet Hamburgers",
+      1.0
+     ],
+     [
+      "Bonita",
+      1.0
+     ],
+     [
+      "Novy",
+      1.0
+     ],
+     [
+      "Old Jerusalem",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "841eba91",
+   "parent": "5aa85bec",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 0.8,
+   "input": {
+    "candidates": [
+     "Dim the Way",
+     "Fiore Caff\u00e8",
+     "Zante Pizza & Indian Cuisine",
+     "Teazzert Pho You",
+     "Barney's Gourmet Hamburgers",
+     "Bonita",
+     "Novy",
+     "Old Jerusalem"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Teazzert Pho You": [
+      "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo 11:00-21:00; Tu off; We-Su 11:00-21:00' (last checked date unknown))"
+     ],
+     "Barney's Gourmet Hamburgers": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Bonita": [
+      "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Su-Th 10:00-21:00; Fr-Sa 10:00-22:00' (last checked date unknown))"
+     ],
+     "Novy": [
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Dim the Way",
+     "Fiore Caff\u00e8",
+     "Zante Pizza & Indian Cuisine"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "6116d1b5",
+   "parent": "5aa85bec",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 0.9,
+   "input": {
+    "restaurant": "Teazzert Pho You",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e9657964",
+   "parent": "6116d1b5",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 0.9,
+   "input": {
+    "query": "\"Teazzert Pho You\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e87c7549",
+   "parent": "6116d1b5",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 0.9,
+   "input": {
+    "url": "https://enjoyteazzert.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2c4a4706",
+   "parent": "5aa85bec",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.0,
+   "input": {
+    "restaurant": "Barney's Gourmet Hamburgers",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "113cc23f",
+   "parent": "2c4a4706",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.0,
+   "input": {
+    "query": "\"Barney's Gourmet Hamburgers\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d64d79c7",
+   "parent": "2c4a4706",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.0,
+   "input": {
+    "url": "https://www.barneyshamburgers.com/barneys-san-francisco"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "dba103d6",
+   "parent": "5aa85bec",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.1,
+   "input": {
+    "restaurant": "Bonita",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2d25ed29",
+   "parent": "dba103d6",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "query": "\"Bonita\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e79fcc5a",
+   "parent": "dba103d6",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "url": "https://sfbonita.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "413a65da",
+   "parent": "5aa85bec",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.1,
+   "input": {
+    "restaurant": "Novy",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "38cd42bd",
+   "parent": "413a65da",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "query": "\"Novy\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "6e6a9491",
+   "parent": "413a65da",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "url": "https://www.novysf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "6e068d1f",
+   "parent": "5aa85bec",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.2,
+   "input": {
+    "ranked": [
+     "Dim the Way",
+     "Fiore Caff\u00e8",
+     "Zante Pizza & Indian Cuisine",
+     "Teazzert Pho You",
+     "Barney's Gourmet Hamburgers",
+     "Bonita",
+     "Novy",
+     "Old Jerusalem"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Dim the Way",
+     "Fiore Caff\u00e8",
+     "Zante Pizza & Indian Cuisine"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0613265e",
+   "parent": "5aa85bec",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Excelsior",
+     "date": "2026-12-12",
+     "time": "18:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Dim the Way",
+      "neighborhood": "Ingleside",
+      "cuisines": [
+       "chinese",
+       "dim_sum"
+      ],
+      "phone": "+1 415-964-7062",
+      "website": "https://www.dimtheway.com/",
+      "why": [
+       "nearby in Ingleside",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 09:00-19:00; Th Off'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Fiore Caff\u00e8",
+      "neighborhood": "Noe Valley",
+      "cuisines": [
+       "italian"
+      ],
+      "phone": "+1 415-642-4822",
+      "website": "https://www.ordercaffefioresf.com",
+      "why": [
+       "nearby in Noe Valley",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Tu-Sa 17:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Zante Pizza & Indian Cuisine",
+      "neighborhood": "Bernal Heights",
+      "cuisines": [
+       "pizza",
+       "indian"
+      ],
+      "phone": "+1 415-821-3949",
+      "website": "https://www.zantespizza.com/",
+      "why": [
+       "nearby in Bernal Heights",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 11:00-15:00,17:00-23:00'"
+       }
+      },
+      "not_confirmed": []
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": true,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Dim the Way (Ingleside): nearby in Ingleside; open at that time per listed hours.\nBackup: Fiore Caff\u00e8 (Noe Valley): nearby in Noe Valley; open at that time per listed hours.\nBackup: Zante Pizza & Indian Cuisine (Bernal Heights): nearby in Bernal Heights; open at that time per listed hours.\nI looked beyond Excelsior because my data is thin there."
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "85919a62",
+   "parent": "0613265e",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.3,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Excelsior\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Dim the Way\",\n   \"neighborhood\": \"Ingleside\",\n   \"cuisines\": [\n    \"chinese\",\n    \"dim_sum\"\n   ],\n   \"phone\": \"+1 415-964-7062\",\n   \"website\": \"https://www.dimtheway.com/\",\n   \"why\": [\n    \"nearby in Ingleside\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 09:00-19:00; Th Off'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Fiore Caff\\u00e8\",\n   \"neighborhood\": \"Noe Valley\",\n   \"cuisines\": [\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-642-4822\",\n   \"website\": \"https://www.ordercaffefioresf.com\",\n   \"why\": [\n    \"nearby in Noe Valley\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Tu-Sa 17:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Zante Pizza & Indian Cuisine\",\n   \"neighborhood\": \"Bernal Heights\",\n   \"cuisines\": [\n    \"pizza\",\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-821-3949\",\n   \"website\": \"https://www.zantespizza.com/\",\n   \"why\": [\n    \"nearby in Bernal Heights\",\n    \"open at that time per listed hours\"\n   ],\n   \"c"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "ac31af624bf2",
+  "latency_ms": 2,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

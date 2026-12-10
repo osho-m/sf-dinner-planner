@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "n286132370",
+  "name": "Mel's Drive-in",
+  "website": "https://melsdrive-in.com/restaurant/mels-lombard-street/",
+  "phone": "+1 415-921-2867",
+  "phone_raw": "+1-415-921-2867",
+  "address": null,
+  "postcode": "94123",
+  "lat": 37.79955,
+  "lon": -122.43705,
+  "neighborhood": "Marina",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "diner"
+  ],
+  "opening_hours": "Su-Th 06:30-00:00; Fr-Sa 06:30-03:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [
+   "casual"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/286132370",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/286132370",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/286132370",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n383507544",
+  "name": "Pinecrest Diner",
+  "website": "https://pinecrestdiner.com/",
+  "phone": "+1 415-885-6407",
+  "phone_raw": "+1 415 8856407",
+  "address": "401 Geary Street",
+  "postcode": null,
+  "lat": 37.787,
+  "lon": -122.40999,
+  "neighborhood": "Union Square",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "american"
+  ],
+  "opening_hours": "Mo-Su,PH 00:00+",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegan": "no",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/383507544",
+    "as_of": "2026-11-15",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/383507544",
+    "as_of": "2026-11-15",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/383507544",
+    "as_of": "2026-11-15",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2026-11-15"
+   }
+  },
+  "check_date": "2026-11-15"
+ },
+ {
+  "id": "n493884683",
+  "name": "Inle Burmese Cuisine",
+  "website": "https://inleburmesecuisine.com",
+  "phone": "+1 415-374-7378",
+  "phone_raw": "+1-415-374-7378",
+  "address": "822 Irving Street",
+  "postcode": "94122",
+  "lat": 37.76415,
+  "lon": -122.46681,
+  "neighborhood": "Inner Sunset",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "burmese",
+   "thai",
+   "asian"
+  ],
+  "opening_hours": "Mo off; Tu-Su 11:00-15:00,16:00-21:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "dairy_free": "yes",
+   "pescetarian": "yes",
+   "vegan": "yes",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/493884683",
+    "as_of": "2026-11-23",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/493884683",
+    "as_of": "2026-11-23",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/493884683",
+    "as_of": "2026-11-23",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2026-11-23"
+   }
+  },
+  "check_date": "2026-11-23"
+ },
+ {
+  "id": "n529117811",
+  "name": "Pakwan",
+  "website": "https://pakwanrestaurant.com/guerrero/",
+  "phone": "+1 415-255-2440",
+  "phone_raw": "+1-415-255-2440",
+  "address": "3180-82 16th Street",
+  "postcode": "94103",
+  "lat": 37.76495,
+  "lon": -122.42366,
+  "neighborhood": "Mission",
+  "neighborhood_confidence": "low",
+  "cuisines": [
+   "indian",
+   "pakistani"
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": true,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [
+   "outdoor"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/529117811",
+    "as_of": "2025-12-30",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/529117811",
+    "as_of": "2025-12-30",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/529117811",
+    "as_of": "2025-12-30",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2025-12-30"
+   }
+  },
+  "check_date": "2025-12-30"
+ },
+ {
+  "id": "n529772421",
+  "name": "Suppenküche",
+  "website": "https://www.suppenkuche.com/",
+  "phone": "+1 415-252-9289",
+  "phone_raw": "+1 415-252-9289",
+  "address": "525 Laguna Street",
+  "postcode": null,
+  "lat": 37.77635,
+  "lon": -122.42637,
+  "neighborhood": "Hayes Valley",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "german"
+  ],
+  "opening_hours": "Mo-Th 17:00-21:00; Fr 17:00-22:00; Sa 15:00-22:00; Su 15:00-20:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": true,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [
+   "outdoor"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/529772421",
+    "as_of": "2025-07-28",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/529772421",
+    "as_of": "2025-07-28",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/529772421",
+    "as_of": "2025-07-28",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2025-07-28"
+   }
+  },
+  "check_date": "2025-07-28"
+ },
+ {
+  "id": "n540452285",
+  "name": "Delfina",
+  "website": "https://www.delfinasf.com/",
+  "phone": "+1 415-552-4055",
+  "phone_raw": "+1 415 552 4055",
+  "address": "3621 18th Street",
+  "postcode": "94110",
+  "lat": 37.76141,
+  "lon": -122.42434,
+  "neighborhood": "Mission",
+  "neighborhood_confidence": "low",
+  "cuisines": [
+   "italian",
+   "pizza"
+  ],
+  "opening_hours": "Mo-Sa 16:30-22:00; Su 16:30-21:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": true,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [
+   "casual",
+   "outdoor"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/540452285",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/540452285",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/540452285",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n647656796",
+  "name": "Memphis Minnie's BBQ Joint",
+  "website": "https://memphisminniesbbq.com",
+  "phone": "+1 415-864-7675",
+  "phone_raw": "+1 415-864-7675",
+  "address": "576 Haight Street",
+  "postcode": null,
+  "lat": 37.77206,
+  "lon": -122.43166,
+  "neighborhood": "Lower Haight",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "barbecue"
+  ],
+  "opening_hours": "Mo off; Tu-Sa 11:00-22:00; Su 11:00-21:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegetarian": "no"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/647656796",
+    "as_of": "2026-05-26",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/647656796",
+    "as_of": "2026-05-26",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/647656796",
+    "as_of": "2026-05-26",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2026-05-26"
+   }
+  },
+  "check_date": "2026-05-26"
+ },
+ {
+  "id": "n647656805",
+  "name": "Indian Oven",
+  "website": "https://indianovensf.com/",
+  "phone": "+1 415-626-1628",
+  "phone_raw": "+1 415 6261628",
+  "address": "233 Fillmore Street",
+  "postcode": "94117",
+  "lat": 37.7717,
+  "lon": -122.43052,
+  "neighborhood": "Lower Haight",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "indian"
+  ],
+  "opening_hours": null,
+  "opening_hours_parseable": false,
+  "diet": {
+   "vegan": "yes",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/647656805",
+    "as_of": "2025-11-26",
+    "snapshot": "2026-12-10"
+   },
+   "hours": null,
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/647656805",
+    "as_of": "2025-11-26",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2025-11-26"
+   }
+  },
+  "check_date": "2025-11-26"
+ },
+ {
+  "id": "n696034559",
+  "name": "Sai's Vietnamese Restaurant",
+  "website": "https://saisvietnameserestaurant.com/",
+  "phone": "+1 415-362-3689",
+  "phone_raw": "+1 415 362 3689",
+  "address": "42 Columbus Avenue",
+  "postcode": "94111",
+  "lat": 37.79625,
+  "lon": -122.4041,
+  "neighborhood": "Chinatown",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "vietnamese",
+   "noodle",
+   "pho",
+   "sandwich"
+  ],
+  "opening_hours": "Mo-Sa 10:00-21:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "halal": "no",
+   "kosher": "no",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [
+   "casual"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/696034559",
+    "as_of": "2022-06-25",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/696034559",
+    "as_of": "2022-06-25",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/696034559",
+    "as_of": "2022-06-25",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2022-06-25"
+   }
+  },
+  "check_date": "2022-06-25"
+ },
+ {
+  "id": "n725066744",
+  "name": "Pharaohs Mediterranean Sandwiches",
+  "website": "http://pharaohssf.com",
+  "phone": "+1 415-802-1824",
+  "phone_raw": "+1 415 8021824",
+  "address": "608 Geary Street",
+  "postcode": "94102",
+  "lat": 37.78681,
+  "lon": -122.41356,
+  "neighborhood": "Tenderloin",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "mediterranean",
+   "egyptian"
+  ],
+  "opening_hours": null,
+  "opening_hours_parseable": false,
+  "diet": {
+   "halal": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/725066744",
+    "as_of": "2023-07-05",
+    "snapshot": "2026-12-10"
+   },
+   "hours": null,
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/725066744",
+    "as_of": "2023-07-05",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2023-07-05"
+   }
+  },
+  "check_date": "2023-07-05"
+ },
+ {
+  "id": "n725096408",
+  "name": "The Thonglor",
+  "website": "https://www.thonglorsf.com/",
+  "phone": "+1 415-346-3121",
+  "phone_raw": "+1 415 3463121",
+  "address": "420 Geary Street",
+  "postcode": null,
+  "lat": 37.78722,
+  "lon": -122.41032,
+  "neighborhood": "Union Square",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "thai"
+  ],
+  "opening_hours": "11:00-15:00,16:00-23:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegan": "yes",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "no",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/725096408",
+    "as_of": "2024-03-08",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/725096408",
+    "as_of": "2024-03-08",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/725096408",
+    "as_of": "2024-03-08",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2024-03-08"
+   }
+  },
+  "check_date": "2024-03-08"
+ },
+ {
+  "id": "n818060761",
+  "name": "Pakwan",
+  "website": "https://pakwanrestaurant.com/oferrell/",
+  "phone": "+1 415-776-0160",
+  "phone_raw": "+1 415 7760160",
+  "address": "501 O'Farrell Street",
+  "postcode": null,
+  "lat": 37.78569,
+  "lon": -122.41312,
+  "neighborhood": "Tenderloin",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "indian",
+   "pakistani"
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "halal": "yes",
+   "vegan": "yes",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "no",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/818060761",
+    "as_of": "2025-06-29",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/818060761",
+    "as_of": "2025-06-29",
+    "snapshot": "2026-12-10"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/818060761",
+    "as_of": "2025-06-29",
+    "snapshot": "2026-12-10"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2025-06-29"
+   }
+  },
+  "check_date": "2025-06-29"
+ },
+ {
+  "id": "n302448629",
+  "name": "Mezze and Mooore",
+  "website": "https://www.mezzeandmooore.com/",
+  "phone": "+1 415-654-5089",
+  "phone_raw": "+1 415 6545089",
+  "address": "198 Guerrero Street",
+  "postcode": "94103",
+  "lat": 37.76809,
+  "lon": -122.42459,
+  "neighborhood": "Lower Haight",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "lebanese"
+  ],
+  "opening_hours": "Mo-Sa 12:00-21:00; Su off",
+  "opening_hours_parseable": true,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/302448629",
+    "as_of": "2026-01-24",
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/302448629",
+    "as_of": "2026-01-24",
+    "snapshot": "2026-12-10"
+   },
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2026-01-24"
+   }
+  },
+  "check_date": "2026-01-24"
+ },
+ {
+  "id": "n317081652",
+  "name": "John's Grill Live Jazz",
+  "website": "https://www.johnsgrill.com/",
+  "phone": "+1 415-986-0069",
+  "phone_raw": "+1 415-986-0069",
+  "address": "63 Ellis Street",
+  "postcode": "94102",
+  "lat": 37.78546,
+  "lon": -122.40715,
+  "neighborhood": "Union Square",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "steak",
+   "seafood"
+  ],
+  "opening_hours": null,
+  "opening_hours_parseable": false,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": true,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [
+   "outdoor"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/317081652",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": null,
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n319020714",
+  "name": "Little Star Pizza",
+  "website": "http://www.littlestarpizza.com",
+  "phone": "+1 415-551-7827",
+  "phone_raw": "+1 415 551 7827",
+  "address": "400 Valencia Street",
+  "postcode": "94103",
+  "lat": 37.76645,
+  "lon": -122.4222,
+  "neighborhood": "Mission",
+  "neighborhood_confidence": "low",
+  "cuisines": [
+   "pizza"
+  ],
+  "opening_hours": "Su-Th 11:30-21:30; Fr,Sa 11:30-22:30",
+  "opening_hours_parseable": true,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [
+   "casual"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/319020714",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/319020714",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n331666407",
+  "name": "Tommaso's Ristorante Italiano",
+  "website": "https://www.tommasos.com/",
+  "phone": "+1 415-398-9696",
+  "phone_raw": "+1-415-398-9696",
+  "address": "1042 Kearny Street",
+  "postcode": null,
+  "lat": 37.79778,
+  "lon": -122.4053,
+  "neighborhood": "North Beach",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "italian"
+  ],
+  "opening_hours": "Tu-Sa 17:00-22:30; Su 16:00-21:30",
+  "opening_hours_parseable": true,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/331666407",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/331666407",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n366696563",
+  "name": "Belle Cora",
+  "website": "https://thebellecora.com/",
+  "phone": "+1 415-872-5451",
+  "phone_raw": "+1 415 8725451",
+  "address": "565 Green Street",
+  "postcode": "94133",
+  "lat": 37.79948,
+  "lon": -122.40842,
+  "neighborhood": "North Beach",
+  "neighborhood_confidence": "high",
+  "cuisines": [],
+  "opening_hours": "Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00",
+  "opening_hours_parseable": true,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": "https://thebellecora.com/",
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/366696563",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/366696563",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n366699257",
+  "name": "Barbara Pinseria & Cocktail Bar",
+  "website": "https://www.sfbarbara.com/",
+  "phone": "+1 415-445-3009",
+  "phone_raw": "+1 415 445 3009",
+  "address": "431 Columbus Avenue",
+  "postcode": "94133",
+  "lat": 37.79915,
+  "lon": -122.40878,
+  "neighborhood": "North Beach",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "italian",
+   "pizza",
+   "pinsa"
+  ],
+  "opening_hours": "Su-Th 12:00-22:00; Fr-Sa 12:00-23:00",
+  "opening_hours_parseable": true,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [
+   "casual"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/366699257",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/366699257",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n366701342",
+  "name": "Original Joe's",
+  "website": "https://originaljoes.com/",
+  "phone": "+1 415-775-4877",
+  "phone_raw": "+1 415 7754877",
+  "address": "601 Union Street",
+  "postcode": "94133",
+  "lat": 37.80033,
+  "lon": -122.40933,
+  "neighborhood": "North Beach",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "italian",
+   "burger",
+   "pasta",
+   "steak"
+  ],
+  "opening_hours": "Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00",
+  "opening_hours_parseable": true,
+  "diet": {},
+  "reservations": "yes",
+  "outdoor_seating": true,
+  "wheelchair": null,
+  "menu_url": "https://originaljoes.com/north-beach/menu/",
+  "style": [
+   "casual",
+   "outdoor",
+   "takes_reservations"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/366701342",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/366701342",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ },
+ {
+  "id": "n371002140",
+  "name": "Acquolina",
+  "website": "https://www.facebook.com/Acquolina-446017905573613/",
+  "phone": "+1 415-781-0331",
+  "phone_raw": "+1 415-781-0331",
+  "address": "1600 Stockton Street",
+  "postcode": null,
+  "lat": 37.8006,
+  "lon": -122.40908,
+  "neighborhood": "North Beach",
+  "neighborhood_confidence": "high",
+  "cuisines": [],
+  "opening_hours": null,
+  "opening_hours_parseable": false,
+  "diet": {},
+  "reservations": null,
+  "outdoor_seating": true,
+  "wheelchair": null,
+  "menu_url": null,
+  "style": [
+   "outdoor"
+  ],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/371002140",
+    "as_of": null,
+    "snapshot": "2026-12-10"
+   },
+   "hours": null,
+   "diet": null,
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": null
+   }
+  },
+  "check_date": null
+ }
+]

@@ -1,0 +1,1229 @@
+{
+ "request": {
+  "neighborhood": "Bayview",
+  "party_size": 8,
+  "cuisines": [],
+  "dietary": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-25",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 8,
+  "when_is_holiday": "Christmas Day",
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Bayview"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "further out in Haight-Ashbury (about 7 km away)",
+     "halal listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "group_size",
+      "status": "unknown",
+      "detail": "table for 8 not confirmable from listings; needs a call or booking",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "further out in Haight-Ashbury (about 7 km away)",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information",
+    "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed"
+   ],
+   "call_script": "Call Abu Salim Middle Eastern Grill at +1 415-522-0122: Do you have gluten-free options for one of us? What on the menu works? Can you seat 8 people together at 19:00, and do you take a reservation for that? Are you open on Friday, December 25 (Christmas Day) around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2627676155",
+    "name": "Blue Plate",
+    "website": "https://www.blueplatesf.com",
+    "phone": "+1 415-282-6777",
+    "address": "3218 Mission Street",
+    "neighborhood": "Bernal Heights",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "nearby in Bernal Heights",
+     "takes reservations"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "group_size",
+      "status": "unknown",
+      "detail": "table for 8 not confirmable from listings; needs a call or booking",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "listed hours 'We-Su 16:00-21:00; Mo,Tu off; Dec 20-Dec 28 off' do not cover that day",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "listed hours 'We-Su 16:00-21:00; Mo,Tu off; Dec 20-Dec 28 off' do not cover that day; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Bernal Heights",
+    "takes reservations"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing",
+    "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+    "hours that day: listed hours 'We-Su 16:00-21:00; Mo,Tu off; Dec 20-Dec 28 off' do not cover that day; web check found nothing"
+   ],
+   "call_script": "Call Blue Plate at +1 415-282-6777: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works? Can you seat 8 people together at 19:00, and do you take a reservation for that? Are you open on Friday, December 25 (Christmas Day) around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n7856936585",
+    "name": "Cuisine of Nepal",
+    "website": "https://cuisineofnepal.com/",
+    "phone": "+1 415-647-2222",
+    "address": "3486 Mission Street",
+    "neighborhood": "Bernal Heights",
+    "cuisines": [
+     "nepalese"
+    ],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "nearby in Bernal Heights",
+     "takes reservations"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "group_size",
+      "status": "unknown",
+      "detail": "table for 8 not confirmable from listings; needs a call or booking",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Bernal Heights",
+    "takes reservations"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing",
+    "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Cuisine of Nepal at +1 415-647-2222: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works? Can you seat 8 people together at 19:00, and do you take a reservation for that? Are you open on Friday, December 25 (Christmas Day) around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": true,
+ "widen_reason": "my data is thin there (1 matching places)",
+ "message": "Straight answer: I couldn't confirm a place near Bayview that serves gluten-free and halal for 8 on Fri Dec 25 at 7:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Abu Salim Middle Eastern Grill (Haight-Ashbury): further out in Haight-Ashbury (about 7 km away); halal listed; halal options confirmed (listing).\nBackup: Blue Plate (Bernal Heights): nearby in Bernal Heights; takes reservations.\nBackup: Cuisine of Nepal (Bernal Heights): nearby in Bernal Heights; takes reservations.\nI looked beyond Bayview because my data is thin there (1 matching places).\nFor Abu Salim Middle Eastern Grill I couldn't confirm gluten-free options, a table for the group, hours that day. Call +1 415-522-0122 before you go.\nI couldn't confirm gluten-free options, halal options, a table for the group, hours that day for either, so call ahead: Blue Plate +1 415-282-6777; Cuisine of Nepal +1 415-647-2222.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Blue Plate: diet:gluten_free: unknown (no gluten-free information)",
+  "Blue Plate: diet:halal: unknown (no halal information)",
+  "Blue Plate: hours: unknown (listed hours 'We-Su 16:00-21:00; Mo,Tu off; Dec 20-Dec 28 off' do not cover that day)",
+  "Cuisine of Nepal: diet:gluten_free: unknown (no gluten-free information)",
+  "Cuisine of Nepal: diet:halal: unknown (no halal information)",
+  "Cuisine of Nepal: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Gumbo Social: diet:gluten_free: unknown (no gluten-free information)",
+  "Gumbo Social: diet:halal: unknown (no halal information)",
+  "Gumbo Social: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "3rd Cousin: diet:gluten_free: unknown (no gluten-free information)",
+  "3rd Cousin: diet:halal: unknown (no halal information)",
+  "3rd Cousin: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "no place in my data near Bayview is confirmed for gluten_free, halal"
+ ],
+ "trace": [
+  {
+   "id": "0c2a5356",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Bayview",
+    "party_size": 8,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 52.0
+  },
+  {
+   "id": "f447b2f9",
+   "parent": "0c2a5356",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Bayview",
+    "party_size": 8,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 8,
+    "when_is_holiday": "Christmas Day",
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Bayview"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "ed54766a",
+   "parent": "0c2a5356",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.6,
+   "input": {
+    "area": [
+     "Bayview"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 3,
+    "excluded": [
+     {
+      "name": "All Good Pizza",
+      "why": [
+       "listed hours 'Mo-Fr 10:30-18:00;Sa-Su 11:00-18:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Breakfast at Tiffany's",
+      "why": [
+       "listed hours 'Mo-Fr 07:00-14:00, Sa-Su 08:00-15:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Gumbo Social",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "e036a5b7",
+   "parent": "0c2a5356",
+   "name": "widen_area",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 1.2,
+   "reason": "my data is thin there (1 matching places)"
+  },
+  {
+   "id": "4458e6be",
+   "parent": "0c2a5356",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "area": [
+     "Bayview",
+     "Bernal Heights",
+     "Dogpatch"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 39,
+    "excluded": [
+     {
+      "name": "All Good Pizza",
+      "why": [
+       "listed hours 'Mo-Fr 10:30-18:00;Sa-Su 11:00-18:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Breakfast at Tiffany's",
+      "why": [
+       "listed hours 'Mo-Fr 07:00-14:00, Sa-Su 08:00-15:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Four Chairs",
+      "why": [
+       "listed hours 'Mo-Fr 10:00-14:30; Sa-Su 09:00-15:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Blue Plate",
+      2.0
+     ],
+     [
+      "Cuisine of Nepal",
+      2.0
+     ],
+     [
+      "Gumbo Social",
+      2.0
+     ],
+     [
+      "3rd Cousin",
+      1.0
+     ],
+     [
+      "Baby Blues BBQ",
+      1.0
+     ],
+     [
+      "Bayshore Taqueria",
+      1.0
+     ],
+     [
+      "Besharam",
+      1.0
+     ],
+     [
+      "Chavita's Mexican Restaurant",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.7
+  },
+  {
+   "id": "5c62d327",
+   "parent": "0c2a5356",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "candidates": [
+     "Blue Plate",
+     "Cuisine of Nepal",
+     "Gumbo Social",
+     "3rd Cousin",
+     "Baby Blues BBQ",
+     "Bayshore Taqueria",
+     "Besharam",
+     "Chavita's Mexican Restaurant"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Blue Plate": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (listed hours 'We-Su 16:00-21:00; Mo,Tu off; Dec 20-Dec 28 off' do not cover that day)"
+     ],
+     "Cuisine of Nepal": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Gumbo Social": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "3rd Cousin": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "980deef2",
+   "parent": "0c2a5356",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.6,
+   "input": {
+    "restaurant": "Blue Plate",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "4f90ea84",
+   "parent": "980deef2",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.7,
+   "input": {
+    "query": "\"Blue Plate\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.2
+  },
+  {
+   "id": "745d26a5",
+   "parent": "980deef2",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.9,
+   "input": {
+    "url": "https://www.blueplatesf.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "28b493f7",
+   "parent": "980deef2",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.0,
+   "input": {
+    "url": "https://www.blueplatesf.com/menu-1"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d89a62b5",
+   "parent": "0c2a5356",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.2,
+   "input": {
+    "restaurant": "Cuisine of Nepal",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "6c0a2b9b",
+   "parent": "d89a62b5",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.3,
+   "input": {
+    "query": "\"Cuisine of Nepal\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "9bf62b48",
+   "parent": "d89a62b5",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.5,
+   "input": {
+    "url": "https://cuisineofnepal.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "61273385",
+   "parent": "d89a62b5",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.6,
+   "input": {
+    "url": "https://cuisineofnepal.com/food-menu/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "48d6d017",
+   "parent": "0c2a5356",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.7,
+   "input": {
+    "restaurant": "Gumbo Social",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "d95ebd3e",
+   "parent": "48d6d017",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.7,
+   "input": {
+    "query": "\"Gumbo Social\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "bcfe043c",
+   "parent": "48d6d017",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.8,
+   "input": {
+    "url": "https://gumbosocial.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "708ea088",
+   "parent": "0c2a5356",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.1,
+   "input": {
+    "restaurant": "3rd Cousin",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "37b14d8b",
+   "parent": "708ea088",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.1,
+   "input": {
+    "query": "\"3rd Cousin\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a338f805",
+   "parent": "708ea088",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.2,
+   "input": {
+    "url": "https://www.3rdcousinsf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fbdbabb7",
+   "parent": "0c2a5356",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 5.6,
+   "input": {
+    "query": "gluten-free halal restaurant Bayview San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "e4688bb7",
+   "parent": "fbdbabb7",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.6,
+   "input": {
+    "query": "gluten-free halal restaurant Bayview San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "b3048163",
+   "parent": "0c2a5356",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 6.1,
+   "input": {
+    "area": [
+     "Bernal Heights",
+     "Dogpatch",
+     "Excelsior",
+     "Potrero Hill",
+     "Glen Park",
+     "Mission",
+     "Noe Valley",
+     "Mission Bay",
+     "Castro",
+     "SoMa",
+     "Ingleside",
+     "Lower Haight",
+     "Hayes Valley",
+     "Civic Center",
+     "Tenderloin",
+     "Cole Valley",
+     "Union Square",
+     "Forest Hill",
+     "Haight-Ashbury",
+     "West Portal",
+     "NoPa",
+     "Japantown",
+     "Polk Gulch",
+     "Financial District",
+     "Chinatown",
+     "Nob Hill",
+     "Lakeshore",
+     "Inner Sunset",
+     "North Beach",
+     "Pacific Heights"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 573,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dim the Way",
+      "why": [
+       "listed hours 'Mo-Su 09:00-19:00; Th Off' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Town's End Restaurant & Bakery",
+      "why": [
+       "listed hours '08:00-14:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Subs, Inc.",
+      "why": [
+       "listed hours 'Mo-Su 10:30-18:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pancake Boy",
+      "why": [
+       "listed hours 'Mo-Su 09:00-14:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 25, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Abu Salim Middle Eastern Grill",
+      5.0
+     ],
+     [
+      "Copra",
+      5.0
+     ],
+     [
+      "Mashaallah",
+      5.0
+     ],
+     [
+      "Rose Indian Cusine",
+      5.0
+     ],
+     [
+      "Shizen",
+      5.0
+     ],
+     [
+      "Burma Love",
+      4.0
+     ],
+     [
+      "Kasa",
+      4.0
+     ],
+     [
+      "Oasis Grill",
+      4.0
+     ],
+     [
+      "Oasis Grill",
+      4.0
+     ],
+     [
+      "Pakwan",
+      4.0
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      4.0
+     ],
+     [
+      "Blue Plate",
+      3.0
+     ],
+     [
+      "Cuisine of Nepal",
+      3.0
+     ],
+     [
+      "Pinecrest Diner",
+      2.5
+     ],
+     [
+      "3rd Cousin",
+      2.0
+     ],
+     [
+      "707 Sutter",
+      2.0
+     ],
+     [
+      "Absinthe Brasserie & Bar",
+      2.0
+     ],
+     [
+      "Baby Blues BBQ",
+      2.0
+     ],
+     [
+      "Bayshore Taqueria",
+      2.0
+     ],
+     [
+      "Buena Vida Cantina on Belden",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 27.6
+  },
+  {
+   "id": "e68c5c61",
+   "parent": "0c2a5356",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 35.0,
+   "found": [
+    [
+     "Abu Salim Middle Eastern Grill",
+     1
+    ],
+    [
+     "Copra",
+     1
+    ],
+    [
+     "Mashaallah",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "fbed4d10",
+   "parent": "0c2a5356",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 35.1,
+   "input": {
+    "ranked": [
+     "Blue Plate",
+     "Cuisine of Nepal",
+     "Gumbo Social",
+     "3rd Cousin",
+     "Baby Blues BBQ",
+     "Bayshore Taqueria",
+     "Besharam",
+     "Chavita's Mexican Restaurant"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Abu Salim Middle Eastern Grill",
+     "Blue Plate",
+     "Cuisine of Nepal"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f144b60f",
+   "parent": "0c2a5356",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 35.2,
+   "input": {
+    "group": {
+     "size": 8,
+     "neighborhood": "Bayview",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "holiday": "Christmas Day",
+     "diets": [
+      "gluten_free",
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "further out in Haight-Ashbury (about 7 km away)",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information"
+       },
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "group_size": {
+        "status": "unknown",
+        "detail": "table for 8 not confirmable from listings; needs a call or booking"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "a table for the group",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Blue Plate",
+      "neighborhood": "Bernal Heights",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-282-6777",
+      "website": "https://www.blueplatesf.com",
+      "why": [
+       "nearby in Bernal Heights",
+       "takes reservations"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "group_size": {
+        "status": "unknown",
+        "detail": "table for 8 not confirmable from listings; needs a call or booking"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "listed hours 'We-Su 16:00-21:00; Mo,Tu off; Dec 20-Dec 28 off' do not cover that day; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options",
+       "a table for the group",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Cuisine of Nepal",
+      "neighborhood": "Bernal Heights",
+      "cuisines": [
+       "nepalese"
+      ],
+      "phone": "+1 415-647-2222",
+      "website": "https://cuisineofnepal.com/",
+      "why": [
+       "nearby in Bernal Heights",
+       "takes reservations"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "group_size": {
+        "status": "unknown",
+        "detail": "table for 8 not confirmable from listings; needs a call or booking"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options",
+       "a table for the group",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": true,
+    "widen_reason": "my data is thin there (1 matching places)",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Bayview that serves gluten-free and halal for 8 on Fri Dec 25 at 7:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Abu Salim Middle Eastern Grill (Haight-Ashbury): further out in Haight-Ashbury (about 7 km away); halal listed; halal options confirmed (listing).\nBackup: Blue Plate (Bernal Heights): nearby in Bernal Heights; takes reservations.\nBackup: Cuisine of Nepal (Bernal Heights): nearby in Bernal Heights; takes reservations.\nI looked beyond Bayview because my data is thin there (1 matching places).\nFor Abu Salim Middle Eastern Grill I couldn't confirm gluten-free options, a table for the group, hours that day. Call +1 415-522-0122 before you go.\nI couldn't confirm gluten-free options, halal options, a table for the group, hours that day for either, so call ahead: Blue Plate +1 415-282-6777; Cuisine of Nepal +1 415-647-2222."
+   },
+   "latency_ms": 16.8
+  },
+  {
+   "id": "70a5e883",
+   "parent": "f144b60f",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 35.3,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 8,\n  \"neighborhood\": \"Bayview\",\n  \"date\": \"2026-12-25\",\n  \"time\": \"19:00\",\n  \"holiday\": \"Christmas Day\",\n  \"diets\": [\n   \"gluten_free\",\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"further out in Haight-Ashbury (about 7 km away)\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information\"\n    },\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"group_size\": {\n     \"status\": \"unknown\",\n     \"detail\": \"table for 8 not confirmable from listings; needs a call or booking\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but Christmas Day hours are not listed\"\n    }\n   },\n   \"not_confirmed\": [\n    \"gluten-free options\",\n    \"a table for the group\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Blue Plate\",\n   \"neighborhood\": \"Bernal Heights\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-282-6777\",\n   \"website\": \"https://www.blueplatesf.com\",\n   \"why\": [\n    \"nearby in Bernal Heights\",\n    \"takes reservations\"\n  "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "44997377940d",
+  "latency_ms": 52,
+  "web_mode": "replay",
+  "web_calls": 11,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

@@ -1,0 +1,766 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 3,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "01:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 3,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n383507544",
+    "name": "Pinecrest Diner",
+    "website": "https://pinecrestdiner.com/",
+    "phone": "+1 415-885-6407",
+    "address": "401 Geary Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 3.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n904139678",
+    "name": "Mel's Drive-In",
+    "website": "https://melsdrive-in.com/",
+    "phone": "+1 415-227-0793",
+    "address": "801 Mission Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "in Union Square"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-15"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15); web check found nothing"
+   ],
+   "call_script": "Call Mel's Drive-In at +1 415-227-0793: Are you open on Saturday, December 12 around 01:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1295101210",
+    "name": "Buena Vida Cantina on Belden",
+    "website": "https://cantinaonbelden.com/",
+    "phone": "+1 415-874-9966",
+    "address": "56 Belden Place",
+    "neighborhood": "Chinatown",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in Chinatown"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Chinatown"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 1:00 AM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown)"
+   ],
+   "call_script": "Call Buena Vida Cantina on Belden at +1 415-874-9966: Are you open on Saturday, December 12 around 01:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 3 in Union Square on Sat Dec 12 at 1:00 AM, my first choice is Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nBackup: Mel's Drive-In (Union Square): in Union Square.\nBackup: Buena Vida Cantina on Belden (Chinatown): nearby in Chinatown.\nI couldn't confirm hours that day for either, so call ahead: Mel's Drive-In +1 415-227-0793; Buena Vida Cantina on Belden +1 415-874-9966.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "John's Grill Live Jazz: hours: unknown (no hours listed)",
+  "Lao Table: hours: unknown (no hours listed)",
+  "Mehfil Indian Restaurant: hours: unknown (no hours listed)",
+  "Mel's Drive-In: hours: stale_kb (open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15))"
+ ],
+ "trace": [
+  {
+   "id": "81e9be7e",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "01:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 3.8
+  },
+  {
+   "id": "f752159b",
+   "parent": "81e9be7e",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 3,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "01:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 3,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "9b0465fb",
+   "parent": "81e9be7e",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 74,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Tommy's Joynt",
+      "why": [
+       "listed hours 'Su-We 12:00-19:00; Th,Fr 12:00-24:00; Sa 13:00-24:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Ike's Kitchen",
+      "why": [
+       "listed hours 'Mo-Th 11:00-14:30,17:00-21:30; Fr,Sa 11:00-14:30,17:00-22:30; Su 17:00-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Son & Garden",
+      "why": [
+       "listed hours 'Mo-Th 09:00-15:00,17:00-21:00; Fr,Sa 09:00-15:00,17:00-21:30; Su 09:00-15:00,17:00-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Akiko's Sushi Bar",
+      "why": [
+       "listed hours '11:00-14:45,16:15-22:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Matador",
+      "why": [
+       "listed hours 'Su,Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed hours 'Mo-Sa 10:00-21:00' say closed Sat Dec 12, 1:00 AM"
+      ]
+     },
+     {
+      "name": "Henry's Hunan",
+      "why": [
+       "listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' say closed Sat Dec 12, 1:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Pinecrest Diner",
+      3.5
+     ],
+     [
+      "John's Grill Live Jazz",
+      2.0
+     ],
+     [
+      "Lao Table",
+      2.0
+     ],
+     [
+      "Mehfil Indian Restaurant",
+      2.0
+     ],
+     [
+      "Mel's Drive-In",
+      2.0
+     ],
+     [
+      "Acquolina",
+      1.0
+     ],
+     [
+      "Buena Vida Cantina on Belden",
+      1.0
+     ],
+     [
+      "Colombini",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.9
+  },
+  {
+   "id": "85294b53",
+   "parent": "81e9be7e",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.4,
+   "input": {
+    "candidates": [
+     "Pinecrest Diner",
+     "John's Grill Live Jazz",
+     "Lao Table",
+     "Mehfil Indian Restaurant",
+     "Mel's Drive-In",
+     "Acquolina",
+     "Buena Vida Cantina on Belden",
+     "Colombini"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "John's Grill Live Jazz": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Lao Table": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Mehfil Indian Restaurant": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Mel's Drive-In": [
+      "hours: stale_kb (open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15))"
+     ]
+    },
+    "kb_enough_for": [
+     "Pinecrest Diner"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4a6165d6",
+   "parent": "81e9be7e",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.5,
+   "input": {
+    "restaurant": "John's Grill Live Jazz",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "26e85294",
+   "parent": "4a6165d6",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.5,
+   "input": {
+    "query": "\"John's Grill Live Jazz\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "74f72098",
+   "parent": "4a6165d6",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "url": "https://www.johnsgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a240a234",
+   "parent": "81e9be7e",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "restaurant": "Lao Table",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "4d5d4b5d",
+   "parent": "a240a234",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "query": "\"Lao Table\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4fbc9ab7",
+   "parent": "a240a234",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "url": "https://laotablesf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "64819aa2",
+   "parent": "81e9be7e",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.7,
+   "input": {
+    "restaurant": "Mehfil Indian Restaurant",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f9528be7",
+   "parent": "64819aa2",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "query": "\"Mehfil Indian Restaurant\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "89ce6424",
+   "parent": "64819aa2",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://mehfilsf.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ec27b623",
+   "parent": "81e9be7e",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Mel's Drive-In",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "4fa89386",
+   "parent": "ec27b623",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Mel's Drive-In\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "de4a70e4",
+   "parent": "ec27b623",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://melsdrive-in.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "15077276",
+   "parent": "81e9be7e",
+   "name": "late_night_filter",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 2.9,
+   "dropped": [
+    "John's Grill Live Jazz",
+    "Lao Table"
+   ],
+   "kept": [
+    "Pinecrest Diner",
+    "Mel's Drive-In",
+    "Buena Vida Cantina on Belden"
+   ]
+  },
+  {
+   "id": "2b5fe05f",
+   "parent": "81e9be7e",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 2.9,
+   "input": {
+    "ranked": [
+     "Pinecrest Diner",
+     "John's Grill Live Jazz",
+     "Lao Table",
+     "Mehfil Indian Restaurant",
+     "Mel's Drive-In",
+     "Acquolina",
+     "Buena Vida Cantina on Belden",
+     "Colombini"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pinecrest Diner",
+     "Mel's Drive-In",
+     "Buena Vida Cantina on Belden"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f0f119ab",
+   "parent": "81e9be7e",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "group": {
+     "size": 3,
+     "neighborhood": "Union Square",
+     "date": "2026-12-12",
+     "time": "01:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pinecrest Diner",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-885-6407",
+      "website": "https://pinecrestdiner.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Mel's Drive-In",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-227-0793",
+      "website": "https://melsdrive-in.com/",
+      "why": [
+       "in Union Square"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Buena Vida Cantina on Belden",
+      "neighborhood": "Chinatown",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-874-9966",
+      "website": "https://cantinaonbelden.com/",
+      "why": [
+       "nearby in Chinatown"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 1:00 AM per listed hours 'Mo-Fr 11:00-26:00' (last checked date unknown)"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 3 in Union Square on Sat Dec 12 at 1:00 AM, my first choice is Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nBackup: Mel's Drive-In (Union Square): in Union Square.\nBackup: Buena Vida Cantina on Belden (Chinatown): nearby in Chinatown.\nI couldn't confirm hours that day for either, so call ahead: Mel's Drive-In +1 415-227-0793; Buena Vida Cantina on Belden +1 415-874-9966."
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "f4c09e14",
+   "parent": "f0f119ab",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.0,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"01:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pinecrest Diner\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-885-6407\",\n   \"website\": \"https://pinecrestdiner.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Mel's Drive-In\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-227-0793\",\n   \"website\": \"https://melsdrive-in.com/\",\n   \"why\": [\n    \"in Union Square\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 1:00 AM per listed hours 'Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-27:00' (last checked 2026-05-15); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Buena Vida Cantina on Belden\",\n   \"neighborhood\": \"Chinatown\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-874-9966\",\n   \"website\": \"https://cantinaonbelden.com/\",\n   \"why\": [\n    \"nearby in Chinatown\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \""
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "40f9a94c219c",
+  "latency_ms": 4,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

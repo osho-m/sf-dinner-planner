@@ -1,0 +1,1249 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 6,
+  "cuisines": [],
+  "dietary": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 6,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "w272598450",
+    "name": "Viva Goa",
+    "website": "https://vivagoaindiancusine.com",
+    "phone": "+1 415-440-2600",
+    "address": "2420 Lombard Street",
+    "neighborhood": "Marina",
+    "cuisines": [
+     "indian"
+    ],
+    "source": "kb",
+    "score": 9.0,
+    "reasons": [
+     "nearby in Marina",
+     "gluten-free listed",
+     "halal listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_kb",
+      "detail": "listed as gluten-free",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo off; Tu-Su 11:00-15:00,17:00-22:00' (last checked 2025-12-30)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Marina",
+    "gluten-free listed",
+    "halal listed",
+    "gluten-free options confirmed (listing)",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo off; Tu-Su 11:00-15:00,17:00-22:00' (last checked 2025-12-30)"
+   ],
+   "call_script": "Call Viva Goa at +1 415-440-2600: Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1368719000",
+    "name": "Burma Love",
+    "website": "https://www.burmalove.co/",
+    "phone": "+1 415-764-4965",
+    "address": "8 Mint Plaza",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "burmese"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in SoMa",
+     "gluten-free listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "stale_kb",
+      "detail": "listed as gluten-free (last checked 2025-11-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_web",
+      "detail": "page mentions gluten-free",
+      "source": "https://www.burmalove.co/",
+      "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-11-10"
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "gluten-free listed (needs re-check)",
+    "gluten-free options confirmed (web)"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing",
+    "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+   ],
+   "call_script": "Call Burma Love at +1 415-764-4965: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1362359508",
+    "name": "Mashaallah",
+    "website": "https://www.mashallahhalalfood.com",
+    "phone": "+1 510-685-5254",
+    "address": "315 5th Street",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "nearby in SoMa",
+     "halal listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-25"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Mashaallah at +1 510-685-5254: Do you have gluten-free options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": true,
+ "widen_reason": "",
+ "message": "For 6 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Viva Goa (Marina): nearby in Marina; gluten-free listed; halal listed.\nBackup: Burma Love (SoMa): nearby in SoMa; gluten-free listed (needs re-check).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nI looked beyond Union Square because my data is thin there.\nFor Viva Goa I couldn't confirm hours that day. Call +1 415-440-2600 before you go.\nFor Burma Love I couldn't confirm halal options, hours that day. Call +1 415-764-4965 before you go.\nFor Mashaallah I couldn't confirm gluten-free options, hours that day. Call +1 510-685-5254 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Mashaallah: diet:gluten_free: unknown (no gluten-free information)",
+  "Mashaallah: hours: unknown (no hours listed)",
+  "Burma Love: diet:gluten_free: stale_kb (listed as gluten-free (last checked 2025-11-10))",
+  "Burma Love: diet:halal: unknown (no halal information)",
+  "Burma Love: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10))",
+  "Kasa: diet:gluten_free: stale_kb (listed as gluten-free (last checked date unknown))",
+  "Kasa: diet:halal: unknown (no halal information)",
+  "Kasa: hours: unknown (no hours listed)",
+  "Oasis Grill: diet:gluten_free: unknown (no gluten-free information)",
+  "Oasis Grill: diet:halal: stale_kb (listed as halal (last checked date unknown))",
+  "Oasis Grill: hours: unknown (listed hours 'closed \"Temporarily closed\"' do not cover that day)",
+  "no place in my data near Union Square is confirmed for gluten_free, halal"
+ ],
+ "trace": [
+  {
+   "id": "b2a41685",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 6,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 70.7
+  },
+  {
+   "id": "78d9f24d",
+   "parent": "b2a41685",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 6,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 6,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "7197fcb7",
+   "parent": "b2a41685",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.7,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 223,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "SAJJ Mediterranean",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Turtle Tower",
+      "why": [
+       "listed hours '09:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Taylor Street Coffee Shop",
+      "why": [
+       "listed hours 'Mo-Su 08:00-13:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Mashaallah",
+      5.0
+     ],
+     [
+      "Burma Love",
+      4.0
+     ],
+     [
+      "Kasa",
+      4.0
+     ],
+     [
+      "Oasis Grill",
+      4.0
+     ],
+     [
+      "Oasis Grill",
+      4.0
+     ],
+     [
+      "Pakwan",
+      4.0
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      4.0
+     ],
+     [
+      "Akiko's Sushi Bar",
+      3.5
+     ]
+    ]
+   },
+   "latency_ms": 10.7
+  },
+  {
+   "id": "b55d079b",
+   "parent": "b2a41685",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 11.7,
+   "input": {
+    "candidates": [
+     "Mashaallah",
+     "Burma Love",
+     "Kasa",
+     "Oasis Grill",
+     "Oasis Grill",
+     "Pakwan",
+     "Pharaohs Mediterranean Sandwiches",
+     "Akiko's Sushi Bar"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Mashaallah": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Burma Love": [
+      "diet:gluten_free: stale_kb (listed as gluten-free (last checked 2025-11-10))",
+      "diet:halal: unknown (no halal information)",
+      "hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10))"
+     ],
+     "Kasa": [
+      "diet:gluten_free: stale_kb (listed as gluten-free (last checked date unknown))",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Oasis Grill": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: stale_kb (listed as halal (last checked date unknown))",
+      "hours: unknown (listed hours 'closed \"Temporarily closed\"' do not cover that day)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "12e7d2d0",
+   "parent": "b2a41685",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 12.1,
+   "input": {
+    "restaurant": "Mashaallah",
+    "need": [
+     "diet:gluten_free",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "58e04c44",
+   "parent": "12e7d2d0",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 12.2,
+   "input": {
+    "query": "\"Mashaallah\" San Francisco gluten-free hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.4
+  },
+  {
+   "id": "5ca260c3",
+   "parent": "12e7d2d0",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 12.6,
+   "input": {
+    "url": "https://www.mashallahhalalfood.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "3c111910",
+   "parent": "b2a41685",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 12.8,
+   "input": {
+    "restaurant": "Burma Love",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "diet:gluten_free",
+      "status": "confirmed_web",
+      "detail": "page mentions gluten-free",
+      "source": "https://www.burmalove.co/",
+      "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 2.2
+  },
+  {
+   "id": "ff826228",
+   "parent": "3c111910",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 12.9,
+   "input": {
+    "query": "\"Burma Love\" San Francisco gluten-free halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "322f38cf",
+   "parent": "3c111910",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 13.0,
+   "input": {
+    "url": "https://www.burmalove.co/"
+   },
+   "status": "ok",
+   "output": "183 chars",
+   "latency_ms": 1.3
+  },
+  {
+   "id": "4612b8bd",
+   "parent": "b2a41685",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 13.4,
+   "input": {
+    "restaurant": "Kasa",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "839c5a9d",
+   "parent": "4612b8bd",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 13.5,
+   "input": {
+    "query": "\"Kasa\" San Francisco gluten-free halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a09fce9f",
+   "parent": "4612b8bd",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 13.6,
+   "input": {
+    "url": "https://www.kasaindian.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5cebb296",
+   "parent": "4612b8bd",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 13.7,
+   "input": {
+    "url": "https://www.kasaindian.com/menu/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4d874335",
+   "parent": "b2a41685",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 13.8,
+   "input": {
+    "restaurant": "Oasis Grill",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "adbcf55d",
+   "parent": "4d874335",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 13.9,
+   "input": {
+    "query": "\"Oasis Grill\" San Francisco gluten-free halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6d3f6609",
+   "parent": "4d874335",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 14.1,
+   "input": {
+    "url": "https://oasisgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5e0ca75e",
+   "parent": "3c111910",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 14.4,
+   "input": {
+    "url": "https://www.burmalove.co/",
+    "fields": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "diet:gluten_free",
+     "status": "confirmed_web",
+     "detail": "page mentions gluten-free",
+     "source": "https://www.burmalove.co/",
+     "quote": "Many dishes are gluten-free; ask your server for the gluten-free menu.",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.6
+  },
+  {
+   "id": "9b5fe859",
+   "parent": "5e0ca75e",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 14.5,
+   "input": {
+    "user": "Restaurant: Burma Love\nURL: https://www.burmalove.co/\nQuestions (use the part before ':' as field):\n- diet:gluten_free: does the restaurant serve gluten-free food?\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Burma Love, Mint Plaza. Many dishes are gluten-free; ask your server for the gluten-free menu. Vegan options marked on the menu."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d9987c87",
+   "parent": "b2a41685",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 15.5,
+   "input": {
+    "query": "gluten-free halal restaurant Union Square San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "0b825b11",
+   "parent": "d9987c87",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 15.5,
+   "input": {
+    "query": "gluten-free halal restaurant Union Square San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "c592f871",
+   "parent": "b2a41685",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 16.3,
+   "input": {
+    "area": [
+     "Russian Hill",
+     "Hayes Valley",
+     "Japantown",
+     "Mission Bay",
+     "Fisherman's Wharf",
+     "Pacific Heights",
+     "Lower Haight",
+     "Cow Hollow",
+     "NoPa",
+     "Marina",
+     "Potrero Hill",
+     "Mission",
+     "Dogpatch",
+     "Castro",
+     "Haight-Ashbury",
+     "Cole Valley",
+     "Noe Valley",
+     "Inner Richmond",
+     "Presidio",
+     "Bernal Heights",
+     "Inner Sunset",
+     "Glen Park",
+     "Forest Hill",
+     "Bayview",
+     "Outer Richmond",
+     "West Portal",
+     "Excelsior"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 448,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Town's End Restaurant & Bakery",
+      "why": [
+       "listed hours '08:00-14:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Ironwoods",
+      "why": [
+       "listed hours 'Mo-Su 07:30-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Subs, Inc.",
+      "why": [
+       "listed hours 'Mo-Su 10:30-18:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pancake Boy",
+      "why": [
+       "listed hours 'Mo-Su 09:00-14:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Lou's Cafe",
+      "why": [
+       "listed hours 'Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su 09:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Art's Cafe",
+      "why": [
+       "listed hours 'Tu-Su 07:30-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Mr. Pickle's Sandwich Shop",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-19:00; Sa 10:00-17:00; Su 11:00-17:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Wen Chang Dumplings",
+      "why": [
+       "listed hours 'Tu-Su 16:00-21:00; Tu-Su 11:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Bay Watch",
+      "why": [
+       "listed hours '07:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "A16",
+      "why": [
+       "listed hours 'Mo-Th 17:00-21:00; Sa 12:00-21:30; Su 12:00-21:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Plow",
+      "why": [
+       "listed hours 'Mo-Fr 07:00-14:00; Sa-Su 08:00-14:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Savor",
+      "why": [
+       "listed hours 'Tu-Su 09:00-15:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Viva Goa",
+      9.0
+     ],
+     [
+      "Abu Salim Middle Eastern Grill",
+      6.5
+     ],
+     [
+      "Rose Indian Cusine",
+      6.5
+     ],
+     [
+      "Shizen",
+      6.5
+     ],
+     [
+      "Copra",
+      5.0
+     ],
+     [
+      "World Wrapps",
+      4.0
+     ],
+     [
+      "Hazie's",
+      3.5
+     ],
+     [
+      "Kibatsu",
+      3.5
+     ],
+     [
+      "Shoshin Sushi",
+      3.5
+     ],
+     [
+      "Aydea",
+      2.5
+     ],
+     [
+      "Bella Trattoria",
+      2.5
+     ],
+     [
+      "Blue Barn Cole Valley",
+      2.5
+     ],
+     [
+      "Brenda's Meat & Three",
+      2.5
+     ],
+     [
+      "Cantina Los Mayos",
+      2.5
+     ],
+     [
+      "Cha Cha Cha",
+      2.5
+     ],
+     [
+      "Cybelle's Front Room",
+      2.5
+     ],
+     [
+      "Dumpling Home",
+      2.5
+     ],
+     [
+      "Ebisu",
+      2.5
+     ],
+     [
+      "Elsy's",
+      2.5
+     ],
+     [
+      "Espetus Churrascaria",
+      2.5
+     ]
+    ]
+   },
+   "latency_ms": 31.3
+  },
+  {
+   "id": "f221f313",
+   "parent": "b2a41685",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 49.2,
+   "found": [
+    [
+     "Viva Goa",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "3e3e275f",
+   "parent": "b2a41685",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 49.3,
+   "input": {
+    "ranked": [
+     "Burma Love",
+     "Mashaallah",
+     "Kasa",
+     "Oasis Grill",
+     "Oasis Grill",
+     "Pakwan",
+     "Pharaohs Mediterranean Sandwiches",
+     "Akiko's Sushi Bar"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Viva Goa",
+     "Burma Love",
+     "Mashaallah"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1588c051",
+   "parent": "b2a41685",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 49.4,
+   "input": {
+    "group": {
+     "size": 6,
+     "neighborhood": "Union Square",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "gluten_free",
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Viva Goa",
+      "neighborhood": "Marina",
+      "cuisines": [
+       "indian"
+      ],
+      "phone": "+1 415-440-2600",
+      "website": "https://vivagoaindiancusine.com",
+      "why": [
+       "nearby in Marina",
+       "gluten-free listed",
+       "halal listed",
+       "gluten-free options confirmed (listing)",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "confirmed_kb",
+        "detail": "listed as gluten-free"
+       },
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo off; Tu-Su 11:00-15:00,17:00-22:00' (last checked 2025-12-30)"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Burma Love",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "burmese"
+      ],
+      "phone": "+1 415-764-4965",
+      "website": "https://www.burmalove.co/",
+      "why": [
+       "nearby in SoMa",
+       "gluten-free listed (needs re-check)",
+       "gluten-free options confirmed (web)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "confirmed_web",
+        "detail": "page mentions gluten-free"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Mashaallah",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "pakistani"
+      ],
+      "phone": "+1 510-685-5254",
+      "website": "https://www.mashallahhalalfood.com",
+      "why": [
+       "nearby in SoMa",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": true,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 6 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Viva Goa (Marina): nearby in Marina; gluten-free listed; halal listed.\nBackup: Burma Love (SoMa): nearby in SoMa; gluten-free listed (needs re-check).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nI looked beyond Union Square because my data is thin there.\nFor Viva Goa I couldn't confirm hours that day. Call +1 415-440-2600 before you go.\nFor Burma Love I couldn't confirm halal options, hours that day. Call +1 415-764-4965 before you go.\nFor Mashaallah I couldn't confirm gluten-free options, hours that day. Call +1 510-685-5254 before you go."
+   },
+   "latency_ms": 21.3
+  },
+  {
+   "id": "7660a0be",
+   "parent": "1588c051",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 49.6,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 6,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"gluten_free\",\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Viva Goa\",\n   \"neighborhood\": \"Marina\",\n   \"cuisines\": [\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-440-2600\",\n   \"website\": \"https://vivagoaindiancusine.com\",\n   \"why\": [\n    \"nearby in Marina\",\n    \"gluten-free listed\",\n    \"halal listed\",\n    \"gluten-free options confirmed (listing)\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as gluten-free\"\n    },\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo off; Tu-Su 11:00-15:00,17:00-22:00' (last checked 2025-12-30)\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Burma Love\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"burmese\"\n   ],\n   \"phone\": \"+1 415-764-4965\",\n   \"website\": \"https://www.burmalove.co/\",\n   \"why\": [\n    \"nearby in SoMa\",\n    \"gluten-free listed (needs re-check)\",\n    \"gluten-free options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions glute"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "1ffbf3fa61e4",
+  "latency_ms": 71,
+  "web_mode": "replay",
+  "web_calls": 10,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "request": {
+  "neighborhood": "Fisherman's Wharf",
+  "party_size": 2,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-15",
+  "time": "04:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Fisherman's Wharf",
+   "Russian Hill",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n371002140",
+    "name": "Acquolina",
+    "website": "https://www.facebook.com/Acquolina-446017905573613/",
+    "phone": "+1 415-781-0331",
+    "address": "1600 Stockton Street",
+    "neighborhood": "North Beach",
+    "cuisines": [],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in North Beach"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in North Beach"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Acquolina at +1 415-781-0331: Are you open on Tuesday, December 15 around 04:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2167144975",
+    "name": "Fin Thai Eatery",
+    "website": "https://finthaisf.com/",
+    "phone": "+1 415-636-9966",
+    "address": "2327 Polk Street",
+    "neighborhood": "Russian Hill",
+    "cuisines": [
+     "thai"
+    ],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in Russian Hill"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Russian Hill"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Fin Thai Eatery at +1 415-636-9966: Are you open on Tuesday, December 15 around 04:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n766264586",
+    "name": "Leopold's",
+    "website": "https://www.leopoldssf.com/",
+    "phone": "+1 415-474-2000",
+    "address": "2400 Polk Street",
+    "neighborhood": "Russian Hill",
+    "cuisines": [
+     "german"
+    ],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in Russian Hill"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Russian Hill"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Leopold's at +1 415-474-2000: Are you open on Tuesday, December 15 around 04:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 2 in Fisherman's Wharf on Tue Dec 15 at 4:00 AM, my first choice is Acquolina (North Beach): nearby in North Beach.\nBackup: Fin Thai Eatery (Russian Hill): nearby in Russian Hill.\nBackup: Leopold's (Russian Hill): nearby in Russian Hill.\nFor Acquolina I couldn't confirm hours that day. Call +1 415-781-0331 before you go.\nFor Fin Thai Eatery I couldn't confirm hours that day. Call +1 415-636-9966 before you go.\nFor Leopold's I couldn't confirm hours that day. Call +1 415-474-2000 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Acquolina: hours: unknown (no hours listed)",
+  "Fin Thai Eatery: hours: unknown (no hours listed)",
+  "Leopold's: hours: unknown (no hours listed)",
+  "Pier 23 Cafe: hours: unknown (listed hours 'We-Su 11:30-19:00' do not cover that day)"
+ ],
+ "trace": [
+  {
+   "id": "5ce14184",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Fisherman's Wharf",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-15",
+    "time": "04:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 5.8
+  },
+  {
+   "id": "450197b6",
+   "parent": "5ce14184",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Fisherman's Wharf",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-15",
+    "time": "04:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Fisherman's Wharf",
+     "Russian Hill",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "43a3a4b3",
+   "parent": "5ce14184",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.5,
+   "input": {
+    "area": [
+     "Fisherman's Wharf",
+     "Russian Hill",
+     "North Beach"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 18,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "McCormick & Schmick's",
+      "why": [
+       "listed hours 'Su 11:30-21:00; Mo-Th 15:30-21:00; Fr-Sa 11:30-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Hard Rock Cafe",
+      "why": [
+       "listed hours '11:00-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "IHOP",
+      "why": [
+       "listed hours 'Mo-Th,Su 06:00-22:00; Fr-Sa 06:00-24:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Abrazo",
+      "why": [
+       "listed hours 'Tu-Sa 17:30-22:00; Su 17:00-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Th 11:30-22:00; Fr-Sa 11:30-24:00; Su 11:30-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Lemongrass",
+      "why": [
+       "listed hours 'Mo-Th 11:00-22:00; Fr-Su 11:00-22:30; Su 11:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Acquolina",
+      1.0
+     ],
+     [
+      "Fin Thai Eatery",
+      1.0
+     ],
+     [
+      "Leopold's",
+      1.0
+     ],
+     [
+      "Pier 23 Cafe",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 2.4
+  },
+  {
+   "id": "7699acca",
+   "parent": "5ce14184",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "candidates": [
+     "Acquolina",
+     "Fin Thai Eatery",
+     "Leopold's",
+     "Pier 23 Cafe"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Acquolina": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Fin Thai Eatery": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Leopold's": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Pier 23 Cafe": [
+      "hours: unknown (listed hours 'We-Su 11:30-19:00' do not cover that day)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "91a406b1",
+   "parent": "5ce14184",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "restaurant": "Acquolina",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "eaf5826d",
+   "parent": "91a406b1",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "query": "\"Acquolina\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "ed8ca1cd",
+   "parent": "91a406b1",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "https://www.facebook.com/Acquolina-446017905573613/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cb5b09bc",
+   "parent": "5ce14184",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "restaurant": "Fin Thai Eatery",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "78de8268",
+   "parent": "cb5b09bc",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "query": "\"Fin Thai Eatery\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "27eee95c",
+   "parent": "cb5b09bc",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://finthaisf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ba267d9f",
+   "parent": "5ce14184",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.2,
+   "input": {
+    "restaurant": "Leopold's",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a37f1e6d",
+   "parent": "ba267d9f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "\"Leopold's\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a9a80de7",
+   "parent": "ba267d9f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://www.leopoldssf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "03893231",
+   "parent": "5ce14184",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.3,
+   "input": {
+    "restaurant": "Pier 23 Cafe",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "db5393be",
+   "parent": "03893231",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "query": "\"Pier 23 Cafe\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a4788417",
+   "parent": "03893231",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "url": "https://www.pier23cafe.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "24efb55e",
+   "parent": "5ce14184",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.4,
+   "input": {
+    "ranked": [
+     "Acquolina",
+     "Fin Thai Eatery",
+     "Leopold's",
+     "Pier 23 Cafe"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Acquolina",
+     "Fin Thai Eatery",
+     "Leopold's"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0a14db35",
+   "parent": "5ce14184",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.4,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Fisherman's Wharf",
+     "date": "2026-12-15",
+     "time": "04:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Acquolina",
+      "neighborhood": "North Beach",
+      "cuisines": [],
+      "phone": "+1 415-781-0331",
+      "website": "https://www.facebook.com/Acquolina-446017905573613/",
+      "why": [
+       "nearby in North Beach"
+      ],
+      "checks": {
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Fin Thai Eatery",
+      "neighborhood": "Russian Hill",
+      "cuisines": [
+       "thai"
+      ],
+      "phone": "+1 415-636-9966",
+      "website": "https://finthaisf.com/",
+      "why": [
+       "nearby in Russian Hill"
+      ],
+      "checks": {
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Leopold's",
+      "neighborhood": "Russian Hill",
+      "cuisines": [
+       "german"
+      ],
+      "phone": "+1 415-474-2000",
+      "website": "https://www.leopoldssf.com/",
+      "why": [
+       "nearby in Russian Hill"
+      ],
+      "checks": {
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in Fisherman's Wharf on Tue Dec 15 at 4:00 AM, my first choice is Acquolina (North Beach): nearby in North Beach.\nBackup: Fin Thai Eatery (Russian Hill): nearby in Russian Hill.\nBackup: Leopold's (Russian Hill): nearby in Russian Hill.\nFor Acquolina I couldn't confirm hours that day. Call +1 415-781-0331 before you go.\nFor Fin Thai Eatery I couldn't confirm hours that day. Call +1 415-636-9966 before you go.\nFor Leopold's I couldn't confirm hours that day. Call +1 415-474-2000 before you go."
+   },
+   "latency_ms": 2.4
+  },
+  {
+   "id": "b33d3ac1",
+   "parent": "0a14db35",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.5,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Fisherman's Wharf\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"04:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Acquolina\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [],\n   \"phone\": \"+1 415-781-0331\",\n   \"website\": \"https://www.facebook.com/Acquolina-446017905573613/\",\n   \"why\": [\n    \"nearby in North Beach\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Fin Thai Eatery\",\n   \"neighborhood\": \"Russian Hill\",\n   \"cuisines\": [\n    \"thai\"\n   ],\n   \"phone\": \"+1 415-636-9966\",\n   \"website\": \"https://finthaisf.com/\",\n   \"why\": [\n    \"nearby in Russian Hill\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Leopold's\",\n   \"neighborhood\": \"Russian Hill\",\n   \"cuisines\": [\n    \"german\"\n   ],\n   \"phone\": \"+1 415-474-2000\",\n   \"website\": \"https://www.leopoldssf.com/\",\n   \"why\": [\n    \"nearby in Russian Hill\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  }\n ],\n \"not"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "3b2505d65207",
+  "latency_ms": 6,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

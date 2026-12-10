@@ -1,0 +1,782 @@
+{
+ "request": {
+  "neighborhood": "Mission",
+  "party_size": 4,
+  "cuisines": [
+   "mexican"
+  ],
+  "dietary": [],
+  "allergies": [
+   "peanut"
+  ],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [
+   "peanut"
+  ],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [
+   "mexican"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Mission",
+   "Potrero Hill"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n3202476750",
+    "name": "La Taqueria",
+    "website": "https://lataqueriasf.com/",
+    "phone": "+1 415-285-7117",
+    "address": "2889 Mission Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 6.5,
+    "reasons": [
+     "in Mission",
+     "matches cuisine",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "allergy:peanut",
+      "status": "unknown",
+      "detail": "peanut allergy handling is not in any listing; needs a call",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Tu off; We-Sa 11:00-20:45; Su 11:00-19:45'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-24"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "peanut allergy handling: peanut allergy handling is not in any listing; needs a call"
+   ],
+   "call_script": "Call La Taqueria at +1 415-285-7117: One of us has a peanut allergy. Can the kitchen prepare dishes without it and avoid cross-contact?"
+  },
+  {
+   "candidate": {
+    "id": "n13393504106",
+    "name": "Casa de la Condesa",
+    "website": "https://www.casadelacondesa.com",
+    "phone": "+1 415-829-3300",
+    "address": "2763 Mission Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "allergy:peanut",
+      "status": "unknown",
+      "detail": "peanut allergy handling is not in any listing; needs a call",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-21"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-21"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "peanut allergy handling: peanut allergy handling is not in any listing; needs a call",
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21); web check found nothing"
+   ],
+   "call_script": "Call Casa de la Condesa at +1 415-829-3300: One of us has a peanut allergy. Can the kitchen prepare dishes without it and avoid cross-contact? Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n3190914162",
+    "name": "Little Chihuahua",
+    "website": "https://www.thelittlechihuahua.com/location/mission",
+    "phone": "+1 415-355-9144",
+    "address": "581 Valencia Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "allergy:peanut",
+      "status": "unknown",
+      "detail": "peanut allergy handling is not in any listing; needs a call",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "peanut allergy handling: peanut allergy handling is not in any listing; needs a call",
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Little Chihuahua at +1 415-355-9144: One of us has a peanut allergy. Can the kitchen prepare dishes without it and avoid cross-contact? Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "For 4 in Mission on Sat Dec 12 at 7:00 PM, my first choice is La Taqueria (Mission): in Mission; matches cuisine; open at that time per listed hours.\nBackup: Casa de la Condesa (Mission): in Mission; matches cuisine.\nBackup: Little Chihuahua (Mission): in Mission; matches cuisine.\nFor La Taqueria I couldn't confirm peanut allergy handling. Call +1 415-285-7117 before you go.\nI couldn't confirm peanut allergy handling, hours that day for either, so call ahead: Casa de la Condesa +1 415-829-3300; Little Chihuahua +1 415-355-9144.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Casa de la Condesa: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21))",
+  "Little Chihuahua: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00' (last checked date unknown))",
+  "Lol\u00f3: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:00-21:30; Fr-Sa 17:00-22:00' (last checked 2026-05-10))",
+  "Pancho Villa: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02))"
+ ],
+ "trace": [
+  {
+   "id": "83b67b1a",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 4,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [],
+    "allergies": [
+     "peanut"
+    ],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 27.1
+  },
+  {
+   "id": "db527a3e",
+   "parent": "83b67b1a",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 4,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [],
+    "allergies": [
+     "peanut"
+    ],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [
+     "peanut"
+    ],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [
+     "mexican"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "7b531524",
+   "parent": "83b67b1a",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 1.0,
+   "input": {
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "diets": [],
+    "cuisines": [
+     "mexican"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 86,
+    "excluded": [
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dos Pi\u00f1as",
+      "why": [
+       "listed hours 'Mo-Fr 10:00-20:00; Sa 11:00-17:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Mr. Pickle's Sandwich Shop",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-19:00; Sa 10:00-17:00; Su 11:00-17:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Plow",
+      "why": [
+       "listed hours 'Mo-Fr 07:00-14:00; Sa-Su 08:00-14:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "YAMO",
+      "why": [
+       "listed hours 'Mo-Fr 17:30-21:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dagwood & Scoops",
+      "why": [
+       "listed hours 'Mo-Fr 13:00-17:45, Sa-Su 13:00-16:45' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Boogaloos",
+      "why": [
+       "listed hours '09:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Bageletto",
+      "why": [
+       "listed hours 'Sa-Su 08:00-15:00; Mo-Fr 07:00-14:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Wolfe's Lunch",
+      "why": [
+       "listed hours 'Mo-Fr 06:00-16:30; Sa 07:00-14:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Newkirk's",
+      "why": [
+       "listed hours 'Tu-Fr 08:00-15:00; Sa 09:00-14:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "La Taqueria",
+      6.5
+     ],
+     [
+      "Casa de la Condesa",
+      5.0
+     ],
+     [
+      "Little Chihuahua",
+      5.0
+     ],
+     [
+      "Lol\u00f3",
+      5.0
+     ],
+     [
+      "Pancho Villa",
+      5.0
+     ],
+     [
+      "Roosevelt Tamale Parlor",
+      5.0
+     ],
+     [
+      "Tacolicious",
+      5.0
+     ],
+     [
+      "Taqueria Cancun",
+      5.0
+     ]
+    ]
+   },
+   "latency_ms": 5.8
+  },
+  {
+   "id": "f017f1b1",
+   "parent": "83b67b1a",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 7.0,
+   "input": {
+    "candidates": [
+     "La Taqueria",
+     "Casa de la Condesa",
+     "Little Chihuahua",
+     "Lol\u00f3",
+     "Pancho Villa",
+     "Roosevelt Tamale Parlor",
+     "Tacolicious",
+     "Taqueria Cancun"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Casa de la Condesa": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21))"
+     ],
+     "Little Chihuahua": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00' (last checked date unknown))"
+     ],
+     "Lol\u00f3": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:00-21:30; Fr-Sa 17:00-22:00' (last checked 2026-05-10))"
+     ],
+     "Pancho Villa": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02))"
+     ]
+    },
+    "kb_enough_for": [
+     "La Taqueria"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e41de14a",
+   "parent": "83b67b1a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 7.5,
+   "input": {
+    "restaurant": "Casa de la Condesa",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "3970d4c7",
+   "parent": "e41de14a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 7.6,
+   "input": {
+    "query": "\"Casa de la Condesa\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.4
+  },
+  {
+   "id": "285d4247",
+   "parent": "e41de14a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.0,
+   "input": {
+    "url": "https://www.casadelacondesa.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fa51036a",
+   "parent": "83b67b1a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 8.3,
+   "input": {
+    "restaurant": "Little Chihuahua",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "b8b43a0b",
+   "parent": "fa51036a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 8.4,
+   "input": {
+    "query": "\"Little Chihuahua\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1b0548f3",
+   "parent": "fa51036a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.5,
+   "input": {
+    "url": "https://www.thelittlechihuahua.com/location/mission"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ef77a799",
+   "parent": "83b67b1a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 8.6,
+   "input": {
+    "restaurant": "Lol\u00f3",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "d51e1f1c",
+   "parent": "ef77a799",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 8.7,
+   "input": {
+    "query": "\"Lol\u00f3\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "eda2ae0e",
+   "parent": "ef77a799",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.7,
+   "input": {
+    "url": "https://www.lolosf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ffa313f4",
+   "parent": "83b67b1a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.0,
+   "input": {
+    "restaurant": "Pancho Villa",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bc92e3c0",
+   "parent": "ffa313f4",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.0,
+   "input": {
+    "query": "\"Pancho Villa\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "6dbdd6fb",
+   "parent": "ffa313f4",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.1,
+   "input": {
+    "url": "https://sfpanchovilla.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c9edb3cf",
+   "parent": "83b67b1a",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 9.4,
+   "input": {
+    "ranked": [
+     "La Taqueria",
+     "Casa de la Condesa",
+     "Little Chihuahua",
+     "Lol\u00f3",
+     "Pancho Villa",
+     "Roosevelt Tamale Parlor",
+     "Tacolicious",
+     "Taqueria Cancun"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "La Taqueria",
+     "Casa de la Condesa",
+     "Little Chihuahua"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7b309b52",
+   "parent": "83b67b1a",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 9.5,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Mission",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [
+      "peanut"
+     ],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "La Taqueria",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-285-7117",
+      "website": "https://lataqueriasf.com/",
+      "why": [
+       "in Mission",
+       "matches cuisine",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "allergy:peanut": {
+        "status": "unknown",
+        "detail": "peanut allergy handling is not in any listing; needs a call"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Tu off; We-Sa 11:00-20:45; Su 11:00-19:45'"
+       }
+      },
+      "not_confirmed": [
+       "peanut allergy handling"
+      ]
+     },
+     {
+      "name": "Casa de la Condesa",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-829-3300",
+      "website": "https://www.casadelacondesa.com",
+      "why": [
+       "in Mission",
+       "matches cuisine"
+      ],
+      "checks": {
+       "allergy:peanut": {
+        "status": "unknown",
+        "detail": "peanut allergy handling is not in any listing; needs a call"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "peanut allergy handling",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Little Chihuahua",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-355-9144",
+      "website": "https://www.thelittlechihuahua.com/location/mission",
+      "why": [
+       "in Mission",
+       "matches cuisine"
+      ],
+      "checks": {
+       "allergy:peanut": {
+        "status": "unknown",
+        "detail": "peanut allergy handling is not in any listing; needs a call"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "peanut allergy handling",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Mission on Sat Dec 12 at 7:00 PM, my first choice is La Taqueria (Mission): in Mission; matches cuisine; open at that time per listed hours.\nBackup: Casa de la Condesa (Mission): in Mission; matches cuisine.\nBackup: Little Chihuahua (Mission): in Mission; matches cuisine.\nFor La Taqueria I couldn't confirm peanut allergy handling. Call +1 415-285-7117 before you go.\nI couldn't confirm peanut allergy handling, hours that day for either, so call ahead: Casa de la Condesa +1 415-829-3300; Little Chihuahua +1 415-355-9144."
+   },
+   "latency_ms": 17.6
+  },
+  {
+   "id": "2cd655fc",
+   "parent": "7b309b52",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 9.6,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [\n   \"peanut\"\n  ],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"La Taqueria\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-285-7117\",\n   \"website\": \"https://lataqueriasf.com/\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"allergy:peanut\": {\n     \"status\": \"unknown\",\n     \"detail\": \"peanut allergy handling is not in any listing; needs a call\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Tu off; We-Sa 11:00-20:45; Su 11:00-19:45'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"peanut allergy handling\"\n   ]\n  },\n  {\n   \"name\": \"Casa de la Condesa\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-829-3300\",\n   \"website\": \"https://www.casadelacondesa.com\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"allergy:peanut\": {\n     \"status\": \"unknown\",\n     \"detail\": \"peanut allergy handling is not in any listing; needs a call\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21); web check found nothing\"\n "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "213e8ec959b2",
+  "latency_ms": 27,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

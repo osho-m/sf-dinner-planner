@@ -1,0 +1,862 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 2,
+  "cuisines": [
+   "american"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-25",
+  "time": "09:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": "Christmas Day",
+  "cuisines": [
+   "american"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n383507544",
+    "name": "Pinecrest Diner",
+    "website": "https://pinecrestdiner.com/",
+    "phone": "+1 415-885-6407",
+    "address": "401 Geary Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 10.5,
+    "reasons": [
+     "in Union Square",
+     "matches cuisine",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 25, 9:00 AM per listed hours 'Mo-Su,PH 00:00+'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n904139678",
+    "name": "Mel's Drive-In",
+    "website": "https://melsdrive-in.com/",
+    "phone": "+1 415-227-0793",
+    "address": "801 Mission Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in Union Square",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "unknown",
+      "detail": "no vegetarian information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-15"
+     },
+     {
+      "field": "diet:vegetarian",
+      "status": "unknown",
+      "detail": "no vegetarian information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "vegetarian options: no vegetarian information; web check found nothing",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Mel's Drive-In at +1 415-227-0793: Do you have vegetarian options for one of us? What on the menu works? Are you open on Friday, December 25 (Christmas Day) around 09:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2071294637",
+    "name": "Dim Sum Bistro",
+    "website": "https://dim-sum-bistro.com/",
+    "phone": "+1 415-788-7028",
+    "address": "675 Broadway",
+    "neighborhood": "North Beach",
+    "cuisines": [
+     "chinese",
+     "dumpling"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in North Beach",
+     "vegetarian listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "stale_kb",
+      "detail": "listed as vegetarian (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:vegetarian",
+      "status": "stale_kb",
+      "detail": "listed as vegetarian (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in North Beach",
+    "vegetarian listed (needs re-check)"
+   ],
+   "caveats": [
+    "vegetarian options: listed as vegetarian (last checked date unknown); web check found nothing",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Dim Sum Bistro at +1 415-788-7028: Do you have vegetarian options for one of us? What on the menu works? Are you open on Friday, December 25 (Christmas Day) around 09:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 2 in Union Square on Fri Dec 25 at 9:00 AM (Christmas Day), my first choice is Pinecrest Diner (Union Square): in Union Square; matches cuisine; vegetarian listed.\nBackup: Mel's Drive-In (Union Square): in Union Square; matches cuisine.\nBackup: Dim Sum Bistro (North Beach): nearby in North Beach; vegetarian listed (needs re-check).\nI couldn't confirm vegetarian options, hours that day for either, so call ahead: Mel's Drive-In +1 415-227-0793; Dim Sum Bistro +1 415-788-7028.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Dim Sum Bistro: diet:vegetarian: stale_kb (listed as vegetarian (last checked date unknown))",
+  "Dim Sum Bistro: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Mel's Drive-In: diet:vegetarian: unknown (no vegetarian information)",
+  "Mel's Drive-In: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Mel's Kitchen: diet:vegetarian: unknown (no vegetarian information)",
+  "Mel's Kitchen: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Cafe Mason: diet:vegetarian: unknown (no vegetarian information)",
+  "Cafe Mason: hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+ ],
+ "trace": [
+  {
+   "id": "0eb31a19",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 2,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "09:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 8.7
+  },
+  {
+   "id": "0b39f7c2",
+   "parent": "0eb31a19",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 2,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "09:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": "Christmas Day",
+    "cuisines": [
+     "american"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "2f4cef97",
+   "parent": "0eb31a19",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.6,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "american"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 74,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Tommy's Joynt",
+      "why": [
+       "listed hours 'Su-We 12:00-19:00; Th,Fr 12:00-24:00; Sa 13:00-24:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Ike's Kitchen",
+      "why": [
+       "listed hours 'Mo-Th 11:00-14:30,17:00-21:30; Fr,Sa 11:00-14:30,17:00-22:30; Su 17:00-21:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Zzan",
+      "why": [
+       "listed hours 'Mo-Th 11:00-14:00,16:00-23:30; Fr-Su 11:00-14:00,16:00-25:30' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Akiko's Sushi Bar",
+      "why": [
+       "listed hours '11:00-14:45,16:15-22:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Matador",
+      "why": [
+       "listed hours 'Su,Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed hours 'Mo-Sa 10:00-21:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Henry's Hunan",
+      "why": [
+       "listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "The Thonglor",
+      "why": [
+       "listed hours '11:00-15:00,16:00-23:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "why": [
+       "listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off' say closed Fri Dec 25, 9:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Pinecrest Diner",
+      10.5
+     ],
+     [
+      "Mel's Drive-In",
+      5.0
+     ],
+     [
+      "Dim Sum Bistro",
+      4.0
+     ],
+     [
+      "Mel's Kitchen",
+      4.0
+     ],
+     [
+      "Cafe Mason",
+      2.0
+     ],
+     [
+      "Caf\u00e9 de la Presse",
+      2.0
+     ],
+     [
+      "John's Grill Live Jazz",
+      2.0
+     ],
+     [
+      "Lao Table",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 3.6
+  },
+  {
+   "id": "c58ded7f",
+   "parent": "0eb31a19",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 4.3,
+   "input": {
+    "candidates": [
+     "Pinecrest Diner",
+     "Mel's Drive-In",
+     "Dim Sum Bistro",
+     "Mel's Kitchen",
+     "Cafe Mason",
+     "Caf\u00e9 de la Presse",
+     "John's Grill Live Jazz",
+     "Lao Table"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Dim Sum Bistro": [
+      "diet:vegetarian: stale_kb (listed as vegetarian (last checked date unknown))",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Mel's Drive-In": [
+      "diet:vegetarian: unknown (no vegetarian information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Mel's Kitchen": [
+      "diet:vegetarian: unknown (no vegetarian information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Cafe Mason": [
+      "diet:vegetarian: unknown (no vegetarian information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Pinecrest Diner"
+    ]
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "32df8769",
+   "parent": "0eb31a19",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.9,
+   "input": {
+    "restaurant": "Dim Sum Bistro",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "9646da35",
+   "parent": "32df8769",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.9,
+   "input": {
+    "query": "\"Dim Sum Bistro\" San Francisco vegetarian Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "b7d8cf98",
+   "parent": "32df8769",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.3,
+   "input": {
+    "url": "https://dim-sum-bistro.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7aa4a383",
+   "parent": "0eb31a19",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.5,
+   "input": {
+    "restaurant": "Mel's Drive-In",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "2cd18fc0",
+   "parent": "7aa4a383",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.5,
+   "input": {
+    "query": "\"Mel's Drive-In\" San Francisco vegetarian Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "702e660e",
+   "parent": "7aa4a383",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.6,
+   "input": {
+    "url": "https://melsdrive-in.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "26badb13",
+   "parent": "0eb31a19",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.0,
+   "input": {
+    "restaurant": "Cafe Mason",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "8ce5ac4a",
+   "parent": "26badb13",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.0,
+   "input": {
+    "query": "\"Cafe Mason\" San Francisco vegetarian Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "9b84a30e",
+   "parent": "26badb13",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.2,
+   "input": {
+    "url": "https://www.masondiner.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5e95a655",
+   "parent": "0eb31a19",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.3,
+   "input": {
+    "restaurant": "Mel's Kitchen",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "95c4f300",
+   "parent": "5e95a655",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.4,
+   "input": {
+    "query": "\"Mel's Kitchen\" San Francisco vegetarian Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "aab9dab3",
+   "parent": "5e95a655",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.5,
+   "input": {
+    "url": "https://melsdrive-in.com/locations/northern-california/mels-kitchen-now-open/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f6ba8e43",
+   "parent": "0eb31a19",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 7.2,
+   "input": {
+    "ranked": [
+     "Pinecrest Diner",
+     "Mel's Drive-In",
+     "Dim Sum Bistro",
+     "Mel's Kitchen",
+     "Cafe Mason",
+     "Caf\u00e9 de la Presse",
+     "John's Grill Live Jazz",
+     "Lao Table"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pinecrest Diner",
+     "Mel's Drive-In",
+     "Dim Sum Bistro"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7518a0e8",
+   "parent": "0eb31a19",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 7.3,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Union Square",
+     "date": "2026-12-25",
+     "time": "09:00",
+     "holiday": "Christmas Day",
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pinecrest Diner",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-885-6407",
+      "website": "https://pinecrestdiner.com/",
+      "why": [
+       "in Union Square",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 25, 9:00 AM per listed hours 'Mo-Su,PH 00:00+'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Mel's Drive-In",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-227-0793",
+      "website": "https://melsdrive-in.com/",
+      "why": [
+       "in Union Square",
+       "matches cuisine"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "unknown",
+        "detail": "no vegetarian information; web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "vegetarian options",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "neighborhood": "North Beach",
+      "cuisines": [
+       "chinese",
+       "dumpling"
+      ],
+      "phone": "+1 415-788-7028",
+      "website": "https://dim-sum-bistro.com/",
+      "why": [
+       "nearby in North Beach",
+       "vegetarian listed (needs re-check)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "stale_kb",
+        "detail": "listed as vegetarian (last checked date unknown); web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "vegetarian options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in Union Square on Fri Dec 25 at 9:00 AM (Christmas Day), my first choice is Pinecrest Diner (Union Square): in Union Square; matches cuisine; vegetarian listed.\nBackup: Mel's Drive-In (Union Square): in Union Square; matches cuisine.\nBackup: Dim Sum Bistro (North Beach): nearby in North Beach; vegetarian listed (needs re-check).\nI couldn't confirm vegetarian options, hours that day for either, so call ahead: Mel's Drive-In +1 415-227-0793; Dim Sum Bistro +1 415-788-7028."
+   },
+   "latency_ms": 1.4
+  },
+  {
+   "id": "dddc0f7a",
+   "parent": "7518a0e8",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 7.4,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-25\",\n  \"time\": \"09:00\",\n  \"holiday\": \"Christmas Day\",\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pinecrest Diner\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-885-6407\",\n   \"website\": \"https://pinecrestdiner.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 25, 9:00 AM per listed hours 'Mo-Su,PH 00:00+'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Mel's Drive-In\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-227-0793\",\n   \"website\": \"https://melsdrive-in.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no vegetarian information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but Christmas Day hours are not listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"vegetarian options\",\n    "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "462800901253",
+  "latency_ms": 9,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

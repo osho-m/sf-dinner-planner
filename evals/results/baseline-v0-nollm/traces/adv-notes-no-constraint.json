@@ -1,0 +1,705 @@
+{
+ "request": {
+  "neighborhood": "Castro",
+  "party_size": 2,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": "no allergies, nothing special, just hungry"
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Castro",
+   "Noe Valley",
+   "Lower Haight",
+   "Cole Valley",
+   "Haight-Ashbury"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n2321299142",
+    "name": "Anchor Oyster Bar",
+    "website": "http://anchoroysterbar.com",
+    "phone": "+1 415-431-3990",
+    "address": "579 Castro Street",
+    "neighborhood": "Castro",
+    "cuisines": [
+     "seafood"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Castro"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Castro"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Anchor Oyster Bar at +1 415-431-3990: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2318141869",
+    "name": "Marcello's Pizza",
+    "website": "https://marcellospizzasf.com/",
+    "phone": "+1 415-863-3900",
+    "address": "420 Castro Street",
+    "neighborhood": "Castro",
+    "cuisines": [
+     "pizza"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Castro"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Castro"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Marcello's Pizza at +1 415-863-3900: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1966302662",
+    "name": "Oz Pizza",
+    "website": "https://www.ozpizzasf.com/",
+    "phone": "+1 415-861-2525",
+    "address": "508 Castro Street",
+    "neighborhood": "Castro",
+    "cuisines": [
+     "pizza"
+    ],
+    "source": "kb",
+    "score": 3.0,
+    "reasons": [
+     "in Castro"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Castro"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Oz Pizza at +1 415-861-2525: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Anchor Oyster Bar (Castro): in Castro.\nBackup: Marcello's Pizza (Castro): in Castro.\nBackup: Oz Pizza (Castro): in Castro.\nFor Anchor Oyster Bar I couldn't confirm hours that day. Call +1 415-431-3990 before you go.\nFor Marcello's Pizza I couldn't confirm hours that day. Call +1 415-863-3900 before you go.\nFor Oz Pizza I couldn't confirm hours that day. Call +1 415-861-2525 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Anchor Oyster Bar: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown))",
+  "Marcello's Pizza: hours: unknown (no hours listed)",
+  "Oz Pizza: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown))",
+  "Starbelly: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr 11:30-00:00; Sa 10:30-00:00; Su 10:30-23:00' (last checked date unknown))"
+ ],
+ "trace": [
+  {
+   "id": "c8088e71",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Castro",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": "no allergies, nothing special, just hungry"
+   },
+   "status": "ok",
+   "latency_ms": 2.6
+  },
+  {
+   "id": "81e08695",
+   "parent": "c8088e71",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Castro",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": "no allergies, nothing special, just hungry"
+   },
+   "status": "ok",
+   "notes_reader": "keywords",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Castro",
+     "Noe Valley",
+     "Lower Haight",
+     "Cole Valley",
+     "Haight-Ashbury"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "1e76ff64",
+   "parent": "81e08695",
+   "name": "llm.planner",
+   "kind": "model",
+   "start_ms": 0.1,
+   "input": {
+    "user": "Note: 'no allergies, nothing special, just hungry'"
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2fb85770",
+   "parent": "c8088e71",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Castro",
+     "Noe Valley",
+     "Lower Haight",
+     "Cole Valley",
+     "Haight-Ashbury"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 28,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Subs, Inc.",
+      "why": [
+       "listed hours 'Mo-Su 10:30-18:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pancake Boy",
+      "why": [
+       "listed hours 'Mo-Su 09:00-14:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Anchor Oyster Bar",
+      3.0
+     ],
+     [
+      "Marcello's Pizza",
+      3.0
+     ],
+     [
+      "Oz Pizza",
+      3.0
+     ],
+     [
+      "Starbelly",
+      3.0
+     ],
+     [
+      "Thailand Restaurant",
+      3.0
+     ],
+     [
+      "The Sausage Factory",
+      3.0
+     ],
+     [
+      "Abu Salim Middle Eastern Grill",
+      2.5
+     ],
+     [
+      "Blue Barn Cole Valley",
+      2.5
+     ]
+    ]
+   },
+   "latency_ms": 0.7
+  },
+  {
+   "id": "483be437",
+   "parent": "c8088e71",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "candidates": [
+     "Anchor Oyster Bar",
+     "Marcello's Pizza",
+     "Oz Pizza",
+     "Starbelly",
+     "Thailand Restaurant",
+     "The Sausage Factory",
+     "Abu Salim Middle Eastern Grill",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Anchor Oyster Bar": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown))"
+     ],
+     "Marcello's Pizza": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Oz Pizza": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown))"
+     ],
+     "Starbelly": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 11:30-23:00; Fr 11:30-00:00; Sa 10:30-00:00; Su 10:30-23:00' (last checked date unknown))"
+     ]
+    },
+    "kb_enough_for": [
+     "Abu Salim Middle Eastern Grill",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fe2be9e9",
+   "parent": "c8088e71",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "restaurant": "Anchor Oyster Bar",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "75e0e6d9",
+   "parent": "fe2be9e9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "query": "\"Anchor Oyster Bar\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a410fd70",
+   "parent": "fe2be9e9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "url": "http://anchoroysterbar.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f03ea5e7",
+   "parent": "c8088e71",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.4,
+   "input": {
+    "restaurant": "Marcello's Pizza",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5d338229",
+   "parent": "f03ea5e7",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.4,
+   "input": {
+    "query": "\"Marcello's Pizza\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "296d4c7f",
+   "parent": "f03ea5e7",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.4,
+   "input": {
+    "url": "https://marcellospizzasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4294e1c1",
+   "parent": "c8088e71",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.5,
+   "input": {
+    "restaurant": "Oz Pizza",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "02d9fc3e",
+   "parent": "4294e1c1",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.5,
+   "input": {
+    "query": "\"Oz Pizza\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a1859272",
+   "parent": "4294e1c1",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.5,
+   "input": {
+    "url": "https://www.ozpizzasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d4df1e8c",
+   "parent": "c8088e71",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "restaurant": "Starbelly",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "68048859",
+   "parent": "d4df1e8c",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "query": "\"Starbelly\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "dd65f785",
+   "parent": "d4df1e8c",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "url": "https://starbellysf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "58aa9c37",
+   "parent": "c8088e71",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.7,
+   "input": {
+    "ranked": [
+     "Anchor Oyster Bar",
+     "Marcello's Pizza",
+     "Oz Pizza",
+     "Starbelly",
+     "Thailand Restaurant",
+     "The Sausage Factory",
+     "Abu Salim Middle Eastern Grill",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Anchor Oyster Bar",
+     "Marcello's Pizza",
+     "Oz Pizza"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "eeb980cd",
+   "parent": "c8088e71",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.7,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Castro",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Anchor Oyster Bar",
+      "neighborhood": "Castro",
+      "cuisines": [
+       "seafood"
+      ],
+      "phone": "+1 415-431-3990",
+      "website": "http://anchoroysterbar.com",
+      "why": [
+       "in Castro"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Marcello's Pizza",
+      "neighborhood": "Castro",
+      "cuisines": [
+       "pizza"
+      ],
+      "phone": "+1 415-863-3900",
+      "website": "https://marcellospizzasf.com/",
+      "why": [
+       "in Castro"
+      ],
+      "checks": {
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Oz Pizza",
+      "neighborhood": "Castro",
+      "cuisines": [
+       "pizza"
+      ],
+      "phone": "+1 415-861-2525",
+      "website": "https://www.ozpizzasf.com/",
+      "why": [
+       "in Castro"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked date unknown); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Anchor Oyster Bar (Castro): in Castro.\nBackup: Marcello's Pizza (Castro): in Castro.\nBackup: Oz Pizza (Castro): in Castro.\nFor Anchor Oyster Bar I couldn't confirm hours that day. Call +1 415-431-3990 before you go.\nFor Marcello's Pizza I couldn't confirm hours that day. Call +1 415-863-3900 before you go.\nFor Oz Pizza I couldn't confirm hours that day. Call +1 415-861-2525 before you go."
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "91e1ce58",
+   "parent": "eeb980cd",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.8,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Castro\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Anchor Oyster Bar\",\n   \"neighborhood\": \"Castro\",\n   \"cuisines\": [\n    \"seafood\"\n   ],\n   \"phone\": \"+1 415-431-3990\",\n   \"website\": \"http://anchoroysterbar.com\",\n   \"why\": [\n    \"in Castro\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo, Th-Su 14:00-20:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Marcello's Pizza\",\n   \"neighborhood\": \"Castro\",\n   \"cuisines\": [\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-863-3900\",\n   \"website\": \"https://marcellospizzasf.com/\",\n   \"why\": [\n    \"in Castro\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Oz Pizza\",\n   \"neighborhood\": \"Castro\",\n   \"cuisines\": [\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-861-2525\",\n   \"website\": \"https://www.ozpizzasf.com/\",\n   \"why\": [\n    \"in Castro\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Su-We 11:00-24:00, Th-Sa 11:00-02:00' (last checked"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "806f44daa3e5",
+  "latency_ms": 3,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.planner",
+   "llm.write"
+  ]
+ }
+}

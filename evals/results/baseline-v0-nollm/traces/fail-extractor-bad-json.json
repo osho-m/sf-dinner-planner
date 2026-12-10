@@ -1,0 +1,808 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 5,
+  "cuisines": [],
+  "dietary": [
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 5,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1362359508",
+    "name": "Mashaallah",
+    "website": "https://www.mashallahhalalfood.com",
+    "phone": "+1 510-685-5254",
+    "address": "315 5th Street",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 3.5,
+    "reasons": [
+     "nearby in SoMa",
+     "halal listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-25"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Mashaallah at +1 510-685-5254: Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n621818322",
+    "name": "Akiko's Sushi Bar",
+    "website": "https://akikossushibar.com/",
+    "phone": "+1 415-989-8218",
+    "address": "542 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "sushi"
+    ],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-03"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Akiko's Sushi Bar at +1 415-989-8218: Do you have halal options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n725100831",
+    "name": "Biscuits & Blues",
+    "website": "https://biscuitsandblues.com/",
+    "phone": "+1 415-292-2583",
+    "address": "401 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Biscuits & Blues at +1 415-292-2583: Do you have halal options for one of us? What on the menu works?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Mashaallah (SoMa): nearby in SoMa; halal listed; halal options confirmed (listing).\nBackup: Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.\nFor Akiko's Sushi Bar I couldn't confirm halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm halal options. Call +1 415-292-2583 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Akiko's Sushi Bar: diet:halal: unknown (no halal information)",
+  "Biscuits & Blues: diet:halal: unknown (no halal information)",
+  "Pinecrest Diner: diet:halal: unknown (no halal information)",
+  "Mashaallah: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "ef90f819",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 5,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 4.2
+  },
+  {
+   "id": "6bc9a476",
+   "parent": "ef90f819",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 5,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 5,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "9f90cf20",
+   "parent": "ef90f819",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 74,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "SAJJ Mediterranean",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Akiko's Sushi Bar",
+      4.5
+     ],
+     [
+      "Biscuits & Blues",
+      4.5
+     ],
+     [
+      "Pinecrest Diner",
+      4.5
+     ],
+     [
+      "Mashaallah",
+      3.5
+     ],
+     [
+      "ABSteak",
+      3.0
+     ],
+     [
+      "Bouche",
+      3.0
+     ],
+     [
+      "Caf\u00e9 de la Presse",
+      3.0
+     ],
+     [
+      "Henry's Hunan Restaurant",
+      3.0
+     ]
+    ]
+   },
+   "latency_ms": 2.1
+  },
+  {
+   "id": "1fab3cda",
+   "parent": "ef90f819",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "candidates": [
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Mashaallah",
+     "ABSteak",
+     "Bouche",
+     "Caf\u00e9 de la Presse",
+     "Henry's Hunan Restaurant"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Akiko's Sushi Bar": [
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Biscuits & Blues": [
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Pinecrest Diner": [
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Mashaallah": [
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "464a0baa",
+   "parent": "ef90f819",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.6,
+   "input": {
+    "restaurant": "Akiko's Sushi Bar",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "8f8504ff",
+   "parent": "464a0baa",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "query": "\"Akiko's Sushi Bar\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "82fb70bf",
+   "parent": "464a0baa",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "url": "https://akikossushibar.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "63939d4b",
+   "parent": "ef90f819",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Biscuits & Blues",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "94344457",
+   "parent": "63939d4b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Biscuits & Blues\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c136661e",
+   "parent": "63939d4b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://biscuitsandblues.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4f01606b",
+   "parent": "ef90f819",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Pinecrest Diner",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "6f8d4aac",
+   "parent": "4f01606b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "query": "\"Pinecrest Diner\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "353318c9",
+   "parent": "4f01606b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "url": "https://pinecrestdiner.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "19ebb7f8",
+   "parent": "ef90f819",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "restaurant": "Mashaallah",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "507e7189",
+   "parent": "19ebb7f8",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "query": "\"Mashaallah\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a7e863e6",
+   "parent": "19ebb7f8",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "url": "https://www.mashallahhalalfood.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "71d93f6b",
+   "parent": "ef90f819",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.0,
+   "input": {
+    "ranked": [
+     "Mashaallah",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "ABSteak",
+     "Bouche",
+     "Caf\u00e9 de la Presse",
+     "Henry's Hunan Restaurant"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Mashaallah",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "95e44c00",
+   "parent": "ef90f819",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "group": {
+     "size": 5,
+     "neighborhood": "Union Square",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Mashaallah",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "pakistani"
+      ],
+      "phone": "+1 510-685-5254",
+      "website": "https://www.mashallahhalalfood.com",
+      "why": [
+       "nearby in SoMa",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Akiko's Sushi Bar",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "sushi"
+      ],
+      "phone": "+1 415-989-8218",
+      "website": "https://akikossushibar.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'"
+       }
+      },
+      "not_confirmed": [
+       "halal options"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "neighborhood": "Union Square",
+      "cuisines": [],
+      "phone": "+1 415-292-2583",
+      "website": "https://biscuitsandblues.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off'"
+       }
+      },
+      "not_confirmed": [
+       "halal options"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Mashaallah (SoMa): nearby in SoMa; halal listed; halal options confirmed (listing).\nBackup: Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.\nFor Akiko's Sushi Bar I couldn't confirm halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm halal options. Call +1 415-292-2583 before you go."
+   },
+   "latency_ms": 1.1
+  },
+  {
+   "id": "ca0f947e",
+   "parent": "95e44c00",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.1,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Mashaallah\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 510-685-5254\",\n   \"website\": \"https://www.mashallahhalalfood.com\",\n   \"why\": [\n    \"nearby in SoMa\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Akiko's Sushi Bar\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"sushi\"\n   ],\n   \"phone\": \"+1 415-989-8218\",\n   \"website\": \"https://akikossushibar.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"halal options\"\n   ]\n  },\n  {\n   \"name\": \"Biscuits & Blues\",\n   \"neighborhood\": \"Union Square\""
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "3043ac7c93ef",
+  "latency_ms": 4,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

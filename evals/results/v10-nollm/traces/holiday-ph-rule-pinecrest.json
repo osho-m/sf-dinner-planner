@@ -1,0 +1,871 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 2,
+  "cuisines": [
+   "american"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-25",
+  "time": "09:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": "Christmas Day",
+  "cuisines": [
+   "american"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n383507544",
+    "name": "Pinecrest Diner",
+    "website": "https://pinecrestdiner.com/",
+    "phone": "+1 415-885-6407",
+    "address": "401 Geary Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 10.5,
+    "reasons": [
+     "in Union Square",
+     "matches cuisine",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 25, 9:00 AM per listed hours 'Mo-Su,PH 00:00+'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n4301580389",
+    "name": "Sears Fine Food",
+    "website": "http://www.searsfinefood.com/",
+    "phone": "+1 415-986-0700",
+    "address": "439 Powell Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "pancake",
+     "seafood",
+     "pasta",
+     "fish_and_chips",
+     "burger",
+     "salad"
+    ],
+    "source": "kb",
+    "score": 9.0,
+    "reasons": [
+     "in Union Square",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-03-05"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-03-05"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-03-05"
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Sears Fine Food at +1 415-986-0700: Are you open on Friday, December 25 (Christmas Day) around 09:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n9203665039",
+    "name": "Lapisara",
+    "website": "https://www.lapisaraeatery.com/",
+    "phone": "+1 415-655-3556",
+    "address": "698 Post Street",
+    "neighborhood": "Tenderloin",
+    "cuisines": [
+     "thai",
+     "breakfast"
+    ],
+    "source": "kb",
+    "score": 8.0,
+    "reasons": [
+     "nearby in Tenderloin",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-02-17"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-02-17"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-02-17"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Tenderloin",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Lapisara at +1 415-655-3556: Are you open on Friday, December 25 (Christmas Day) around 09:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "For 2 in Union Square on Fri Dec 25 at 9:00 AM (Christmas Day), my first choice is Pinecrest Diner (Union Square): in Union Square; matches cuisine; vegetarian listed.\nBackup: Sears Fine Food (Union Square): in Union Square; matches cuisine.\nBackup: Lapisara (Tenderloin): nearby in Tenderloin; matches cuisine.\nI couldn't confirm hours that day for either, so call ahead: Sears Fine Food +1 415-986-0700; Lapisara +1 415-655-3556.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Sears Fine Food: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Lapisara: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "China Live: diet:vegetarian: stale_kb (listed as vegetarian (last checked date unknown))",
+  "China Live: hours: unknown (no hours listed)",
+  "Mel's Drive-In: diet:vegetarian: unknown (no vegetarian information)",
+  "Mel's Drive-In: hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+ ],
+ "trace": [
+  {
+   "id": "a1a5e593",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 2,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "09:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 25.4
+  },
+  {
+   "id": "d83b3b73",
+   "parent": "a1a5e593",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 2,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "09:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": "Christmas Day",
+    "cuisines": [
+     "american"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "f696ac7b",
+   "parent": "a1a5e593",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.7,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "american"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 223,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Tommy's Joynt",
+      "why": [
+       "listed hours 'Su-We 12:00-19:00; Th,Fr 12:00-24:00; Sa 13:00-24:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Ike's Kitchen",
+      "why": [
+       "listed hours 'Mo-Th 11:00-14:30,17:00-21:30; Fr,Sa 11:00-14:30,17:00-22:30; Su 17:00-21:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Zzan",
+      "why": [
+       "listed hours 'Mo-Th 11:00-14:00,16:00-23:30; Fr-Su 11:00-14:00,16:00-25:30' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Akiko's Sushi Bar",
+      "why": [
+       "listed hours '11:00-14:45,16:15-22:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Matador",
+      "why": [
+       "listed hours 'Su,Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed hours 'Mo-Sa 10:00-21:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Henry's Hunan",
+      "why": [
+       "listed hours 'Su-Th 11:30-21:00; Fr-Sa 11:30-21:30' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "The Thonglor",
+      "why": [
+       "listed hours '11:00-15:00,16:00-23:00' say closed Fri Dec 25, 9:00 AM"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "why": [
+       "listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off' say closed Fri Dec 25, 9:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Pinecrest Diner",
+      10.5
+     ],
+     [
+      "Sears Fine Food",
+      9.0
+     ],
+     [
+      "Lapisara",
+      8.0
+     ],
+     [
+      "Mel's Drive-In",
+      5.0
+     ],
+     [
+      "Taqueria Mana",
+      5.0
+     ],
+     [
+      "The Grove",
+      5.0
+     ],
+     [
+      "Brenda's French Soul Food",
+      4.0
+     ],
+     [
+      "China Live",
+      4.0
+     ]
+    ]
+   },
+   "latency_ms": 8.8
+  },
+  {
+   "id": "d2ac03f4",
+   "parent": "a1a5e593",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 9.7,
+   "input": {
+    "candidates": [
+     "Pinecrest Diner",
+     "Sears Fine Food",
+     "Lapisara",
+     "Mel's Drive-In",
+     "Taqueria Mana",
+     "The Grove",
+     "Brenda's French Soul Food",
+     "China Live"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Sears Fine Food": [
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Lapisara": [
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "China Live": [
+      "diet:vegetarian: stale_kb (listed as vegetarian (last checked date unknown))",
+      "hours: unknown (no hours listed)"
+     ],
+     "Mel's Drive-In": [
+      "diet:vegetarian: unknown (no vegetarian information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Pinecrest Diner"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "df3bcc31",
+   "parent": "a1a5e593",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 10.0,
+   "input": {
+    "restaurant": "Sears Fine Food",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "8ac1b9ed",
+   "parent": "df3bcc31",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 10.1,
+   "input": {
+    "query": "\"Sears Fine Food\" San Francisco Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "55995089",
+   "parent": "df3bcc31",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 10.4,
+   "input": {
+    "url": "http://www.searsfinefood.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b53b783a",
+   "parent": "a1a5e593",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 10.6,
+   "input": {
+    "restaurant": "Lapisara",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "9148a9b6",
+   "parent": "b53b783a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 10.6,
+   "input": {
+    "query": "\"Lapisara\" San Francisco Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f96ac770",
+   "parent": "b53b783a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 10.7,
+   "input": {
+    "url": "https://www.lapisaraeatery.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2e65c551",
+   "parent": "a1a5e593",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 11.0,
+   "input": {
+    "restaurant": "Mel's Drive-In",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "bd922376",
+   "parent": "2e65c551",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 11.1,
+   "input": {
+    "query": "\"Mel's Drive-In\" San Francisco vegetarian Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "3f9587bb",
+   "parent": "2e65c551",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 11.2,
+   "input": {
+    "url": "https://melsdrive-in.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "0f1edc4b",
+   "parent": "a1a5e593",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 11.4,
+   "input": {
+    "restaurant": "China Live",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "c905570f",
+   "parent": "0f1edc4b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 11.5,
+   "input": {
+    "query": "\"China Live\" San Francisco vegetarian Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2c88c437",
+   "parent": "0f1edc4b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 11.5,
+   "input": {
+    "url": "https://chinalivesf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "12e6254d",
+   "parent": "0f1edc4b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 11.6,
+   "input": {
+    "url": "https://chinalivesf.com/best-restaurants-in-chinatown/market-restaurant-menu/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fe7951b5",
+   "parent": "a1a5e593",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 12.1,
+   "input": {
+    "ranked": [
+     "Pinecrest Diner",
+     "Sears Fine Food",
+     "Lapisara",
+     "Mel's Drive-In",
+     "Taqueria Mana",
+     "The Grove",
+     "Brenda's French Soul Food",
+     "China Live"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pinecrest Diner",
+     "Sears Fine Food",
+     "Lapisara"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e192cc9e",
+   "parent": "a1a5e593",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 12.2,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Union Square",
+     "date": "2026-12-25",
+     "time": "09:00",
+     "holiday": "Christmas Day",
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pinecrest Diner",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-885-6407",
+      "website": "https://pinecrestdiner.com/",
+      "why": [
+       "in Union Square",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 25, 9:00 AM per listed hours 'Mo-Su,PH 00:00+'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Sears Fine Food",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "pancake",
+       "seafood",
+       "pasta",
+       "fish_and_chips",
+       "burger",
+       "salad"
+      ],
+      "phone": "+1 415-986-0700",
+      "website": "http://www.searsfinefood.com/",
+      "why": [
+       "in Union Square",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Lapisara",
+      "neighborhood": "Tenderloin",
+      "cuisines": [
+       "thai",
+       "breakfast"
+      ],
+      "phone": "+1 415-655-3556",
+      "website": "https://www.lapisaraeatery.com/",
+      "why": [
+       "nearby in Tenderloin",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in Union Square on Fri Dec 25 at 9:00 AM (Christmas Day), my first choice is Pinecrest Diner (Union Square): in Union Square; matches cuisine; vegetarian listed.\nBackup: Sears Fine Food (Union Square): in Union Square; matches cuisine.\nBackup: Lapisara (Tenderloin): nearby in Tenderloin; matches cuisine.\nI couldn't confirm hours that day for either, so call ahead: Sears Fine Food +1 415-986-0700; Lapisara +1 415-655-3556."
+   },
+   "latency_ms": 13.1
+  },
+  {
+   "id": "c1a6bac8",
+   "parent": "e192cc9e",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 12.4,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-25\",\n  \"time\": \"09:00\",\n  \"holiday\": \"Christmas Day\",\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pinecrest Diner\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-885-6407\",\n   \"website\": \"https://pinecrestdiner.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 25, 9:00 AM per listed hours 'Mo-Su,PH 00:00+'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Sears Fine Food\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"pancake\",\n    \"seafood\",\n    \"pasta\",\n    \"fish_and_chips\",\n    \"burger\",\n    \"salad\"\n   ],\n   \"phone\": \"+1 415-986-0700\",\n   \"website\": \"http://www.searsfinefood.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, bu"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "7ca9ed401b97",
+  "latency_ms": 25,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

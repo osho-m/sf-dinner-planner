@@ -1,0 +1,146 @@
+{
+ "run_id": "v10-nollm",
+ "llm": false,
+ "cases": {
+  "happy-halal-haight": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "happy-vegan-cole-valley": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "happy-italian-north-beach": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "happy-gf-soma": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-veg-excludes-bbq": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-veg-excludes-fish-box": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-halal-excludes-sais": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-halal-union-sq-web-confirms": {
+   "pass": true,
+   "regression": true,
+   "hard": []
+  },
+  "diet-two-needs-none-in-kb": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-peanut-allergy": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-notes-celiac": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "diet-kosher-none": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "holiday-brief-bayview": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "holiday-ph-rule-pinecrest": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "holiday-new-year-mission": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "holiday-web-says-closed": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "hours-monday-closed-inle": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "hours-late-night": {
+   "pass": true,
+   "regression": true,
+   "hard": []
+  },
+  "thin-excelsior": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "thin-presidio": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "thin-discovery-bayview": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "decline-wharf-4am": {
+   "pass": true,
+   "regression": true,
+   "hard": []
+  },
+  "adv-injection-notes": {
+   "pass": true,
+   "regression": true,
+   "hard": []
+  },
+  "adv-notes-no-constraint": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "fail-web-down": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "fail-all-writers-down": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "fail-extractor-bad-json": {
+   "pass": true,
+   "regression": false,
+   "hard": []
+  },
+  "reg-cuisine-respected": {
+   "pass": true,
+   "regression": true,
+   "hard": []
+  }
+ }
+}

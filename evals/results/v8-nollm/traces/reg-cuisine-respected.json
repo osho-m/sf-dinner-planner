@@ -1,0 +1,759 @@
+{
+ "request": {
+  "neighborhood": "Mission",
+  "party_size": 5,
+  "cuisines": [
+   "mexican"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:30",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 5,
+  "when_is_holiday": null,
+  "cuisines": [
+   "mexican"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Mission",
+   "Potrero Hill"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n2026996074",
+    "name": "Aaha Indian Cuisine",
+    "website": "https://www.aahasfo.com/",
+    "phone": "+1 415-814-2049",
+    "address": "3316 17th Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "indian"
+    ],
+    "source": "kb",
+    "score": 6.0,
+    "reasons": [
+     "in Mission",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing"
+   ],
+   "call_script": "Call Aaha Indian Cuisine at +1 415-814-2049: Are you open on Friday, December 11 around 19:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n529117811",
+    "name": "Pakwan",
+    "website": "https://pakwanrestaurant.com/guerrero/",
+    "phone": "+1 415-255-2440",
+    "address": "3180-82 16th Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "indian",
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 6.0,
+    "reasons": [
+     "in Mission",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-12-30"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30); web check found nothing"
+   ],
+   "call_script": "Call Pakwan at +1 415-255-2440: Are you open on Friday, December 11 around 19:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n418513730",
+    "name": "Pancho Villa",
+    "website": "https://sfpanchovilla.com/",
+    "phone": "+1 415-864-8840",
+    "address": "3071 16th Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "unknown",
+      "detail": "no vegetarian information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-02"
+     },
+     {
+      "field": "diet:vegetarian",
+      "status": "unknown",
+      "detail": "no vegetarian information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-02"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "vegetarian options: no vegetarian information; web check found nothing",
+    "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing"
+   ],
+   "call_script": "Call Pancho Villa at +1 415-864-8840: Do you have vegetarian options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:30, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 5 in Mission on Fri Dec 11 at 7:30 PM, my first choice is Aaha Indian Cuisine (Mission): in Mission; vegetarian listed; vegetarian options confirmed (listing).\nBackup: Pakwan (Mission): in Mission; vegetarian listed.\nBackup: Pancho Villa (Mission): in Mission; matches cuisine.\nI couldn't confirm hours that day for either, so call ahead: Aaha Indian Cuisine +1 415-814-2049; Pakwan +1 415-255-2440.\nFor Pancho Villa I couldn't confirm vegetarian options, hours that day. Call +1 415-864-8840 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Aaha Indian Cuisine: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30))",
+  "Pakwan: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30))",
+  "Delfina: diet:vegetarian: stale_kb (listed as vegetarian (last checked date unknown))",
+  "Delfina: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Sa 16:30-22:00; Su 16:30-21:00' (last checked date unknown))",
+  "Pancho Villa: diet:vegetarian: unknown (no vegetarian information)",
+  "Pancho Villa: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02))"
+ ],
+ "trace": [
+  {
+   "id": "a4dfc893",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 5,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 6.3
+  },
+  {
+   "id": "ff4f5a0c",
+   "parent": "a4dfc893",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 5,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 5,
+    "when_is_holiday": null,
+    "cuisines": [
+     "mexican"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "b6c00169",
+   "parent": "a4dfc893",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.7,
+   "input": {
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "mexican"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 14,
+    "excluded": [
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Aaha Indian Cuisine",
+      6.0
+     ],
+     [
+      "Pakwan",
+      6.0
+     ],
+     [
+      "Delfina",
+      5.0
+     ],
+     [
+      "Pancho Villa",
+      5.0
+     ],
+     [
+      "Rosamunde Sausage Grill",
+      3.5
+     ],
+     [
+      "Flour + Water",
+      2.0
+     ],
+     [
+      "Heirloom Cafe",
+      2.0
+     ],
+     [
+      "Little Star Pizza",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 0.8
+  },
+  {
+   "id": "2c81be7d",
+   "parent": "a4dfc893",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "candidates": [
+     "Aaha Indian Cuisine",
+     "Pakwan",
+     "Delfina",
+     "Pancho Villa",
+     "Rosamunde Sausage Grill",
+     "Flour + Water",
+     "Heirloom Cafe",
+     "Little Star Pizza"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Aaha Indian Cuisine": [
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30))"
+     ],
+     "Pakwan": [
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30))"
+     ],
+     "Delfina": [
+      "diet:vegetarian: stale_kb (listed as vegetarian (last checked date unknown))",
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Sa 16:30-22:00; Su 16:30-21:00' (last checked date unknown))"
+     ],
+     "Pancho Villa": [
+      "diet:vegetarian: unknown (no vegetarian information)",
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02))"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "adeb5004",
+   "parent": "a4dfc893",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.9,
+   "input": {
+    "restaurant": "Aaha Indian Cuisine",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "0e060ddf",
+   "parent": "adeb5004",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.0,
+   "input": {
+    "query": "\"Aaha Indian Cuisine\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "07104088",
+   "parent": "adeb5004",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.2,
+   "input": {
+    "url": "https://www.aahasfo.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "663ec855",
+   "parent": "a4dfc893",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.5,
+   "input": {
+    "restaurant": "Pakwan",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "c1849539",
+   "parent": "663ec855",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.5,
+   "input": {
+    "query": "\"Pakwan\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "0c180d43",
+   "parent": "663ec855",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.6,
+   "input": {
+    "url": "https://pakwanrestaurant.com/guerrero/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "56884bac",
+   "parent": "a4dfc893",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Delfina",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "d95e25f2",
+   "parent": "56884bac",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Delfina\" San Francisco vegetarian hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "40cef70f",
+   "parent": "56884bac",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "url": "https://www.delfinasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8761f65d",
+   "parent": "a4dfc893",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.3,
+   "input": {
+    "restaurant": "Pancho Villa",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "97824a3a",
+   "parent": "8761f65d",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.4,
+   "input": {
+    "query": "\"Pancho Villa\" San Francisco vegetarian hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2a315781",
+   "parent": "8761f65d",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.5,
+   "input": {
+    "url": "https://sfpanchovilla.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "3086a011",
+   "parent": "a4dfc893",
+   "name": "cuisine_slot",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 4.3,
+   "added": "Pancho Villa"
+  },
+  {
+   "id": "97061e92",
+   "parent": "a4dfc893",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 4.3,
+   "input": {
+    "ranked": [
+     "Aaha Indian Cuisine",
+     "Pakwan",
+     "Delfina",
+     "Pancho Villa",
+     "Rosamunde Sausage Grill",
+     "Flour + Water",
+     "Heirloom Cafe",
+     "Little Star Pizza"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Aaha Indian Cuisine",
+     "Pakwan",
+     "Pancho Villa"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a287c6a2",
+   "parent": "a4dfc893",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 4.4,
+   "input": {
+    "group": {
+     "size": 5,
+     "neighborhood": "Mission",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "holiday": null,
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Aaha Indian Cuisine",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "indian"
+      ],
+      "phone": "+1 415-814-2049",
+      "website": "https://www.aahasfo.com/",
+      "why": [
+       "in Mission",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Pakwan",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "indian",
+       "pakistani"
+      ],
+      "phone": "+1 415-255-2440",
+      "website": "https://pakwanrestaurant.com/guerrero/",
+      "why": [
+       "in Mission",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-12-30); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Pancho Villa",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-864-8840",
+      "website": "https://sfpanchovilla.com/",
+      "why": [
+       "in Mission",
+       "matches cuisine"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "unknown",
+        "detail": "no vegetarian information; web check found nothing"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Su 10:00-22:00' (last checked 2026-05-02); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "vegetarian options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 5 in Mission on Fri Dec 11 at 7:30 PM, my first choice is Aaha Indian Cuisine (Mission): in Mission; vegetarian listed; vegetarian options confirmed (listing).\nBackup: Pakwan (Mission): in Mission; vegetarian listed.\nBackup: Pancho Villa (Mission): in Mission; matches cuisine.\nI couldn't confirm hours that day for either, so call ahead: Aaha Indian Cuisine +1 415-814-2049; Pakwan +1 415-255-2440.\nFor Pancho Villa I couldn't confirm vegetarian options, hours that day. Call +1 415-864-8840 before you go."
+   },
+   "latency_ms": 1.8
+  },
+  {
+   "id": "5f83e83c",
+   "parent": "a287c6a2",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 4.6,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Aaha Indian Cuisine\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-814-2049\",\n   \"website\": \"https://www.aahasfo.com/\",\n   \"why\": [\n    \"in Mission\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-255-2440\",\n   \"website\": \"https://pakwanrestaurant.com/guerrero/\",\n   \"why\": [\n    \"in Mission\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:30 PM per listed hours 'Mo-"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "484b0e4ffd2d",
+  "latency_ms": 6,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

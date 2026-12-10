@@ -1,0 +1,8 @@
+line-length = 140
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "W", "B", "S"]
+# E731: short lambdas are kept on purpose where they read as one-line predicates.
+# S101: asserts are how pytest works. S311: no crypto use of random.
+ignore = ["E501", "E731", "S101", "S311"]

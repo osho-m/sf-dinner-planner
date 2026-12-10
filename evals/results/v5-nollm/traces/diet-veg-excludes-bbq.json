@@ -1,0 +1,763 @@
+{
+ "request": {
+  "neighborhood": "Lower Haight",
+  "party_size": 4,
+  "cuisines": [
+   "american"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [
+   "american"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Lower Haight",
+   "Hayes Valley",
+   "NoPa",
+   "Castro",
+   "Civic Center",
+   "Japantown",
+   "Haight-Ashbury"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 6.5,
+    "reasons": [
+     "nearby in Haight-Ashbury",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Haight-Ashbury",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1932984609",
+    "name": "Cha Cha Cha",
+    "website": "https://www.chachachasf.com/",
+    "phone": "+1 415-386-7670",
+    "address": "1801 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "caribbean",
+     "cuban",
+     "tapas"
+    ],
+    "source": "kb",
+    "score": 6.5,
+    "reasons": [
+     "nearby in Haight-Ashbury",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Haight-Ashbury",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1274907133",
+    "name": "The Little Chihuahua",
+    "website": "https://www.thelittlechihuahua.com/locations/",
+    "phone": "+1 415-255-8225",
+    "address": "292 Divisadero Street",
+    "neighborhood": "Lower Haight",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 6.0,
+    "reasons": [
+     "in Lower Haight",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-04-03"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-04-03"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-04-03"
+     }
+    ]
+   },
+   "why": [
+    "in Lower Haight",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03); web check found nothing"
+   ],
+   "call_script": "Call The Little Chihuahua at +1 415-255-8225: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed.\nBackup: The Little Chihuahua (Lower Haight): in Lower Haight; vegetarian listed.\nFor The Little Chihuahua I couldn't confirm hours that day. Call +1 415-255-8225 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "The Little Chihuahua: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03))",
+  "Indian Oven: diet:vegetarian: stale_kb (listed as vegetarian (last checked 2025-11-26))",
+  "Indian Oven: hours: unknown (no hours listed)",
+  "The House of Hummus: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:00-20:00' (last checked 2026-02-17))",
+  "Saffron Grill: diet:vegetarian: stale_kb (listed as vegetarian (last checked 2023-01-21))",
+  "Saffron Grill: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "2d8f5881",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Lower Haight",
+    "party_size": 4,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 2.7
+  },
+  {
+   "id": "7acf0f20",
+   "parent": "2d8f5881",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Lower Haight",
+    "party_size": 4,
+    "cuisines": [
+     "american"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [
+     "american"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Lower Haight",
+     "Hayes Valley",
+     "NoPa",
+     "Castro",
+     "Civic Center",
+     "Japantown",
+     "Haight-Ashbury"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "5f633a2f",
+   "parent": "2d8f5881",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.3,
+   "input": {
+    "area": [
+     "Lower Haight",
+     "Hayes Valley",
+     "NoPa",
+     "Castro",
+     "Civic Center",
+     "Japantown",
+     "Haight-Ashbury"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "american"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 28,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Memphis Minnie's BBQ Joint",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Fish in the Box",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Abu Salim Middle Eastern Grill",
+      6.5
+     ],
+     [
+      "Cha Cha Cha",
+      6.5
+     ],
+     [
+      "The Little Chihuahua",
+      6.0
+     ],
+     [
+      "Indian Oven",
+      5.0
+     ],
+     [
+      "The House of Hummus",
+      5.0
+     ],
+     [
+      "Saffron Grill",
+      4.0
+     ],
+     [
+      "Suppenk\u00fcche",
+      4.0
+     ],
+     [
+      "Nara",
+      3.5
+     ]
+    ]
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "9d9d2bc8",
+   "parent": "2d8f5881",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "candidates": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "The Little Chihuahua",
+     "Indian Oven",
+     "The House of Hummus",
+     "Saffron Grill",
+     "Suppenk\u00fcche",
+     "Nara"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "The Little Chihuahua": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03))"
+     ],
+     "Indian Oven": [
+      "diet:vegetarian: stale_kb (listed as vegetarian (last checked 2025-11-26))",
+      "hours: unknown (no hours listed)"
+     ],
+     "The House of Hummus": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:00-20:00' (last checked 2026-02-17))"
+     ],
+     "Saffron Grill": [
+      "diet:vegetarian: stale_kb (listed as vegetarian (last checked 2023-01-21))",
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4144df65",
+   "parent": "2d8f5881",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "restaurant": "The Little Chihuahua",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e28c0cdb",
+   "parent": "4144df65",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.4,
+   "input": {
+    "query": "\"The Little Chihuahua\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8c1066a8",
+   "parent": "4144df65",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.4,
+   "input": {
+    "url": "https://www.thelittlechihuahua.com/locations/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "748fc279",
+   "parent": "2d8f5881",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.5,
+   "input": {
+    "restaurant": "Indian Oven",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "f0cd5a86",
+   "parent": "748fc279",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.5,
+   "input": {
+    "query": "\"Indian Oven\" San Francisco vegetarian hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b7c77afe",
+   "parent": "748fc279",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.5,
+   "input": {
+    "url": "https://indianovensf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9021b318",
+   "parent": "2d8f5881",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "restaurant": "The House of Hummus",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "55117aef",
+   "parent": "9021b318",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "query": "\"The House of Hummus\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "53519567",
+   "parent": "9021b318",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.6,
+   "input": {
+    "url": "https://houseofhummusca.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "3d5f6c3b",
+   "parent": "2d8f5881",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "restaurant": "Saffron Grill",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "b92d9e35",
+   "parent": "3d5f6c3b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.7,
+   "input": {
+    "query": "\"Saffron Grill\" San Francisco vegetarian hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9276b1d7",
+   "parent": "3d5f6c3b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.7,
+   "input": {
+    "url": "https://www.saffrongrillsf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "68ba3105",
+   "parent": "2d8f5881",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.8,
+   "input": {
+    "ranked": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "The Little Chihuahua",
+     "The House of Hummus",
+     "Indian Oven",
+     "Saffron Grill",
+     "Suppenk\u00fcche",
+     "Nara"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "The Little Chihuahua"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7965efe0",
+   "parent": "2d8f5881",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.8,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Lower Haight",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "nearby in Haight-Ashbury",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Cha Cha Cha",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "caribbean",
+       "cuban",
+       "tapas"
+      ],
+      "phone": "+1 415-386-7670",
+      "website": "https://www.chachachasf.com/",
+      "why": [
+       "nearby in Haight-Ashbury",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "The Little Chihuahua",
+      "neighborhood": "Lower Haight",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-255-8225",
+      "website": "https://www.thelittlechihuahua.com/locations/",
+      "why": [
+       "in Lower Haight",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegetarian listed.\nBackup: The Little Chihuahua (Lower Haight): in Lower Haight; vegetarian listed.\nFor The Little Chihuahua I couldn't confirm hours that day. Call +1 415-255-8225 before you go."
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "8b8eba65",
+   "parent": "7965efe0",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.9,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Lower Haight\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "accf4dba42a6",
+  "latency_ms": 3,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

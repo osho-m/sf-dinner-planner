@@ -1,0 +1,1066 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 6,
+  "cuisines": [],
+  "dietary": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 6,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n621818322",
+    "name": "Akiko's Sushi Bar",
+    "website": "https://akikossushibar.com/",
+    "phone": "+1 415-989-8218",
+    "address": "542 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "sushi"
+    ],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-03"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Akiko's Sushi Bar at +1 415-989-8218: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n725100831",
+    "name": "Biscuits & Blues",
+    "website": "https://biscuitsandblues.com/",
+    "phone": "+1 415-292-2583",
+    "address": "401 Mason Street",
+    "neighborhood": "Union Square",
+    "cuisines": [],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Biscuits & Blues at +1 415-292-2583: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n383507544",
+    "name": "Pinecrest Diner",
+    "website": "https://pinecrestdiner.com/",
+    "phone": "+1 415-885-6407",
+    "address": "401 Geary Street",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "american"
+    ],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Union Square",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su,PH 00:00+'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-15"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Union Square",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Pinecrest Diner at +1 415-885-6407: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "Straight answer: I couldn't confirm a place near Union Square that serves gluten-free and halal for 6 on Fri Dec 11 at 7:00 PM. These are the closest options worth a call.\nStart with Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nBackup: Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nFor Akiko's Sushi Bar I couldn't confirm gluten-free options, halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm gluten-free options, halal options. Call +1 415-292-2583 before you go.\nFor Pinecrest Diner I couldn't confirm gluten-free options, halal options. Call +1 415-885-6407 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Mashaallah: diet:gluten_free: unknown (no gluten-free information)",
+  "Mashaallah: hours: unknown (no hours listed)",
+  "Akiko's Sushi Bar: diet:gluten_free: unknown (no gluten-free information)",
+  "Akiko's Sushi Bar: diet:halal: unknown (no halal information)",
+  "Biscuits & Blues: diet:gluten_free: unknown (no gluten-free information)",
+  "Biscuits & Blues: diet:halal: unknown (no halal information)",
+  "Pinecrest Diner: diet:gluten_free: unknown (no gluten-free information)",
+  "Pinecrest Diner: diet:halal: unknown (no halal information)",
+  "no place in my data near Union Square is confirmed for gluten_free, halal"
+ ],
+ "trace": [
+  {
+   "id": "91c29aae",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 6,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 6.3
+  },
+  {
+   "id": "2a230738",
+   "parent": "91c29aae",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 6,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 6,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "b00166ab",
+   "parent": "91c29aae",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 74,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "SAJJ Mediterranean",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Akiko's Sushi Bar",
+      4.5
+     ],
+     [
+      "Biscuits & Blues",
+      4.5
+     ],
+     [
+      "Pinecrest Diner",
+      4.5
+     ],
+     [
+      "Caf\u00e9 de la Presse",
+      4.0
+     ],
+     [
+      "Mashaallah",
+      3.5
+     ],
+     [
+      "ABSteak",
+      3.0
+     ],
+     [
+      "Bouche",
+      3.0
+     ],
+     [
+      "Henry's Hunan Restaurant",
+      3.0
+     ]
+    ]
+   },
+   "latency_ms": 2.3
+  },
+  {
+   "id": "ec9aff02",
+   "parent": "91c29aae",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.7,
+   "input": {
+    "candidates": [
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Caf\u00e9 de la Presse",
+     "Mashaallah",
+     "ABSteak",
+     "Bouche",
+     "Henry's Hunan Restaurant"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Mashaallah": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Akiko's Sushi Bar": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Biscuits & Blues": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Pinecrest Diner": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "19b630d1",
+   "parent": "91c29aae",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Mashaallah",
+    "need": [
+     "diet:gluten_free",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "525380ce",
+   "parent": "19b630d1",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Mashaallah\" San Francisco gluten-free hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "b6808e74",
+   "parent": "19b630d1",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://www.mashallahhalalfood.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "1f1c225a",
+   "parent": "91c29aae",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "restaurant": "Akiko's Sushi Bar",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5909ff7f",
+   "parent": "1f1c225a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "query": "\"Akiko's Sushi Bar\" San Francisco gluten-free halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "57a2b9f9",
+   "parent": "1f1c225a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "url": "https://akikossushibar.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ee30343f",
+   "parent": "91c29aae",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.0,
+   "input": {
+    "restaurant": "Biscuits & Blues",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "760852ad",
+   "parent": "ee30343f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "query": "\"Biscuits & Blues\" San Francisco gluten-free halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7d11c7c3",
+   "parent": "ee30343f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "https://biscuitsandblues.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "9849e2a0",
+   "parent": "91c29aae",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "restaurant": "Pinecrest Diner",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "47cdd7a8",
+   "parent": "9849e2a0",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "query": "\"Pinecrest Diner\" San Francisco gluten-free halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5b40c4dc",
+   "parent": "9849e2a0",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "https://pinecrestdiner.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "14bc222b",
+   "parent": "91c29aae",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 3.2,
+   "input": {
+    "query": "gluten-free halal restaurant Union Square San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "0f2a513a",
+   "parent": "14bc222b",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "gluten-free halal restaurant Union Square San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "558d0f8f",
+   "parent": "91c29aae",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 3.3,
+   "input": {
+    "area": [
+     "Russian Hill",
+     "Hayes Valley",
+     "Japantown",
+     "Mission Bay",
+     "Fisherman's Wharf",
+     "Pacific Heights",
+     "Lower Haight",
+     "Cow Hollow",
+     "NoPa",
+     "Marina",
+     "Potrero Hill",
+     "Mission"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 52,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Town's End Restaurant & Bakery",
+      "why": [
+       "listed hours '08:00-14:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Hazie's",
+      3.5
+     ],
+     [
+      "Abrazo",
+      3.0
+     ],
+     [
+      "Fin Thai Eatery",
+      3.0
+     ],
+     [
+      "Lemongrass",
+      3.0
+     ],
+     [
+      "Leopold's",
+      3.0
+     ],
+     [
+      "Giola Pizzeria",
+      2.5
+     ],
+     [
+      "Nara",
+      2.5
+     ],
+     [
+      "Rosamunde Sausage Grill",
+      2.5
+     ],
+     [
+      "C\u00f4te Ouest Bistro",
+      2.0
+     ],
+     [
+      "McCormick & Schmick's",
+      2.0
+     ],
+     [
+      "Aaha Indian Cuisine",
+      1.0
+     ],
+     [
+      "Asa Sushi",
+      1.0
+     ],
+     [
+      "Beit Rima",
+      1.0
+     ],
+     [
+      "Bistro Aix",
+      1.0
+     ],
+     [
+      "Delfina",
+      1.0
+     ],
+     [
+      "El Rancho Grande",
+      1.0
+     ],
+     [
+      "Flour + Water",
+      1.0
+     ],
+     [
+      "Goat Hill Pizza",
+      1.0
+     ],
+     [
+      "Hard Rock Cafe",
+      1.0
+     ],
+     [
+      "Heirloom Cafe",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 1.5
+  },
+  {
+   "id": "a4abdae6",
+   "parent": "91c29aae",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 5.0,
+   "found": []
+  },
+  {
+   "id": "7a1408c8",
+   "parent": "91c29aae",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 5.0,
+   "input": {
+    "ranked": [
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Caf\u00e9 de la Presse",
+     "Mashaallah",
+     "ABSteak",
+     "Bouche",
+     "Henry's Hunan Restaurant"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "450b6830",
+   "parent": "91c29aae",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 5.1,
+   "input": {
+    "group": {
+     "size": 6,
+     "neighborhood": "Union Square",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "gluten_free",
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Akiko's Sushi Bar",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "sushi"
+      ],
+      "phone": "+1 415-989-8218",
+      "website": "https://akikossushibar.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options"
+      ]
+     },
+     {
+      "name": "Biscuits & Blues",
+      "neighborhood": "Union Square",
+      "cuisines": [],
+      "phone": "+1 415-292-2583",
+      "website": "https://biscuitsandblues.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Tu-Th 17:30-21:00; Fr-Su 17:30-21:30; Mo off'"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options"
+      ]
+     },
+     {
+      "name": "Pinecrest Diner",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "american"
+      ],
+      "phone": "+1 415-885-6407",
+      "website": "https://pinecrestdiner.com/",
+      "why": [
+       "in Union Square",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su,PH 00:00+'"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Union Square that serves gluten-free and halal for 6 on Fri Dec 11 at 7:00 PM. These are the closest options worth a call.\nStart with Akiko's Sushi Bar (Union Square): in Union Square; open at that time per listed hours.\nBackup: Biscuits & Blues (Union Square): in Union Square; open at that time per listed hours.\nBackup: Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nFor Akiko's Sushi Bar I couldn't confirm gluten-free options, halal options. Call +1 415-989-8218 before you go.\nFor Biscuits & Blues I couldn't confirm gluten-free options, halal options. Call +1 415-292-2583 before you go.\nFor Pinecrest Diner I couldn't confirm gluten-free options, halal options. Call +1 415-885-6407 before you go."
+   },
+   "latency_ms": 1.3
+  },
+  {
+   "id": "ea1f733f",
+   "parent": "450b6830",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 5.1,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 6,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"gluten_free\",\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Akiko's Sushi Bar\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"sushi\"\n   ],\n   \"phone\": \"+1 415-989-8218\",\n   \"website\": \"https://akikossushibar.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information; web check found nothing\"\n    },\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours '11:00-14:45,16:15-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"gluten-free options\",\n    \"halal options\"\n   ]\n  },\n  {\n   \"name\": \"Biscuits & Blues\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [],\n   \"phone\": \"+1 415-292-2583\",\n   \"website\": \"https://biscuitsandblues.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information; web check found nothing\"\n    },\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "bd8ccaeb6066",
+  "latency_ms": 6,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

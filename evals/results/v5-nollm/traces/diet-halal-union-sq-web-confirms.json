@@ -1,0 +1,894 @@
+{
+ "request": {
+  "neighborhood": "Union Square",
+  "party_size": 5,
+  "cuisines": [],
+  "dietary": [
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 5,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Union Square",
+   "Chinatown",
+   "Tenderloin",
+   "Nob Hill",
+   "Financial District",
+   "SoMa",
+   "Polk Gulch",
+   "Civic Center",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n818060761",
+    "name": "Pakwan",
+    "website": "https://pakwanrestaurant.com/oferrell/",
+    "phone": "+1 415-776-0160",
+    "address": "501 O'Farrell Street",
+    "neighborhood": "Tenderloin",
+    "cuisines": [
+     "indian",
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Tenderloin",
+     "halal listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2025-06-29)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     },
+     {
+      "field": "diet:halal",
+      "status": "confirmed_web",
+      "detail": "page mentions halal",
+      "source": "https://pakwanrestaurant.com/oferrell/",
+      "quote": "All the meat we serve is halal (zabiha).",
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2025-06-29"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Tenderloin",
+    "halal listed (needs re-check)",
+    "halal options confirmed (web)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+   ],
+   "call_script": "Call Pakwan at +1 415-776-0160: Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1362359508",
+    "name": "Mashaallah",
+    "website": "https://www.mashallahhalalfood.com",
+    "phone": "+1 510-685-5254",
+    "address": "315 5th Street",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "pakistani"
+    ],
+    "source": "kb",
+    "score": 5.0,
+    "reasons": [
+     "nearby in SoMa",
+     "halal listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-25"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Mashaallah at +1 510-685-5254: Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n725066744",
+    "name": "Pharaohs Mediterranean Sandwiches",
+    "website": "http://pharaohssf.com",
+    "phone": "+1 415-802-1824",
+    "address": "608 Geary Street",
+    "neighborhood": "Tenderloin",
+    "cuisines": [
+     "mediterranean",
+     "egyptian"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in Tenderloin",
+     "halal listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2023-07-05)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2023-07-05"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2023-07-05); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2023-07-05"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Tenderloin",
+    "halal listed (needs re-check)"
+   ],
+   "caveats": [
+    "halal options: listed as halal (last checked 2023-07-05); web check found nothing",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Pharaohs Mediterranean Sandwiches at +1 415-802-1824: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nBackup: Pharaohs Mediterranean Sandwiches (Tenderloin): nearby in Tenderloin; halal listed (needs re-check).\nI couldn't confirm hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254.\nFor Pharaohs Mediterranean Sandwiches I couldn't confirm halal options, hours that day. Call +1 415-802-1824 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Mashaallah: hours: unknown (no hours listed)",
+  "Pakwan: diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
+  "Pakwan: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))",
+  "Pharaohs Mediterranean Sandwiches: diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+  "Pharaohs Mediterranean Sandwiches: hours: unknown (no hours listed)",
+  "Akiko's Sushi Bar: diet:halal: unknown (no halal information)"
+ ],
+ "trace": [
+  {
+   "id": "faf05cad",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 5,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 4.4
+  },
+  {
+   "id": "2020feab",
+   "parent": "faf05cad",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Union Square",
+    "party_size": 5,
+    "cuisines": [],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 5,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "2e4374bb",
+   "parent": "faf05cad",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.3,
+   "input": {
+    "area": [
+     "Union Square",
+     "Chinatown",
+     "Tenderloin",
+     "Nob Hill",
+     "Financial District",
+     "SoMa",
+     "Polk Gulch",
+     "Civic Center",
+     "North Beach"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 74,
+    "excluded": [
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Cafe Mason",
+      "why": [
+       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Sai's Vietnamese Restaurant",
+      "why": [
+       "listed as not halal"
+      ]
+     },
+     {
+      "name": "Rise & Set",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "The Sentinel",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Roxanne Cafe",
+      "why": [
+       "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "E&O Kitchen and Bar",
+      "why": [
+       "listed hours 'Tu-Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Scott's Chowder House",
+      "why": [
+       "listed hours 'Tu-Sa 11:30-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Buckhorn",
+      "why": [
+       "listed hours 'Su,Mo-Th 11:00-18:00; Fr,Sa 11:00-19:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "SAJJ Mediterranean",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00' say closed Fri Dec 11, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Mashaallah",
+      5.0
+     ],
+     [
+      "Pakwan",
+      4.0
+     ],
+     [
+      "Pharaohs Mediterranean Sandwiches",
+      4.0
+     ],
+     [
+      "Akiko's Sushi Bar",
+      3.5
+     ],
+     [
+      "Biscuits & Blues",
+      3.5
+     ],
+     [
+      "Pinecrest Diner",
+      3.5
+     ],
+     [
+      "Monte's Bar",
+      2.5
+     ],
+     [
+      "Moya Cafe",
+      2.5
+     ]
+    ]
+   },
+   "latency_ms": 2.3
+  },
+  {
+   "id": "3b82b3e9",
+   "parent": "faf05cad",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 2.7,
+   "input": {
+    "candidates": [
+     "Mashaallah",
+     "Pakwan",
+     "Pharaohs Mediterranean Sandwiches",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Monte's Bar",
+     "Moya Cafe"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Mashaallah": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Pakwan": [
+      "diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
+      "hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))"
+     ],
+     "Pharaohs Mediterranean Sandwiches": [
+      "diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+      "hours: unknown (no hours listed)"
+     ],
+     "Akiko's Sushi Bar": [
+      "diet:halal: unknown (no halal information)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "23a81f66",
+   "parent": "faf05cad",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.7,
+   "input": {
+    "restaurant": "Mashaallah",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "22857232",
+   "parent": "23a81f66",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.7,
+   "input": {
+    "query": "\"Mashaallah\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "11fc8c29",
+   "parent": "23a81f66",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "url": "https://www.mashallahhalalfood.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2998faa0",
+   "parent": "faf05cad",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.8,
+   "input": {
+    "restaurant": "Pakwan",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_web",
+      "detail": "page mentions halal",
+      "source": "https://pakwanrestaurant.com/oferrell/",
+      "quote": "All the meat we serve is halal (zabiha).",
+      "as_of": null
+     }
+    ],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "eb334cf5",
+   "parent": "2998faa0",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 2.8,
+   "input": {
+    "query": "\"Pakwan\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4ea314af",
+   "parent": "2998faa0",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 2.9,
+   "input": {
+    "url": "https://pakwanrestaurant.com/oferrell/"
+   },
+   "status": "ok",
+   "output": "195 chars",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cfb67f37",
+   "parent": "2998faa0",
+   "name": "extract_evidence",
+   "kind": "step",
+   "start_ms": 3.0,
+   "input": {
+    "url": "https://pakwanrestaurant.com/oferrell/",
+    "fields": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "extractor": "regex",
+   "output": [
+    {
+     "field": "diet:halal",
+     "status": "confirmed_web",
+     "detail": "page mentions halal",
+     "source": "https://pakwanrestaurant.com/oferrell/",
+     "quote": "All the meat we serve is halal (zabiha).",
+     "as_of": null
+    }
+   ],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "79dff11f",
+   "parent": "cfb67f37",
+   "name": "llm.extract",
+   "kind": "model",
+   "start_ms": 3.0,
+   "input": {
+    "user": "Restaurant: Pakwan\nURL: https://pakwanrestaurant.com/oferrell/\nQuestions (use the part before ':' as field):\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Pakwan O'Farrell. Pakistani and Indian food. All the meat we serve is halal (zabiha). Vegetarian curries every day. Open daily 11am to 11pm."
+   },
+   "status": "skipped",
+   "model": "claude-haiku-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "1ef6f6c6",
+   "parent": "faf05cad",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "restaurant": "Pharaohs Mediterranean Sandwiches",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "dec1325f",
+   "parent": "1ef6f6c6",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "query": "\"Pharaohs Mediterranean Sandwiches\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "588e034f",
+   "parent": "1ef6f6c6",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "http://pharaohssf.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cbd85fbe",
+   "parent": "faf05cad",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.2,
+   "input": {
+    "restaurant": "Akiko's Sushi Bar",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e888b287",
+   "parent": "cbd85fbe",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "\"Akiko's Sushi Bar\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "759a7010",
+   "parent": "cbd85fbe",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://akikossushibar.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cbf14901",
+   "parent": "faf05cad",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.3,
+   "input": {
+    "ranked": [
+     "Pakwan",
+     "Mashaallah",
+     "Pharaohs Mediterranean Sandwiches",
+     "Akiko's Sushi Bar",
+     "Biscuits & Blues",
+     "Pinecrest Diner",
+     "Monte's Bar",
+     "Moya Cafe"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Pakwan",
+     "Mashaallah",
+     "Pharaohs Mediterranean Sandwiches"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c37f451a",
+   "parent": "faf05cad",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.3,
+   "input": {
+    "group": {
+     "size": 5,
+     "neighborhood": "Union Square",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Pakwan",
+      "neighborhood": "Tenderloin",
+      "cuisines": [
+       "indian",
+       "pakistani"
+      ],
+      "phone": "+1 415-776-0160",
+      "website": "https://pakwanrestaurant.com/oferrell/",
+      "why": [
+       "nearby in Tenderloin",
+       "halal listed (needs re-check)",
+       "halal options confirmed (web)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "confirmed_web",
+        "detail": "page mentions halal"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Mashaallah",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "pakistani"
+      ],
+      "phone": "+1 510-685-5254",
+      "website": "https://www.mashallahhalalfood.com",
+      "why": [
+       "nearby in SoMa",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Pharaohs Mediterranean Sandwiches",
+      "neighborhood": "Tenderloin",
+      "cuisines": [
+       "mediterranean",
+       "egyptian"
+      ],
+      "phone": "+1 415-802-1824",
+      "website": "http://pharaohssf.com",
+      "why": [
+       "nearby in Tenderloin",
+       "halal listed (needs re-check)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "stale_kb",
+        "detail": "listed as halal (last checked 2023-07-05); web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nBackup: Pharaohs Mediterranean Sandwiches (Tenderloin): nearby in Tenderloin; halal listed (needs re-check).\nI couldn't confirm hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254.\nFor Pharaohs Mediterranean Sandwiches I couldn't confirm halal options, hours that day. Call +1 415-802-1824 before you go."
+   },
+   "latency_ms": 1.1
+  },
+  {
+   "id": "013d0529",
+   "parent": "c37f451a",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.4,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Mashaallah\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 510-685-5254\",\n   \"website\": \"https://www.mashallahhalalfood.com\",\n   \"why\": [\n    \"nearby in SoMa\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "47feeb89684d",
+  "latency_ms": 4,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.extract",
+   "llm.write"
+  ]
+ }
+}

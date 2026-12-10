@@ -1,0 +1,752 @@
+{
+ "request": {
+  "neighborhood": "Haight-Ashbury",
+  "party_size": 4,
+  "cuisines": [
+   "middle eastern"
+  ],
+  "dietary": [
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-12",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 4,
+  "when_is_holiday": null,
+  "cuisines": [
+   "middle eastern"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Haight-Ashbury",
+   "Cole Valley",
+   "NoPa",
+   "Castro",
+   "Lower Haight"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 10.0,
+    "reasons": [
+     "in Haight-Ashbury",
+     "matches cuisine",
+     "halal listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "confirmed_kb",
+      "detail": "listed as halal",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "matches cuisine",
+    "halal listed",
+    "halal options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1932984609",
+    "name": "Cha Cha Cha",
+    "website": "https://www.chachachasf.com/",
+    "phone": "+1 415-386-7670",
+    "address": "1801 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "caribbean",
+     "cuban",
+     "tapas"
+    ],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Cha Cha Cha at +1 415-386-7670: Do you have halal options for one of us? What on the menu works?"
+  },
+  {
+   "candidate": {
+    "id": "n1957272522",
+    "name": "Fish in the Box",
+    "website": "https://www.fishinthebox-sf.com/",
+    "phone": "+1 415-563-2828",
+    "address": "800 Masonic Avenue",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "japanese",
+     "sushi",
+     "poke",
+     "donburi"
+    ],
+    "source": "kb",
+    "score": 4.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:30-14:00,16:30-20:30'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-09-21"
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "open at that time per listed hours"
+   ],
+   "caveats": [
+    "halal options: no halal information; web check found nothing"
+   ],
+   "call_script": "Call Fish in the Box at +1 415-563-2828: Do you have halal options for one of us? What on the menu works?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nFor Cha Cha Cha I couldn't confirm halal options. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options. Call +1 415-563-2828 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Cha Cha Cha: diet:halal: unknown (no halal information)",
+  "Fish in the Box: diet:halal: unknown (no halal information)",
+  "Beit Rima: diet:halal: unknown (no halal information)",
+  "Beit Rima: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))",
+  "Beit Rima: diet:halal: unknown (no halal information)",
+  "Beit Rima: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "df338096",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 4,
+    "cuisines": [
+     "middle eastern"
+    ],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 13.6
+  },
+  {
+   "id": "35239be3",
+   "parent": "df338096",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.2,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 4,
+    "cuisines": [
+     "middle eastern"
+    ],
+    "dietary": [
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-12",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 4,
+    "when_is_holiday": null,
+    "cuisines": [
+     "middle eastern"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 5.9
+  },
+  {
+   "id": "44b29d47",
+   "parent": "df338096",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 6.1,
+   "input": {
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "diets": [
+     "halal"
+    ],
+    "cuisines": [
+     "middle eastern"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 23,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Dinosaurs",
+      "why": [
+       "listed hours 'Mo-Su 10:00-19:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Abu Salim Middle Eastern Grill",
+      10.0
+     ],
+     [
+      "Cha Cha Cha",
+      4.5
+     ],
+     [
+      "Fish in the Box",
+      4.5
+     ],
+     [
+      "Beit Rima",
+      4.0
+     ],
+     [
+      "Beit Rima",
+      4.0
+     ],
+     [
+      "Mezze and Mooore",
+      4.0
+     ],
+     [
+      "The House of Hummus",
+      4.0
+     ],
+     [
+      "Blue Barn Cole Valley",
+      2.5
+     ]
+    ]
+   },
+   "latency_ms": 3.0
+  },
+  {
+   "id": "fe7bf1c0",
+   "parent": "df338096",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 9.2,
+   "input": {
+    "candidates": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Beit Rima",
+     "Beit Rima",
+     "Mezze and Mooore",
+     "The House of Hummus",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Cha Cha Cha": [
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Fish in the Box": [
+      "diet:halal: unknown (no halal information)"
+     ],
+     "Beit Rima": [
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Abu Salim Middle Eastern Grill"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "65f4a1d1",
+   "parent": "df338096",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.2,
+   "input": {
+    "restaurant": "Cha Cha Cha",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "8b4658dc",
+   "parent": "65f4a1d1",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.3,
+   "input": {
+    "query": "\"Cha Cha Cha\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "cdc8e8d9",
+   "parent": "65f4a1d1",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.5,
+   "input": {
+    "url": "https://www.chachachasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e2b6c497",
+   "parent": "df338096",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.7,
+   "input": {
+    "restaurant": "Fish in the Box",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "63732020",
+   "parent": "e2b6c497",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.8,
+   "input": {
+    "query": "\"Fish in the Box\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "518b36b0",
+   "parent": "e2b6c497",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.8,
+   "input": {
+    "url": "https://www.fishinthebox-sf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "3e0dff11",
+   "parent": "df338096",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.8,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "ef5292e9",
+   "parent": "3e0dff11",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.9,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "51794374",
+   "parent": "3e0dff11",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.9,
+   "input": {
+    "url": "https://beitrimasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cd2e857f",
+   "parent": "df338096",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.9,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "4c2320d7",
+   "parent": "cd2e857f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 10.0,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "bbc048b1",
+   "parent": "cd2e857f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 10.0,
+   "input": {
+    "url": "https://beitrimasf.com/locations/castro/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "8b1df34f",
+   "parent": "df338096",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 10.1,
+   "input": {
+    "ranked": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Fish in the Box",
+     "Beit Rima",
+     "Beit Rima",
+     "Mezze and Mooore",
+     "The House of Hummus",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Fish in the Box"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "77cbd433",
+   "parent": "df338096",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 10.1,
+   "input": {
+    "group": {
+     "size": 4,
+     "neighborhood": "Haight-Ashbury",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "holiday": null,
+     "diets": [
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "in Haight-Ashbury",
+       "matches cuisine",
+       "halal listed",
+       "halal options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "confirmed_kb",
+        "detail": "listed as halal"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Cha Cha Cha",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "caribbean",
+       "cuban",
+       "tapas"
+      ],
+      "phone": "+1 415-386-7670",
+      "website": "https://www.chachachasf.com/",
+      "why": [
+       "in Haight-Ashbury",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'"
+       }
+      },
+      "not_confirmed": [
+       "halal options"
+      ]
+     },
+     {
+      "name": "Fish in the Box",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "japanese",
+       "sushi",
+       "poke",
+       "donburi"
+      ],
+      "phone": "+1 415-563-2828",
+      "website": "https://www.fishinthebox-sf.com/",
+      "why": [
+       "in Haight-Ashbury",
+       "open at that time per listed hours"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:30-14:00,16:30-20:30'"
+       }
+      },
+      "not_confirmed": [
+       "halal options"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nFor Cha Cha Cha I couldn't confirm halal options. Call +1 415-386-7670 before you go.\nFor Fish in the Box I couldn't confirm halal options. Call +1 415-563-2828 before you go."
+   },
+   "latency_ms": 3.5
+  },
+  {
+   "id": "76142926",
+   "parent": "77cbd433",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 10.2,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"halal options\"\n"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "1800c913369c",
+  "latency_ms": 14,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

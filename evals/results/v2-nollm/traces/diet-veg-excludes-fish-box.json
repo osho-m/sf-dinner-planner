@@ -1,0 +1,742 @@
+{
+ "request": {
+  "neighborhood": "Haight-Ashbury",
+  "party_size": 2,
+  "cuisines": [
+   "japanese"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "18:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [
+   "japanese"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Haight-Ashbury",
+   "Cole Valley",
+   "NoPa",
+   "Castro",
+   "Lower Haight"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1983510725",
+    "name": "Abu Salim Middle Eastern Grill",
+    "website": "https://www.abusalimsf.com/home",
+    "phone": "+1 415-522-0122",
+    "address": "1599 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 7.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-21:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n1932984609",
+    "name": "Cha Cha Cha",
+    "website": "https://www.chachachasf.com/",
+    "phone": "+1 415-386-7670",
+    "address": "1801 Haight Street",
+    "neighborhood": "Haight-Ashbury",
+    "cuisines": [
+     "caribbean",
+     "cuban",
+     "tapas"
+    ],
+    "source": "kb",
+    "score": 7.5,
+    "reasons": [
+     "in Haight-Ashbury",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 6:00 PM per listed hours '12:00-22:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-11-23"
+     }
+    ]
+   },
+   "why": [
+    "in Haight-Ashbury",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  },
+  {
+   "candidate": {
+    "id": "n974267637",
+    "name": "Blue Barn Cole Valley",
+    "website": "http://bluebarngourmet.com",
+    "phone": "+1 415-742-5505",
+    "address": "901 Cole Street",
+    "neighborhood": "Cole Valley",
+    "cuisines": [
+     "salad",
+     "sandwich"
+    ],
+    "source": "kb",
+    "score": 6.5,
+    "reasons": [
+     "nearby in Cole Valley",
+     "vegetarian listed",
+     "open at that time per listed hours"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-30"
+     },
+     {
+      "field": "hours",
+      "status": "confirmed_kb",
+      "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-20:00'",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-30"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Cole Valley",
+    "vegetarian listed",
+    "open at that time per listed hours",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [],
+   "call_script": null
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "message": "For 2 in Haight-Ashbury on Fri Dec 11 at 6:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; vegetarian listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; vegetarian listed.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; vegetarian listed.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Beit Rima: hours: stale_kb (open Fri Dec 11, 6:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))",
+  "The House of Hummus: hours: stale_kb (open Fri Dec 11, 6:00 PM per listed hours 'Mo-Sa 11:00-20:00' (last checked 2026-02-17))",
+  "The Little Chihuahua: hours: stale_kb (open Fri Dec 11, 6:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03))",
+  "Indian Oven: diet:vegetarian: stale_kb (listed as vegetarian (last checked 2025-11-26))",
+  "Indian Oven: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "2b352aed",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 2,
+    "cuisines": [
+     "japanese"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 4.5
+  },
+  {
+   "id": "bcb35350",
+   "parent": "2b352aed",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Haight-Ashbury",
+    "party_size": 2,
+    "cuisines": [
+     "japanese"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "18:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [
+     "japanese"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "96cb6bfc",
+   "parent": "2b352aed",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.5,
+   "input": {
+    "area": [
+     "Haight-Ashbury",
+     "Cole Valley",
+     "NoPa",
+     "Castro",
+     "Lower Haight"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "japanese"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 23,
+    "excluded": [
+     {
+      "name": "Kate's Kitchen",
+      "why": [
+       "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Fri Dec 11, 6:00 PM"
+      ]
+     },
+     {
+      "name": "Memphis Minnie's BBQ Joint",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     },
+     {
+      "name": "Fish in the Box",
+      "why": [
+       "listed as not vegetarian"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Abu Salim Middle Eastern Grill",
+      7.5
+     ],
+     [
+      "Cha Cha Cha",
+      7.5
+     ],
+     [
+      "Blue Barn Cole Valley",
+      6.5
+     ],
+     [
+      "Nara",
+      5.5
+     ],
+     [
+      "Beit Rima",
+      5.0
+     ],
+     [
+      "The House of Hummus",
+      5.0
+     ],
+     [
+      "The Little Chihuahua",
+      5.0
+     ],
+     [
+      "Indian Oven",
+      4.0
+     ]
+    ]
+   },
+   "latency_ms": 2.5
+  },
+  {
+   "id": "1349319e",
+   "parent": "2b352aed",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "candidates": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Blue Barn Cole Valley",
+     "Nara",
+     "Beit Rima",
+     "The House of Hummus",
+     "The Little Chihuahua",
+     "Indian Oven"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Beit Rima": [
+      "hours: stale_kb (open Fri Dec 11, 6:00 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))"
+     ],
+     "The House of Hummus": [
+      "hours: stale_kb (open Fri Dec 11, 6:00 PM per listed hours 'Mo-Sa 11:00-20:00' (last checked 2026-02-17))"
+     ],
+     "The Little Chihuahua": [
+      "hours: stale_kb (open Fri Dec 11, 6:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03))"
+     ],
+     "Indian Oven": [
+      "diet:vegetarian: stale_kb (listed as vegetarian (last checked 2025-11-26))",
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Blue Barn Cole Valley"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d0a1f4e3",
+   "parent": "2b352aed",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.1,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "cf074d8b",
+   "parent": "d0a1f4e3",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5de02368",
+   "parent": "d0a1f4e3",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.2,
+   "input": {
+    "url": "https://beitrimasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "944a6b15",
+   "parent": "2b352aed",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.3,
+   "input": {
+    "restaurant": "The House of Hummus",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a23bbf4d",
+   "parent": "944a6b15",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "query": "\"The House of Hummus\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f6a2cfc2",
+   "parent": "944a6b15",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "url": "https://houseofhummusca.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "1cb78b37",
+   "parent": "2b352aed",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.4,
+   "input": {
+    "restaurant": "The Little Chihuahua",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "3495eec9",
+   "parent": "1cb78b37",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.4,
+   "input": {
+    "query": "\"The Little Chihuahua\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a9270715",
+   "parent": "1cb78b37",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.4,
+   "input": {
+    "url": "https://www.thelittlechihuahua.com/locations/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0fbd8ecb",
+   "parent": "2b352aed",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.5,
+   "input": {
+    "restaurant": "Indian Oven",
+    "need": [
+     "diet:vegetarian",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1d8a7b59",
+   "parent": "0fbd8ecb",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.5,
+   "input": {
+    "query": "\"Indian Oven\" San Francisco vegetarian hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b614e0d7",
+   "parent": "0fbd8ecb",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.5,
+   "input": {
+    "url": "https://indianovensf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a0bf89da",
+   "parent": "2b352aed",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 3.6,
+   "input": {
+    "ranked": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Blue Barn Cole Valley",
+     "Beit Rima",
+     "The House of Hummus",
+     "The Little Chihuahua",
+     "Nara",
+     "Indian Oven"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Abu Salim Middle Eastern Grill",
+     "Cha Cha Cha",
+     "Blue Barn Cole Valley"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2c4f193b",
+   "parent": "2b352aed",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 3.6,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Haight-Ashbury",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "holiday": null,
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Abu Salim Middle Eastern Grill",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-522-0122",
+      "website": "https://www.abusalimsf.com/home",
+      "why": [
+       "in Haight-Ashbury",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-21:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Cha Cha Cha",
+      "neighborhood": "Haight-Ashbury",
+      "cuisines": [
+       "caribbean",
+       "cuban",
+       "tapas"
+      ],
+      "phone": "+1 415-386-7670",
+      "website": "https://www.chachachasf.com/",
+      "why": [
+       "in Haight-Ashbury",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 6:00 PM per listed hours '12:00-22:00'"
+       }
+      },
+      "not_confirmed": []
+     },
+     {
+      "name": "Blue Barn Cole Valley",
+      "neighborhood": "Cole Valley",
+      "cuisines": [
+       "salad",
+       "sandwich"
+      ],
+      "phone": "+1 415-742-5505",
+      "website": "http://bluebarngourmet.com",
+      "why": [
+       "nearby in Cole Valley",
+       "vegetarian listed",
+       "open at that time per listed hours",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "confirmed_kb",
+        "detail": "open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-20:00'"
+       }
+      },
+      "not_confirmed": []
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 2 in Haight-Ashbury on Fri Dec 11 at 6:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; vegetarian listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; vegetarian listed.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; vegetarian listed."
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "256b4a44",
+   "parent": "2c4f193b",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 3.7,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 6:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri De"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "a2c91e990831",
+  "latency_ms": 5,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

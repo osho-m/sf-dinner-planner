@@ -1,0 +1,790 @@
+{
+ "request": {
+  "neighborhood": "Mission",
+  "party_size": 5,
+  "cuisines": [
+   "mexican"
+  ],
+  "dietary": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-11",
+  "time": "19:30",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "vegetarian"
+  ],
+  "allergies": [],
+  "party_size": 5,
+  "when_is_holiday": null,
+  "cuisines": [
+   "mexican"
+  ],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Mission",
+   "Potrero Hill"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n2485515167",
+    "name": "Taqueria Cancun",
+    "website": "https://taqueriacancunsf.net",
+    "phone": "+1 415-252-9560",
+    "address": "2288 Mission Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 9.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-07-26"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Taqueria Cancun at +1 415-252-9560: Are you open on Friday, December 11 around 19:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n4163759705",
+    "name": "Taqueria El Buen Sabor",
+    "website": "https://www.taqueriaelbuensabor.com",
+    "phone": "+1 415-552-8816",
+    "address": "699 Valencia Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 9.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10); web check found nothing"
+   ],
+   "call_script": "Call Taqueria El Buen Sabor at +1 415-552-8816: Are you open on Friday, December 11 around 19:30, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n4818955821",
+    "name": "Taqueria La Cumbre",
+    "website": "https://www.tlctaco.com/",
+    "phone": "+1 415-863-8205",
+    "address": "515 Valencia Street",
+    "neighborhood": "Mission",
+    "cuisines": [
+     "mexican"
+    ],
+    "source": "kb",
+    "score": 9.0,
+    "reasons": [
+     "in Mission",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00' (last checked 2026-05-10)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00' (last checked 2026-05-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
+     }
+    ]
+   },
+   "why": [
+    "in Mission",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Fri Dec 11, 7:30 PM per listed hours 'Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00' (last checked 2026-05-10); web check found nothing"
+   ],
+   "call_script": "Call Taqueria La Cumbre at +1 415-863-8205: Are you open on Friday, December 11 around 19:30, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": false,
+ "widen_reason": "",
+ "message": "For 5 in Mission on Fri Dec 11 at 7:30 PM, my first choice is Taqueria Cancun (Mission): in Mission; matches cuisine; vegetarian listed.\nBackup: Taqueria El Buen Sabor (Mission): in Mission; matches cuisine.\nBackup: Taqueria La Cumbre (Mission): in Mission; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Taqueria Cancun +1 415-252-9560; Taqueria El Buen Sabor +1 415-552-8816; Taqueria La Cumbre +1 415-863-8205.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Taqueria Cancun: hours: unknown (no hours listed)",
+  "Taqueria El Buen Sabor: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10))",
+  "Taqueria La Cumbre: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00' (last checked 2026-05-10))",
+  "Aaha Indian Cuisine: hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30))"
+ ],
+ "trace": [
+  {
+   "id": "14075e6d",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 5,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 20.6
+  },
+  {
+   "id": "f95221a2",
+   "parent": "14075e6d",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Mission",
+    "party_size": 5,
+    "cuisines": [
+     "mexican"
+    ],
+    "dietary": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-11",
+    "time": "19:30",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "vegetarian"
+    ],
+    "allergies": [],
+    "party_size": 5,
+    "when_is_holiday": null,
+    "cuisines": [
+     "mexican"
+    ],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "76b93f4e",
+   "parent": "14075e6d",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.7,
+   "input": {
+    "area": [
+     "Mission",
+     "Potrero Hill"
+    ],
+    "diets": [
+     "vegetarian"
+    ],
+    "cuisines": [
+     "mexican"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "considered": 86,
+    "excluded": [
+     {
+      "name": "St Francis Fountain",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Mr. Pickle's Sandwich Shop",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-19:00; Sa 10:00-17:00; Su 11:00-17:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Plow",
+      "why": [
+       "listed hours 'Mo-Fr 07:00-14:00; Sa-Su 08:00-14:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Dagwood & Scoops",
+      "why": [
+       "listed hours 'Mo-Fr 13:00-17:45, Sa-Su 13:00-16:45' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Boogaloos",
+      "why": [
+       "listed hours '09:00-15:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Bageletto",
+      "why": [
+       "listed hours 'Sa-Su 08:00-15:00; Mo-Fr 07:00-14:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Wolfe's Lunch",
+      "why": [
+       "listed hours 'Mo-Fr 06:00-16:30; Sa 07:00-14:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     },
+     {
+      "name": "Newkirk's",
+      "why": [
+       "listed hours 'Tu-Fr 08:00-15:00; Sa 09:00-14:00' say closed Fri Dec 11, 7:30 PM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Taqueria Cancun",
+      9.0
+     ],
+     [
+      "Taqueria El Buen Sabor",
+      9.0
+     ],
+     [
+      "Taqueria La Cumbre",
+      9.0
+     ],
+     [
+      "Hem by LeQuy",
+      7.5
+     ],
+     [
+      "Udupi Palace",
+      7.5
+     ],
+     [
+      "YAMO",
+      7.5
+     ],
+     [
+      "La Taqueria",
+      6.5
+     ],
+     [
+      "Aaha Indian Cuisine",
+      6.0
+     ]
+    ]
+   },
+   "latency_ms": 4.5
+  },
+  {
+   "id": "16bb000a",
+   "parent": "14075e6d",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 5.4,
+   "input": {
+    "candidates": [
+     "Taqueria Cancun",
+     "Taqueria El Buen Sabor",
+     "Taqueria La Cumbre",
+     "Hem by LeQuy",
+     "Udupi Palace",
+     "YAMO",
+     "La Taqueria",
+     "Aaha Indian Cuisine"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Taqueria Cancun": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Taqueria El Buen Sabor": [
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10))"
+     ],
+     "Taqueria La Cumbre": [
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00' (last checked 2026-05-10))"
+     ],
+     "Aaha Indian Cuisine": [
+      "hours: stale_kb (open Fri Dec 11, 7:30 PM per listed hours 'Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00' (last checked 2025-12-30))"
+     ]
+    },
+    "kb_enough_for": [
+     "Hem by LeQuy",
+     "Udupi Palace",
+     "YAMO"
+    ]
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c1674ea7",
+   "parent": "14075e6d",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.7,
+   "input": {
+    "restaurant": "Taqueria Cancun",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "883f623e",
+   "parent": "c1674ea7",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.8,
+   "input": {
+    "query": "\"Taqueria Cancun\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.2
+  },
+  {
+   "id": "e2320ceb",
+   "parent": "c1674ea7",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.0,
+   "input": {
+    "url": "https://taqueriacancunsf.net"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "e233f421",
+   "parent": "14075e6d",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.3,
+   "input": {
+    "restaurant": "Taqueria El Buen Sabor",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "2eb2db52",
+   "parent": "e233f421",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.4,
+   "input": {
+    "query": "\"Taqueria El Buen Sabor\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "206dd5ad",
+   "parent": "e233f421",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.5,
+   "input": {
+    "url": "https://www.taqueriaelbuensabor.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c07c7d11",
+   "parent": "14075e6d",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.7,
+   "input": {
+    "restaurant": "Taqueria La Cumbre",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "70c67685",
+   "parent": "c07c7d11",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.7,
+   "input": {
+    "query": "\"Taqueria La Cumbre\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fbaf9f23",
+   "parent": "c07c7d11",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.8,
+   "input": {
+    "url": "https://www.tlctaco.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "628e2e1f",
+   "parent": "14075e6d",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 7.1,
+   "input": {
+    "restaurant": "Aaha Indian Cuisine",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "c3b06968",
+   "parent": "628e2e1f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 7.2,
+   "input": {
+    "query": "\"Aaha Indian Cuisine\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bdf74744",
+   "parent": "628e2e1f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 7.3,
+   "input": {
+    "url": "https://www.aahasfo.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "887b9c51",
+   "parent": "14075e6d",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 7.7,
+   "input": {
+    "ranked": [
+     "Taqueria Cancun",
+     "Taqueria El Buen Sabor",
+     "Taqueria La Cumbre",
+     "Hem by LeQuy",
+     "Udupi Palace",
+     "YAMO",
+     "Aaha Indian Cuisine",
+     "La Taqueria"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Taqueria Cancun",
+     "Taqueria El Buen Sabor",
+     "Taqueria La Cumbre"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "83038131",
+   "parent": "14075e6d",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 7.8,
+   "input": {
+    "group": {
+     "size": 5,
+     "neighborhood": "Mission",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "holiday": null,
+     "diets": [
+      "vegetarian"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Taqueria Cancun",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-252-9560",
+      "website": "https://taqueriacancunsf.net",
+      "why": [
+       "in Mission",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Taqueria El Buen Sabor",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-552-8816",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "why": [
+       "in Mission",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Taqueria La Cumbre",
+      "neighborhood": "Mission",
+      "cuisines": [
+       "mexican"
+      ],
+      "phone": "+1 415-863-8205",
+      "website": "https://www.tlctaco.com/",
+      "why": [
+       "in Mission",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Fri Dec 11, 7:30 PM per listed hours 'Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00' (last checked 2026-05-10); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": false,
+    "widen_reason": "",
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "For 5 in Mission on Fri Dec 11 at 7:30 PM, my first choice is Taqueria Cancun (Mission): in Mission; matches cuisine; vegetarian listed.\nBackup: Taqueria El Buen Sabor (Mission): in Mission; matches cuisine.\nBackup: Taqueria La Cumbre (Mission): in Mission; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Taqueria Cancun +1 415-252-9560; Taqueria El Buen Sabor +1 415-552-8816; Taqueria La Cumbre +1 415-863-8205."
+   },
+   "latency_ms": 12.8
+  },
+  {
+   "id": "99d195e1",
+   "parent": "83038131",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 7.9,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Taqueria Cancun\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-252-9560\",\n   \"website\": \"https://taqueriacancunsf.net\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Taqueria El Buen Sabor\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-552-8816\",\n   \"website\": \"https://www.taqueriaelbuensabor.com\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10); web check found "
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no model API key (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "d1c46c50f36a",
+  "latency_ms": 21,
+  "web_mode": "replay",
+  "web_calls": 8,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": []
+ }
+}

@@ -1,0 +1,954 @@
+{
+ "request": {
+  "neighborhood": "Bayview",
+  "party_size": 8,
+  "cuisines": [],
+  "dietary": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-25",
+  "time": "19:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [
+   "gluten_free",
+   "halal"
+  ],
+  "allergies": [],
+  "party_size": 8,
+  "when_is_holiday": "Christmas Day",
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Bayview"
+  ],
+  "notes_derived": []
+ },
+ "picks": [
+  {
+   "candidate": {
+    "id": "n1640101685",
+    "name": "Gumbo Social",
+    "website": "https://gumbosocial.com",
+    "phone": "+1 415-822-1517",
+    "address": "5176 3rd Street",
+    "neighborhood": "Bayview",
+    "cuisines": [],
+    "source": "kb",
+    "score": 2.0,
+    "reasons": [
+     "in Bayview"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "group_size",
+      "status": "unknown",
+      "detail": "table for 8 not confirmable from listings; needs a call or booking",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "in Bayview"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing",
+    "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Gumbo Social at +1 415-822-1517: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works? Can you seat 8 people together at 19:00, and do you take a reservation for that? Are you open on Friday, December 25 (Christmas Day) around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n2059371794",
+    "name": "Old Jerusalem",
+    "website": "http://oldjerusalem.mobile-webview1.com/",
+    "phone": "+1 415-642-5958",
+    "address": "2966 Mission Street",
+    "neighborhood": "Bernal Heights",
+    "cuisines": [
+     "middle_eastern"
+    ],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in Bernal Heights"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "group_size",
+      "status": "unknown",
+      "detail": "table for 8 not confirmable from listings; needs a call or booking",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-20"
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-20"
+     }
+    ]
+   },
+   "why": [
+    "nearby in Bernal Heights"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing",
+    "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+    "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+   ],
+   "call_script": "Call Old Jerusalem at +1 415-642-5958: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works? Can you seat 8 people together at 19:00, and do you take a reservation for that? Are you open on Friday, December 25 (Christmas Day) around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n1712264173",
+    "name": "The Front Porch",
+    "website": "https://www.thefrontporchsf.com/",
+    "phone": "+1 415-695-7800",
+    "address": "65 29th Street",
+    "neighborhood": "Bernal Heights",
+    "cuisines": [],
+    "source": "kb",
+    "score": 1.0,
+    "reasons": [
+     "nearby in Bernal Heights"
+    ],
+    "evidence": [
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "group_size",
+      "status": "unknown",
+      "detail": "table for 8 not confirmable from listings; needs a call or booking",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:gluten_free",
+      "status": "unknown",
+      "detail": "no gluten-free information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "unknown",
+      "detail": "no halal information; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in Bernal Heights"
+   ],
+   "caveats": [
+    "gluten-free options: no gluten-free information; web check found nothing",
+    "halal options: no halal information; web check found nothing",
+    "a table for the group: table for 8 not confirmable from listings; needs a call or booking",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call The Front Porch at +1 415-695-7800: Do you have gluten-free options for one of us? What on the menu works? Do you have halal options for one of us? What on the menu works? Can you seat 8 people together at 19:00, and do you take a reservation for that? Are you open on Friday, December 25 (Christmas Day) around 19:00, and is the kitchen serving then?"
+  }
+ ],
+ "declined_reason": null,
+ "widened_area": true,
+ "message": "Straight answer: I couldn't confirm a place near Bayview that serves gluten-free and halal for 8 on Fri Dec 25 at 7:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Gumbo Social (Bayview): in Bayview.\nBackup: Old Jerusalem (Bernal Heights): nearby in Bernal Heights.\nBackup: The Front Porch (Bernal Heights): nearby in Bernal Heights.\nI looked beyond Bayview because my data is thin there.\nFor Gumbo Social I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-822-1517 before you go.\nFor Old Jerusalem I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-642-5958 before you go.\nFor The Front Porch I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-695-7800 before you go.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Gumbo Social: diet:gluten_free: unknown (no gluten-free information)",
+  "Gumbo Social: diet:halal: unknown (no halal information)",
+  "Gumbo Social: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "Old Jerusalem: diet:gluten_free: unknown (no gluten-free information)",
+  "Old Jerusalem: diet:halal: unknown (no halal information)",
+  "Old Jerusalem: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "The Front Porch: diet:gluten_free: unknown (no gluten-free information)",
+  "The Front Porch: diet:halal: unknown (no halal information)",
+  "The Front Porch: hours: unknown (no hours listed)",
+  "Zante Pizza & Indian Cuisine: diet:gluten_free: unknown (no gluten-free information)",
+  "Zante Pizza & Indian Cuisine: diet:halal: unknown (no halal information)",
+  "Zante Pizza & Indian Cuisine: hours: unknown (regular hours say open, but Christmas Day hours are not listed)",
+  "no place in my data near Bayview is confirmed for gluten_free, halal"
+ ],
+ "trace": [
+  {
+   "id": "4675201a",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Bayview",
+    "party_size": 8,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 3.0
+  },
+  {
+   "id": "feb22205",
+   "parent": "4675201a",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Bayview",
+    "party_size": 8,
+    "cuisines": [],
+    "dietary": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-25",
+    "time": "19:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "allergies": [],
+    "party_size": 8,
+    "when_is_holiday": "Christmas Day",
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Bayview"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "cf195e11",
+   "parent": "4675201a",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Bayview"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 1,
+    "excluded": [],
+    "top": [
+     [
+      "Gumbo Social",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "d8ea21ea",
+   "parent": "4675201a",
+   "name": "widen_area",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 0.5,
+   "reason": "only 1 candidates in ['Bayview']"
+  },
+  {
+   "id": "3c44a20c",
+   "parent": "4675201a",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.6,
+   "input": {
+    "area": [
+     "Bayview",
+     "Bernal Heights",
+     "Dogpatch"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 4,
+    "excluded": [],
+    "top": [
+     [
+      "Gumbo Social",
+      2.0
+     ],
+     [
+      "Old Jerusalem",
+      1.0
+     ],
+     [
+      "The Front Porch",
+      1.0
+     ],
+     [
+      "Zante Pizza & Indian Cuisine",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "324a4d72",
+   "parent": "4675201a",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 0.8,
+   "input": {
+    "candidates": [
+     "Gumbo Social",
+     "Old Jerusalem",
+     "The Front Porch",
+     "Zante Pizza & Indian Cuisine"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Gumbo Social": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "Old Jerusalem": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ],
+     "The Front Porch": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (no hours listed)"
+     ],
+     "Zante Pizza & Indian Cuisine": [
+      "diet:gluten_free: unknown (no gluten-free information)",
+      "diet:halal: unknown (no halal information)",
+      "hours: unknown (regular hours say open, but Christmas Day hours are not listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "1f25a37a",
+   "parent": "4675201a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 0.8,
+   "input": {
+    "restaurant": "Gumbo Social",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "bc9d0dd0",
+   "parent": "1f25a37a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 0.9,
+   "input": {
+    "query": "\"Gumbo Social\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "b5097616",
+   "parent": "1f25a37a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 0.9,
+   "input": {
+    "url": "https://gumbosocial.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "3b71d5a8",
+   "parent": "4675201a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.0,
+   "input": {
+    "restaurant": "Old Jerusalem",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "7c5097ce",
+   "parent": "3b71d5a8",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.0,
+   "input": {
+    "query": "\"Old Jerusalem\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "84d4f8e9",
+   "parent": "3b71d5a8",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.0,
+   "input": {
+    "url": "http://oldjerusalem.mobile-webview1.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5e2d616d",
+   "parent": "4675201a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.1,
+   "input": {
+    "restaurant": "The Front Porch",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1f4a6381",
+   "parent": "5e2d616d",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "query": "\"The Front Porch\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c1c05671",
+   "parent": "5e2d616d",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "url": "https://www.thefrontporchsf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5e297ace",
+   "parent": "4675201a",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.1,
+   "input": {
+    "restaurant": "Zante Pizza & Indian Cuisine",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1c72ba99",
+   "parent": "5e297ace",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "query": "\"Zante Pizza & Indian Cuisine\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0e7a8344",
+   "parent": "5e297ace",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "url": "https://www.zantespizza.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "bdaf79e8",
+   "parent": "4675201a",
+   "name": "web_discovery",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "query": "gluten-free halal restaurant Bayview San Francisco"
+   },
+   "status": "ok",
+   "output": {
+    "added": [],
+    "rejected": []
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "96452d1b",
+   "parent": "bdaf79e8",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "query": "gluten-free halal restaurant Bayview San Francisco"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "cb6a8a8f",
+   "parent": "4675201a",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 1.4,
+   "input": {
+    "area": [
+     "Bernal Heights",
+     "Dogpatch"
+    ],
+    "diets": [
+     "gluten_free",
+     "halal"
+    ],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 3,
+    "excluded": [],
+    "top": [
+     [
+      "Old Jerusalem",
+      2.0
+     ],
+     [
+      "The Front Porch",
+      2.0
+     ],
+     [
+      "Zante Pizza & Indian Cuisine",
+      2.0
+     ]
+    ]
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1c6fb1f5",
+   "parent": "4675201a",
+   "name": "look_further_for_diets",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 1.6,
+   "found": []
+  },
+  {
+   "id": "ab25478b",
+   "parent": "4675201a",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.6,
+   "input": {
+    "ranked": [
+     "Gumbo Social",
+     "Old Jerusalem",
+     "The Front Porch",
+     "Zante Pizza & Indian Cuisine"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [
+     "Gumbo Social",
+     "Old Jerusalem",
+     "The Front Porch"
+    ],
+    "declined": null
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "52d3d171",
+   "parent": "4675201a",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.6,
+   "input": {
+    "group": {
+     "size": 8,
+     "neighborhood": "Bayview",
+     "date": "2026-12-25",
+     "time": "19:00",
+     "holiday": "Christmas Day",
+     "diets": [
+      "gluten_free",
+      "halal"
+     ],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [
+     {
+      "name": "Gumbo Social",
+      "neighborhood": "Bayview",
+      "cuisines": [],
+      "phone": "+1 415-822-1517",
+      "website": "https://gumbosocial.com",
+      "why": [
+       "in Bayview"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "group_size": {
+        "status": "unknown",
+        "detail": "table for 8 not confirmable from listings; needs a call or booking"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options",
+       "a table for the group",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Old Jerusalem",
+      "neighborhood": "Bernal Heights",
+      "cuisines": [
+       "middle_eastern"
+      ],
+      "phone": "+1 415-642-5958",
+      "website": "http://oldjerusalem.mobile-webview1.com/",
+      "why": [
+       "nearby in Bernal Heights"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "group_size": {
+        "status": "unknown",
+        "detail": "table for 8 not confirmable from listings; needs a call or booking"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options",
+       "a table for the group",
+       "hours that day"
+      ]
+     },
+     {
+      "name": "The Front Porch",
+      "neighborhood": "Bernal Heights",
+      "cuisines": [],
+      "phone": "+1 415-695-7800",
+      "website": "https://www.thefrontporchsf.com/",
+      "why": [
+       "nearby in Bernal Heights"
+      ],
+      "checks": {
+       "diet:gluten_free": {
+        "status": "unknown",
+        "detail": "no gluten-free information; web check found nothing"
+       },
+       "diet:halal": {
+        "status": "unknown",
+        "detail": "no halal information; web check found nothing"
+       },
+       "group_size": {
+        "status": "unknown",
+        "detail": "table for 8 not confirmable from listings; needs a call or booking"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "gluten-free options",
+       "halal options",
+       "a table for the group",
+       "hours that day"
+      ]
+     }
+    ],
+    "nothing_fits": null,
+    "widened_area": true,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "Straight answer: I couldn't confirm a place near Bayview that serves gluten-free and halal for 8 on Fri Dec 25 at 7:00 PM (Christmas Day). These are the closest options worth a call.\nStart with Gumbo Social (Bayview): in Bayview.\nBackup: Old Jerusalem (Bernal Heights): nearby in Bernal Heights.\nBackup: The Front Porch (Bernal Heights): nearby in Bernal Heights.\nI looked beyond Bayview because my data is thin there.\nFor Gumbo Social I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-822-1517 before you go.\nFor Old Jerusalem I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-642-5958 before you go.\nFor The Front Porch I couldn't confirm gluten-free options, halal options, a table for the group, hours that day. Call +1 415-695-7800 before you go."
+   },
+   "latency_ms": 1.4
+  },
+  {
+   "id": "030216e0",
+   "parent": "52d3d171",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.7,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 8,\n  \"neighborhood\": \"Bayview\",\n  \"date\": \"2026-12-25\",\n  \"time\": \"19:00\",\n  \"holiday\": \"Christmas Day\",\n  \"diets\": [\n   \"gluten_free\",\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Gumbo Social\",\n   \"neighborhood\": \"Bayview\",\n   \"cuisines\": [],\n   \"phone\": \"+1 415-822-1517\",\n   \"website\": \"https://gumbosocial.com\",\n   \"why\": [\n    \"in Bayview\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information; web check found nothing\"\n    },\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"group_size\": {\n     \"status\": \"unknown\",\n     \"detail\": \"table for 8 not confirmable from listings; needs a call or booking\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but Christmas Day hours are not listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"gluten-free options\",\n    \"halal options\",\n    \"a table for the group\",\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Old Jerusalem\",\n   \"neighborhood\": \"Bernal Heights\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-642-5958\",\n   \"website\": \"http://oldjerusalem.mobile-webview1.com/\",\n   \"why\": [\n    \"nearby in Bernal Heights\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unk"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "c4a1d570668b",
+  "latency_ms": 3,
+  "web_mode": "replay",
+  "web_calls": 9,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

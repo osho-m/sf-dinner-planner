@@ -1,0 +1,51 @@
+name: eval-llm
+# On demand: run all eval cases with the model tiers on, plus the judge.
+# Needs a repo secret GEMINI_API_KEY and/or ANTHROPIC_API_KEY (Settings > Secrets > Actions).
+on:
+  workflow_dispatch:
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MAX_LLM_CALLS: "20"
+      # free Gemini tier: space calls out and wait out 429s (the web app does neither)
+      GEMINI_MIN_INTERVAL_S: "7"
+      GEMINI_RETRY_WAIT_S: "60"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: evals with models and judge
+        run: python -m evals.run --judge --out llm-ci
+      - name: gate against the offline baseline
+        continue-on-error: true
+        run: python -m evals.gate evals/results/llm-ci
+      - name: report (summary and log)
+        run: |
+          cat evals/results/llm-ci/report.md >> "$GITHUB_STEP_SUMMARY"
+          cat evals/results/llm-ci/report.md
+          python - <<'PY'
+          import json, collections
+          rows = json.load(open("evals/results/llm-ci/results.json"))["rows"]
+          print("writer sources:", dict(collections.Counter(r["message_source"] for r in rows)))
+          print("models used:", dict(collections.Counter(m for r in rows for m in r["meta"].get("models_used", []))))
+          print("fallbacks:", dict(collections.Counter(str(f)[:80] for r in rows for f in r["meta"].get("fallbacks", []))))
+          import glob
+          errs = collections.Counter()
+          for f in glob.glob("evals/results/llm-ci/traces/*.json"):
+              for sp in json.load(open(f))["trace"]:
+                  if sp.get("kind") == "model" and sp.get("status") in ("error", "skipped"):
+                      errs[(sp["name"], sp.get("model"), (sp.get("error") or str(sp.get("output")))[:160])] += 1
+          for k, n in errs.most_common(15):
+              print("MODEL ERROR", n, k)
+          for r in rows:
+              print("JUDGE", r["id"], r.get("judge"))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llm-eval-results
+          path: evals/results/llm-ci

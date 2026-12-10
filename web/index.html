@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SF Dinner Planner</title>
+<meta name="description" content="Plan a group dinner in San Francisco. Every claim is labeled with where it came from, and anything unconfirmed comes with a number to call.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* Design system: "Accessible & Ethical" (ui-ux-pro-max). High-contrast navy + blue,
+     Atkinson Hyperlegible, visible focus, 44px targets, status never shown by color alone. */
+  :root {
+    --primary:#0F172A; --secondary:#334155; --accent:#0369A1; --accent-hover:#075985; --on-accent:#fff;
+    --bg:#F8FAFC; --fg:#020617; --card:#fff; --muted:#E8ECF1; --muted-fg:#475569; --border:#E2E8F0; --ring:#0F172A;
+    --ok:#166534; --ok-bg:#DCFCE7; --warn:#9A3412; --warn-bg:#FFEDD5; --bad:#B91C1C; --bad-bg:#FEE2E2;
+    --radius:12px; --shadow:0 1px 2px rgb(15 23 42 / .06), 0 1px 3px rgb(15 23 42 / .08);
+    --font:"Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; font:16px/1.55 var(--font); color:var(--fg); background:var(--bg); }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:var(--accent-hover); }
+  :focus-visible { outline:3px solid var(--ring); outline-offset:2px; border-radius:6px; }
+  .skip { position:absolute; left:-999px; top:8px; background:var(--primary); color:#fff; padding:8px 12px; border-radius:8px; z-index:10; }
+  .skip:focus { left:8px; }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  svg.i { width:18px; height:18px; flex:none; vertical-align:-3px; }
+
+  header { background:var(--primary); color:#fff; }
+  .hwrap { max-width:1440px; margin:0 auto; padding:20px 24px; display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:22px; letter-spacing:-.01em; }
+  header p { margin:2px 0 0; color:#CBD5E1; font-size:15px; max-width:70ch; }
+  .kbstat { display:flex; gap:8px; flex-wrap:wrap; }
+  .kbstat span { font-size:13px; color:#E2E8F0; border:1px solid #334155; border-radius:999px; padding:4px 10px; }
+
+  main { max-width:1440px; margin:0 auto; padding:20px 24px 48px; display:grid; grid-template-columns:360px minmax(0,1fr); gap:20px; align-items:start; }
+  @media (max-width:960px) { main { grid-template-columns:1fr; } }
+  .panel { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:20px; }
+  .panel + .panel { margin-top:20px; }
+  h2 { font-size:18px; margin:0 0 4px; }
+  .sub { color:var(--muted-fg); font-size:14px; margin:0 0 12px; }
+
+  /* form */
+  form { position:sticky; top:16px; }
+  @media (max-width:960px) { form { position:static; } }
+  fieldset { border:0; padding:0; margin:0 0 16px; }
+  legend, .lbl { display:block; font-weight:700; font-size:15px; margin:0 0 6px; }
+  .hint { font-size:13px; color:var(--muted-fg); font-weight:400; }
+  select, input[type=number], input[type=date], input[type=time], textarea {
+    width:100%; min-height:44px; padding:10px 12px; border:1.5px solid #CBD5E1; border-radius:10px; font:inherit; color:var(--fg); background:#fff; }
+  select:hover, input:hover, textarea:hover { border-color:#94A3B8; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .cov { font-size:13px; margin-top:6px; display:flex; gap:6px; align-items:center; color:var(--muted-fg); }
+  .cov.thin { color:var(--warn); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { position:relative; display:inline-flex; align-items:center; min-height:40px; padding:6px 14px; border:1.5px solid #CBD5E1; border-radius:999px;
+          cursor:pointer; font-size:14px; background:#fff; transition:background-color .15s, border-color .15s, color .15s; user-select:none; }
+  .chip input { position:absolute; opacity:0; inset:0; margin:0; cursor:pointer; }
+  .chip:hover { border-color:var(--accent); }
+  .chip:has(input:checked) { background:var(--accent); border-color:var(--accent); color:var(--on-accent); }
+  .chip:has(input:focus-visible) { outline:3px solid var(--ring); outline-offset:2px; }
+  .chip svg { width:14px; height:14px; margin-right:4px; display:none; }
+  .chip:has(input:checked) svg { display:inline; }
+  details.more > summary, details.demo > summary { cursor:pointer; font-weight:700; min-height:44px; display:flex; align-items:center; gap:6px; }
+  details.demo { border-top:1px solid var(--border); margin-top:4px; padding-top:4px; font-size:14px; }
+  details.demo p { margin:0 0 8px; color:var(--muted-fg); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:12px 18px; border-radius:10px; border:0;
+         font:700 16px var(--font); cursor:pointer; transition:background-color .15s, box-shadow .15s; }
+  .btn-primary { width:100%; background:var(--accent); color:var(--on-accent); }
+  .btn-primary:hover { background:var(--accent-hover); }
+  .btn-primary:disabled { background:#64748B; cursor:progress; }
+  .btn-ghost { background:transparent; color:var(--accent); border:1.5px solid var(--border); min-height:40px; padding:8px 12px; font-size:14px; }
+  .btn-ghost:hover { border-color:var(--accent); }
+  .example { width:100%; margin-bottom:16px; justify-content:flex-start; text-align:left; }
+
+  /* empty + loading */
+  .empty h2 { font-size:20px; }
+  .how { list-style:none; padding:0; margin:16px 0 0; display:grid; gap:12px; }
+  .how li { display:flex; gap:12px; align-items:flex-start; }
+  .how .n { flex:none; width:28px; height:28px; border-radius:50%; background:var(--muted); color:var(--primary); font-weight:700; display:grid; place-items:center; font-size:14px; }
+  .loading { display:flex; gap:14px; align-items:center; }
+  .spin { width:22px; height:22px; border:3px solid var(--muted); border-top-color:var(--accent); border-radius:50%; animation:spin .9s linear infinite; flex:none; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .steps { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+  .steps span { font-size:13px; padding:4px 10px; border-radius:999px; background:var(--muted); color:var(--muted-fg); }
+  .steps span.on { background:var(--accent); color:#fff; }
+  .steps span.done { background:var(--ok-bg); color:var(--ok); }
+
+  /* answer */
+  .answer { font-size:17px; white-space:pre-wrap; border-left:4px solid var(--accent); padding:4px 0 4px 16px; margin:8px 0 0; }
+  .byline { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .tag { display:inline-flex; align-items:center; gap:6px; font-size:13px; padding:4px 10px; border-radius:999px; background:var(--muted); color:var(--secondary); }
+  .tag.warn { background:var(--warn-bg); color:var(--warn); }
+  .legend { display:flex; flex-wrap:wrap; gap:12px; font-size:13px; color:var(--muted-fg); margin:20px 0 4px; }
+
+  .pick { border:1px solid var(--border); border-radius:var(--radius); padding:18px; margin-top:14px; background:#fff; }
+  .pick.first { border:2px solid var(--accent); }
+  .pick .top { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; flex-wrap:wrap; }
+  .rank { font-size:13px; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:.04em; }
+  .pick h3 { margin:2px 0 2px; font-size:20px; }
+  .pick .where { color:var(--muted-fg); font-size:15px; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; }
+  .actions a { text-decoration:none; }
+  .score { display:flex; gap:6px; margin:12px 0 0; flex-wrap:wrap; }
+  .checks { list-style:none; padding:0; margin:12px 0 0; display:grid; gap:8px; }
+  .checks li { display:grid; grid-template-columns:auto 1fr; gap:10px; align-items:start; font-size:15px; }
+  .st { display:inline-flex; align-items:center; gap:5px; font-size:12px; font-weight:700; padding:3px 9px; border-radius:6px; white-space:nowrap; min-width:150px; }
+  .st.ok { background:var(--ok-bg); color:var(--ok); }
+  .st.warn { background:var(--warn-bg); color:var(--warn); }
+  .st.bad { background:var(--bad-bg); color:var(--bad); }
+  .st svg { width:14px; height:14px; }
+  .fld { font-weight:700; }
+  .quote { display:block; color:var(--muted-fg); font-style:italic; font-size:14px; margin-top:2px; }
+  .call { margin-top:14px; background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:12px 14px; font-size:15px; }
+  .call .lbl { font-size:14px; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .why { margin-top:16px; font-size:14px; color:var(--muted-fg); }
+  .why summary { cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:700; color:var(--secondary); }
+  .err { border-left:4px solid var(--bad); background:var(--bad-bg); padding:12px 16px; border-radius:8px; }
+
+  /* trace */
+  .tracehead { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(130px,1fr)); gap:10px; margin:12px 0; }
+  .stat { background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:10px 12px; }
+  .stat b { display:block; font-size:18px; font-variant-numeric:tabular-nums; }
+  .stat span { font-size:13px; color:var(--muted-fg); }
+  .flow { display:grid; gap:6px; margin:8px 0 16px; }
+  .bar { display:grid; grid-template-columns:150px 1fr 70px; gap:10px; align-items:center; font-size:14px; }
+  .bar .track { background:var(--muted); border-radius:4px; height:10px; position:relative; overflow:hidden; }
+  .bar .fill { position:absolute; top:0; bottom:0; background:var(--accent); border-radius:4px; }
+  .bar.k-tool .fill { background:#0E7490; } .bar.k-model .fill { background:#6D28D9; } .bar.k-step .fill { background:#64748B; }
+  .bar.s-error .fill { background:var(--bad); }
+  .bar .ms { text-align:right; font-variant-numeric:tabular-nums; color:var(--muted-fg); font-size:13px; }
+  .tree { font:13px/1.45 var(--mono); max-height:70vh; overflow:auto; border:1px solid var(--border); border-radius:10px; padding:8px; }
+  .span { border-left:2px solid var(--border); padding:2px 0 2px 10px; margin:2px 0; }
+  .span > summary { cursor:pointer; padding:3px 0; }
+  .span .k { font-weight:700; }
+  .kind-agent > summary .k { color:var(--accent); } .kind-tool > summary .k { color:#0E7490; } .kind-model > summary .k { color:#6D28D9; }
+  .st-error > summary { color:var(--bad); } .st-skipped > summary { color:#64748B; }
+  .b { font-size:11px; padding:0 6px; border:1px solid var(--border); border-radius:4px; margin-left:4px; color:var(--muted-fg); background:#fff; }
+  pre { white-space:pre-wrap; word-break:break-word; background:var(--bg); padding:8px; border-radius:6px; margin:4px 0; }
+
+  @media (max-width:560px) {
+    main { padding:12px 12px 40px; } .panel { padding:16px; }
+    .checks li { grid-template-columns:1fr; gap:4px; } .st { min-width:0; justify-self:start; }
+    .bar { grid-template-columns:96px 1fr 52px; font-size:13px; } .legend { display:none; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-q" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></g></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></g></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+</svg>
+
+<header>
+  <div class="hwrap">
+    <div>
+      <h1>SF Dinner Planner</h1>
+      <p>Group dinners in San Francisco. It checks its own restaurant list first, goes to the live web only for the gaps, and tells you exactly what it could not confirm.</p>
+    </div>
+    <div class="kbstat" id="kbstat" aria-label="Knowledge base"></div>
+  </div>
+</header>
+
+<main>
+  <div>
+    <form id="f" class="panel" aria-labelledby="formh">
+      <h2 id="formh">Your group</h2>
+      <p class="sub">Answer a few questions. Only neighborhood, size, date and time are required.</p>
+      <button type="button" class="btn btn-ghost example" id="example">
+        <svg class="i"><use href="#i-pin"/></svg>Try a hard one: 8 people, halal + gluten-free, Bayview, Christmas night
+      </button>
+
+      <fieldset>
+        <label class="lbl" for="hood">Neighborhood</label>
+        <select id="hood" name="neighborhood"></select>
+        <div class="cov" id="cov" aria-live="polite"></div>
+      </fieldset>
+      <div class="row">
+        <fieldset><label class="lbl" for="size">People</label><input id="size" type="number" name="party_size" min="1" max="40" value="4" inputmode="numeric"></fieldset>
+        <fieldset><label class="lbl" for="budget">Budget</label>
+          <select id="budget" name="budget"><option value="any">Any</option><option>$</option><option>$$</option><option>$$$</option><option>$$$$</option></select></fieldset>
+      </div>
+      <div class="row">
+        <fieldset><label class="lbl" for="date">Date</label><input id="date" type="date" name="date" required></fieldset>
+        <fieldset><label class="lbl" for="time">Time</label><input id="time" type="time" name="time" value="19:00" required></fieldset>
+      </div>
+      <fieldset><legend>Dietary needs <span class="hint">(anyone in the group)</span></legend><div class="chips" id="diets"></div></fieldset>
+      <fieldset><legend>Allergies</legend><div class="chips" id="alg"></div></fieldset>
+      <details class="more">
+        <summary>More preferences <span class="hint">(cuisine, style, notes)</span></summary>
+        <fieldset><legend>Cuisine</legend><div class="chips" id="cuis"></div></fieldset>
+        <fieldset><legend>Style</legend><div class="chips" id="styles"></div></fieldset>
+        <fieldset><label class="lbl" for="notes">Anything else?</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="e.g. my sister is celiac"></textarea></fieldset>
+      </details>
+      <details class="demo">
+        <summary>Failure demo <span class="hint">(for reviewers)</span></summary>
+        <p>Break a part on purpose and watch the trace route around it.</p>
+        <div class="chips" id="faults"></div>
+      </details>
+      <button id="go" class="btn btn-primary" type="submit" style="margin-top:16px">Plan dinner</button>
+    </form>
+  </div>
+
+  <div id="results" tabindex="-1">
+    <section class="panel" id="out" aria-live="polite" aria-busy="false"></section>
+    <section class="panel" id="tracepanel" hidden aria-labelledby="traceh">
+      <div class="tracehead">
+        <div><h2 id="traceh">How it got there</h2><p class="sub" style="margin:0">Every agent, tool call and model call in this run, with timings.</p></div>
+        <span class="b" id="traceid"></span>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="flow" id="flow" aria-label="Time per step"></div>
+      <details><summary class="btn btn-ghost" style="display:inline-flex">Full trace (inputs and outputs)</summary>
+        <div class="tree" id="tree" style="margin-top:10px"></div></details>
+    </section>
+  </div>
+</main>
+
+<script>
+const CUISINES = ["american","burmese","chinese","french","german","greek","indian","italian","japanese","korean","mexican","middle eastern","pizza","seafood","southeast asian","steak_house","thai","vietnamese"];
+const STATUS = {
+  confirmed_kb:  {cls:"ok",   icon:"i-check", label:"Confirmed · listing"},
+  confirmed_web: {cls:"ok",   icon:"i-check", label:"Confirmed · website"},
+  stale_kb:      {cls:"warn", icon:"i-clock", label:"Listed · may be old"},
+  unknown:       {cls:"warn", icon:"i-q",     label:"Not confirmed"},
+  contradicted:  {cls:"bad",  icon:"i-x",     label:"Conflict"},
+};
+const FIELD = f => f.startsWith("diet:") ? f.slice(5).replace(/_/g,"-") : f.startsWith("allergy:") ? f.slice(8)+" allergy" : f === "group_size" ? "table for the group" : f.replace(/_/g," ");
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const icon = (id, cls="i") => `<svg class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`;
+const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : null;
+const tel = p => String(p||"").replace(/[^\d+]/g,"");
+function chips(el, name, vals){ el.innerHTML = vals.map(v => `<label class="chip"><input type="checkbox" name="${name}" value="${esc(v)}">${icon("i-check")}${esc(v.replace(/_/g," "))}</label>`).join(""); }
+
+let coverage = {};
+fetch("/api/options").then(r=>r.json()).then(o=>{
+  coverage = o.coverage;
+  $("#hood").innerHTML = o.neighborhoods.map(n=>`<option ${n==="Mission"?"selected":""}>${esc(n)}</option>`).join("");
+  chips($("#diets"),"dietary",o.diets); chips($("#alg"),"allergies",o.allergies); chips($("#styles"),"style",o.styles); chips($("#cuis"),"cuisines",CUISINES);
+  const w = (o.routes||{}).write||[], x = (o.routes||{}).extract||[];
+  const faults = [...w.map(m => [`write:${m}=timeout`, `Writer ${m} times out`]), ...(x[0]?[[`extract:${x[0]}=bad_json`, `Extractor returns bad JSON`]]:[]), ["web=down","Web is down"]];
+  $("#faults").innerHTML = faults.map(([v,l]) => `<label class="chip"><input type="checkbox" value="${esc(v)}">${icon("i-check")}${esc(l)}</label>`).join("");
+  $("#kbstat").innerHTML = `<span>${o.kb_size} restaurants in list</span><span>OpenStreetMap</span><span>website + phone on every row</span>`;
+  showCov();
+});
+function showCov(){
+  const n = coverage[$("#hood").value]||0, thin = n<3;
+  $("#cov").className = "cov" + (thin?" thin":"");
+  $("#cov").innerHTML = icon(thin?"i-globe":"i-db") + `${n} place${n===1?"":"s"} in my list here` + (thin?". Thin, so I will look nearby and on the web.":"");
+}
+$("#hood").addEventListener("change", showCov);
+const d = new Date(); d.setDate(d.getDate()+3); $("#date").value = d.toISOString().slice(0,10);
+
+$("#example").addEventListener("click", () => {
+  $("#hood").value = "Bayview"; showCov(); $("#size").value = 8; $("#time").value = "19:00";
+  const y = new Date().getMonth()===11 && new Date().getDate()>25 ? new Date().getFullYear()+1 : new Date().getFullYear();
+  $("#date").value = `${y}-12-25`;
+  document.querySelectorAll("#f input[type=checkbox]").forEach(c => c.checked = (c.name==="dietary" && ["halal","gluten_free"].includes(c.value)));
+  $("#go").focus();
+});
+
+empty();
+function empty(){
+  $("#out").innerHTML = `<div class="empty"><h2>Where should the group eat?</h2>
+    <p class="sub">Fill in the form, or try the hard example. Here is what happens when you press Plan:</p>
+    <ol class="how">
+      <li><span class="n">1</span><div><b>Check the list first.</b> ${icon("i-db")} A curated set of SF restaurants, each with a website, phone, hours and diet tags, and a date for when it was last checked.</div></li>
+      <li><span class="n">2</span><div><b>Go to the web only for gaps.</b> ${icon("i-globe")} Missing diet info, holiday hours, or too few places nearby. The reason for every web call is shown.</div></li>
+      <li><span class="n">3</span><div><b>Say what it could not confirm.</b> ${icon("i-phone")} Every unconfirmed item gets a phone number and a short script for the call.</div></li>
+    </ol></div>`;
+}
+
+const STEPS = ["Reading your answers","Searching the list","Checking hours and diets","Looking things up on the web","Writing the answer"];
+let ticker;
+function loading(){
+  $("#out").setAttribute("aria-busy","true");
+  let i = 0;
+  const draw = () => { $("#out").innerHTML = `<div class="loading"><div class="spin" aria-hidden="true"></div><div><b>${STEPS[i]}...</b><div class="sub" style="margin:0">Web checks can take up to a minute. The free server may also need a moment to wake up.</div></div></div>
+    <div class="steps">${STEPS.map((s,k)=>`<span class="${k<i?"done":k===i?"on":""}">${s}</span>`).join("")}</div>`; };
+  draw(); ticker = setInterval(() => { if (i < STEPS.length-1) { i++; draw(); } }, 7000);
+}
+
+$("#f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const body = { neighborhood: fd.get("neighborhood"), party_size: +fd.get("party_size"), budget: fd.get("budget"),
+    date: fd.get("date"), time: fd.get("time"), notes: fd.get("notes")||"",
+    cuisines: fd.getAll("cuisines"), dietary: fd.getAll("dietary"), allergies: fd.getAll("allergies"), style: fd.getAll("style"), faults: {} };
+  document.querySelectorAll("#faults input:checked").forEach(c => { const [k,v] = c.value.split("="); body.faults[k]=v; });
+  $("#go").disabled = true; $("#go").textContent = "Planning..."; $("#tracepanel").hidden = true; loading();
+  if (matchMedia("(max-width:960px)").matches) $("#results").focus();
+  try {
+    const r = await fetch("/api/plan", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
+    const j = await r.json().catch(() => ({detail:`HTTP ${r.status}`}));
+    if (!r.ok) { fail(Array.isArray(j.detail) ? j.detail.map(x => `${(x.loc||[]).slice(-1)[0]}: ${x.msg}`).join("; ") : j.detail); return; }
+    render(j);
+  } catch(err) { fail("Could not reach the server. " + err.message); }
+  finally { clearInterval(ticker); $("#out").setAttribute("aria-busy","false"); $("#go").disabled = false; $("#go").textContent = "Plan dinner"; }
+});
+function fail(msg){ $("#out").innerHTML = `<div class="err" role="alert"><b>That did not work.</b> ${esc(msg)}</div>`; }
+
+function latest(ev){ const m = {}; ev.forEach(e => m[e.field]=e); return Object.values(m); }
+function stTag(e){ const s = STATUS[e.status] || STATUS.unknown; return `<span class="st ${s.cls}">${icon(s.icon)}${s.label}</span>`; }
+
+function render(j){
+  let h = "";
+  if (!j.picks.length) {
+    h += `<h2>No safe pick</h2><div class="answer">${esc(j.message)}</div>`;
+  } else {
+    h += `<h2>Recommendation</h2><div class="answer">${esc(j.message)}</div>`;
+  }
+  h += `<div class="byline"><span class="tag">Written by ${esc(j.message_source)}</span>
+        <span class="tag">${icon(j.web_used?"i-globe":"i-db")}${j.web_used?"Used the live web":"Answered from the list"}</span>
+        ${j.widened_area?`<span class="tag warn">${icon("i-pin")}Looked beyond ${esc(j.constraints?.area?.[0]||"the area")}</span>`:""}</div>`;
+  if (j.picks.length) h += `<div class="legend" aria-label="Status legend">${Object.values(STATUS).map(s=>`<span class="st ${s.cls}" style="min-width:0">${icon(s.icon)}${s.label}</span>`).join("")}</div>`;
+  j.picks.forEach((p,i) => {
+    const c = p.candidate, ev = latest(c.evidence), url = safeUrl(c.website);
+    const okN = ev.filter(e => STATUS[e.status]?.cls === "ok").length;
+    h += `<article class="pick ${i===0?"first":""}" aria-labelledby="p${i}">
+      <div class="top"><div>
+        <div class="rank">${i===0?"First choice":"Backup "+i}${c.source==="web"?" · found on the web":""}</div>
+        <h3 id="p${i}">${esc(c.name)}</h3>
+        <div class="where">${esc(c.neighborhood)}${c.address?" · "+esc(c.address):""} · ${esc(c.cuisines.map(x=>x.replace(/_/g," ")).join(", ")||"cuisine not listed")}</div>
+      </div>
+      <div class="actions">
+        ${c.phone?`<a class="btn btn-ghost" href="tel:${esc(tel(c.phone))}">${icon("i-phone")}${esc(c.phone)}</a>`:""}
+        ${url?`<a class="btn btn-ghost" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon("i-link")}Website</a>`:""}
+      </div></div>
+      <div class="score"><span class="tag">${okN} of ${ev.length} checks confirmed</span></div>
+      <ul class="checks">${ev.map(e=>`<li>${stTag(e)}<div><span class="fld">${esc(FIELD(e.field))}</span>: ${esc(e.detail)}${e.quote?`<span class="quote">"${esc(e.quote)}"</span>`:""}${safeUrl(e.source)?` <a href="${esc(e.source)}" target="_blank" rel="noopener noreferrer">source</a>`:""}</div></li>`).join("")}</ul>
+      ${p.call_script?`<div class="call"><div class="lbl"><span>${icon("i-phone")} What to ask when you call</span><button type="button" class="btn btn-ghost copy" data-t="${esc(p.call_script)}">${icon("i-copy")}Copy</button></div>${esc(p.call_script)}</div>`:""}
+    </article>`;
+  });
+  if (j.web_reasons.length) h += `<details class="why"><summary>Why it went to the web (${j.web_reasons.length})</summary><ul>${j.web_reasons.map(r=>`<li>${esc(r)}</li>`).join("")}</ul></details>`;
+  $("#out").innerHTML = h;
+  document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(b.dataset.t); b.lastChild.textContent = "Copied"; } catch { b.lastChild.textContent = "Copy failed"; }
+  }));
+  trace(j);
+}
+
+function trace(j){
+  const m = j.meta, spans = j.trace;
+  $("#tracepanel").hidden = false;
+  $("#traceid").textContent = "trace " + m.trace_id;
+  const models = m.models_used.length ? m.models_used.join(", ") : "none (deterministic)";
+  $("#stats").innerHTML = [
+    [(m.latency_ms/1000).toFixed(1)+" s","total time"],
+    [esc(models),"models used"],
+    [m.web_calls+" ("+esc(m.web_mode)+")","web calls"],
+    ["$"+m.cost_usd,"model cost"],
+    [m.fallbacks.length,"model fallbacks"],
+  ].map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+  // top-level steps under the pipeline span, as a timing chart
+  const root = spans.find(s => !s.parent), total = root?.latency_ms || m.latency_ms || 1;
+  const top = spans.filter(s => s.parent === root?.id);
+  $("#flow").innerHTML = top.map(s => `<div class="bar k-${s.kind} s-${s.status}"><span>${esc(s.name.replace(/_/g," "))}${s.status==="error"?" (failed)":""}</span>
+      <div class="track" role="img" aria-label="${esc(s.name)} ${s.latency_ms} ms"><div class="fill" style="left:${(100*(s.start_ms||0)/total).toFixed(1)}%;width:${Math.max(.6,100*s.latency_ms/total).toFixed(1)}%"></div></div>
+      <span class="ms">${s.latency_ms>=1000?(s.latency_ms/1000).toFixed(1)+" s":Math.round(s.latency_ms)+" ms"}</span></div>`).join("");
+  const kids = {}; spans.forEach(s => (kids[s.parent||"root"] ||= []).push(s));
+  const node = s => `<details class="span kind-${s.kind} st-${s.status}" ${s.kind==="agent"&&!s.parent?"open":""}><summary><span class="k">${esc(s.name)}</span>
+      <span class="b">${s.kind}</span>${s.model?`<span class="b">${esc(s.model)} · tier ${s.tier}</span>`:""}${s.extractor?`<span class="b">${esc(s.extractor)}</span>`:""}
+      <span class="b">${s.latency_ms} ms</span>${s.status!=="ok"?`<span class="b">${esc(s.status)}</span>`:""}</summary>
+      ${s.error?`<pre>${esc(s.error)}</pre>`:""}${s.input!=null?`<pre>in: ${esc(JSON.stringify(s.input,null,1).slice(0,2500))}</pre>`:""}${s.output!=null?`<pre>out: ${esc(JSON.stringify(s.output,null,1).slice(0,2500))}</pre>`:""}
+      ${(kids[s.id]||[]).map(node).join("")}</details>`;
+  $("#tree").innerHTML = (kids.root||[]).map(node).join("");
+}
+</script>
+</body>
+</html>

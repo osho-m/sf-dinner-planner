@@ -1,0 +1,483 @@
+{
+ "request": {
+  "neighborhood": "Fisherman's Wharf",
+  "party_size": 2,
+  "cuisines": [],
+  "dietary": [],
+  "allergies": [],
+  "budget": "any",
+  "style": [],
+  "date": "2026-12-15",
+  "time": "04:00",
+  "notes": ""
+ },
+ "constraints": {
+  "hard_diets": [],
+  "allergies": [],
+  "party_size": 2,
+  "when_is_holiday": null,
+  "cuisines": [],
+  "style": [],
+  "budget": "any",
+  "area": [
+   "Fisherman's Wharf",
+   "Russian Hill",
+   "North Beach"
+  ],
+  "notes_derived": []
+ },
+ "picks": [],
+ "declined_reason": "Nothing in my data or on the web fits every hard constraint (time and place) for that time.",
+ "widened_area": false,
+ "message": "I don't know a place in or near Fisherman's Wharf that fits everyone for Tue Dec 15 at 4:00 AM. Nothing in my data or on the web fits every hard constraint (time and place) for that time. Try a nearby neighborhood or loosen one preference, and I'll look again.",
+ "message_source": "template",
+ "web_used": true,
+ "web_reasons": [
+  "Acquolina: hours: unknown (no hours listed)",
+  "Fin Thai Eatery: hours: unknown (no hours listed)",
+  "Leopold's: hours: unknown (no hours listed)"
+ ],
+ "trace": [
+  {
+   "id": "2a98ce95",
+   "parent": null,
+   "name": "pipeline",
+   "kind": "agent",
+   "start_ms": 0.0,
+   "input": {
+    "neighborhood": "Fisherman's Wharf",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-15",
+    "time": "04:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "latency_ms": 1.9
+  },
+  {
+   "id": "54e81abb",
+   "parent": "2a98ce95",
+   "name": "planner",
+   "kind": "agent",
+   "start_ms": 0.1,
+   "input": {
+    "neighborhood": "Fisherman's Wharf",
+    "party_size": 2,
+    "cuisines": [],
+    "dietary": [],
+    "allergies": [],
+    "budget": "any",
+    "style": [],
+    "date": "2026-12-15",
+    "time": "04:00",
+    "notes": ""
+   },
+   "status": "ok",
+   "output": {
+    "hard_diets": [],
+    "allergies": [],
+    "party_size": 2,
+    "when_is_holiday": null,
+    "cuisines": [],
+    "style": [],
+    "budget": "any",
+    "area": [
+     "Fisherman's Wharf",
+     "Russian Hill",
+     "North Beach"
+    ],
+    "notes_derived": []
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "3bc5dbfd",
+   "parent": "2a98ce95",
+   "name": "retriever",
+   "kind": "agent",
+   "start_ms": 0.4,
+   "input": {
+    "area": [
+     "Fisherman's Wharf",
+     "Russian Hill",
+     "North Beach"
+    ],
+    "diets": [],
+    "cuisines": []
+   },
+   "status": "ok",
+   "output": {
+    "considered": 18,
+    "excluded": [
+     {
+      "name": "Tommaso's Ristorante Italiano",
+      "why": [
+       "listed hours 'Tu-Sa 17:00-22:30; Su 16:00-21:30' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Belle Cora",
+      "why": [
+       "listed hours 'Mo-Fr 16:00-24:00; Sa-Su 13:00-25:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Barbara Pinseria & Cocktail Bar",
+      "why": [
+       "listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Original Joe's",
+      "why": [
+       "listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Freddie's Sandwiches",
+      "why": [
+       "listed hours 'Mo-Fr 07:30-16:00; Sa 08:30-16:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Fr 17:00-22:00; Sa,Su 10:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Sotto Mare",
+      "why": [
+       "listed hours 'Mo-Th 11:30-21:00; Fr,Sa 11:30-22:00; Su 11:30-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "McCormick & Schmick's",
+      "why": [
+       "listed hours 'Su 11:30-21:00; Mo-Th 15:30-21:00; Fr-Sa 11:30-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Hard Rock Cafe",
+      "why": [
+       "listed hours '11:00-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "IHOP",
+      "why": [
+       "listed hours 'Mo-Th,Su 06:00-22:00; Fr-Sa 06:00-24:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Pier 23 Cafe",
+      "why": [
+       "listed hours 'We-Su 11:30-19:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Abrazo",
+      "why": [
+       "listed hours 'Tu-Sa 17:30-22:00; Su 17:00-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Chubby Noodle",
+      "why": [
+       "listed hours 'Mo-Th 11:30-22:00; Fr-Sa 11:30-24:00; Su 11:30-21:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Dim Sum Bistro",
+      "why": [
+       "listed hours 'Mo-Su 08:00-16:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     },
+     {
+      "name": "Lemongrass",
+      "why": [
+       "listed hours 'Mo-Th 11:00-22:00; Fr-Su 11:00-22:30; Su 11:00-22:00' say closed Tue Dec 15, 4:00 AM"
+      ]
+     }
+    ],
+    "top": [
+     [
+      "Acquolina",
+      1.0
+     ],
+     [
+      "Fin Thai Eatery",
+      1.0
+     ],
+     [
+      "Leopold's",
+      1.0
+     ]
+    ]
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "e965b118",
+   "parent": "2a98ce95",
+   "name": "checker",
+   "kind": "agent",
+   "start_ms": 1.0,
+   "input": {
+    "candidates": [
+     "Acquolina",
+     "Fin Thai Eatery",
+     "Leopold's"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "web_needed_for": {
+     "Acquolina": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Fin Thai Eatery": [
+      "hours: unknown (no hours listed)"
+     ],
+     "Leopold's": [
+      "hours: unknown (no hours listed)"
+     ]
+    },
+    "kb_enough_for": []
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "eecab729",
+   "parent": "2a98ce95",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.0,
+   "input": {
+    "restaurant": "Acquolina",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2744b3c4",
+   "parent": "eecab729",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.0,
+   "input": {
+    "query": "\"Acquolina\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "04565ed2",
+   "parent": "eecab729",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.1,
+   "input": {
+    "url": "https://www.facebook.com/Acquolina-446017905573613/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "2112c0a2",
+   "parent": "2a98ce95",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.1,
+   "input": {
+    "restaurant": "Fin Thai Eatery",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5a34258b",
+   "parent": "2112c0a2",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "query": "\"Fin Thai Eatery\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4cd25a6c",
+   "parent": "2112c0a2",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "url": "https://finthaisf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f03891df",
+   "parent": "2a98ce95",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 1.2,
+   "input": {
+    "restaurant": "Leopold's",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2187735f",
+   "parent": "f03891df",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 1.2,
+   "input": {
+    "query": "\"Leopold's\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a0f27b22",
+   "parent": "f03891df",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 1.3,
+   "input": {
+    "url": "https://www.leopoldssf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "fa56c1bd",
+   "parent": "2a98ce95",
+   "name": "late_night_filter",
+   "kind": "step",
+   "status": "ok",
+   "latency_ms": 0,
+   "start_ms": 1.3,
+   "dropped": [
+    "Acquolina",
+    "Fin Thai Eatery",
+    "Leopold's"
+   ],
+   "kept": []
+  },
+  {
+   "id": "855a9700",
+   "parent": "2a98ce95",
+   "name": "selector",
+   "kind": "step",
+   "start_ms": 1.3,
+   "input": {
+    "ranked": [
+     "Acquolina",
+     "Fin Thai Eatery",
+     "Leopold's"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "picks": [],
+    "declined": "Nothing in my data or on the web fits every hard constraint (time and place) for that time."
+   },
+   "latency_ms": 0.0
+  },
+  {
+   "id": "f747edf6",
+   "parent": "2a98ce95",
+   "name": "writer",
+   "kind": "agent",
+   "start_ms": 1.3,
+   "input": {
+    "group": {
+     "size": 2,
+     "neighborhood": "Fisherman's Wharf",
+     "date": "2026-12-15",
+     "time": "04:00",
+     "holiday": null,
+     "diets": [],
+     "allergies": [],
+     "budget": "any"
+    },
+    "picks": [],
+    "nothing_fits": "Nothing in my data or on the web fits every hard constraint (time and place) for that time.",
+    "widened_area": false,
+    "budget_note": null
+   },
+   "status": "ok",
+   "fallback_reason": "claude-sonnet-5-5: disabled",
+   "output": {
+    "source": "template",
+    "message": "I don't know a place in or near Fisherman's Wharf that fits everyone for Tue Dec 15 at 4:00 AM. Nothing in my data or on the web fits every hard constraint (time and place) for that time. Try a nearby neighborhood or loosen one preference, and I'll look again."
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "5cf5a1e5",
+   "parent": "f747edf6",
+   "name": "llm.write",
+   "kind": "model",
+   "start_ms": 1.4,
+   "input": {
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Fisherman's Wharf\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"04:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [],\n \"nothing_fits\": \"Nothing in my data or on the web fits every hard constraint (time and place) for that time.\",\n \"widened_area\": false,\n \"budget_note\": null\n}"
+   },
+   "status": "skipped",
+   "model": "claude-sonnet-5-5",
+   "tier": 1,
+   "output": "no ANTHROPIC_API_KEY (or PLANNER_LLM=off): deterministic fallback",
+   "latency_ms": 0.0
+  }
+ ],
+ "meta": {
+  "trace_id": "f831c5c26c1d",
+  "latency_ms": 2,
+  "web_mode": "replay",
+  "web_calls": 6,
+  "models_used": [],
+  "llm_enabled": false,
+  "cost_usd": 0,
+  "fallbacks": [
+   "llm.write"
+  ]
+ }
+}

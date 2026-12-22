@@ -9,6 +9,8 @@ its usage policy (one query, not per-request).
 from __future__ import annotations
 
 import json
+import re
+import time
 from pathlib import Path
 
 import httpx
@@ -45,23 +47,36 @@ MIRRORS = ["https://overpass-api.de/api/interpreter",
            "https://overpass.kumi.systems/api/interpreter",
            "https://overpass.private.coffee/api/interpreter"]
 HEADERS = {"User-Agent": "sf-dinner-planner-kb-refresh/1.0 (weekly, one query)"}
+WAITS = (0, 30, 60, 120, 240)  # seconds before each round; a full Overpass server asks for exponential backoff
+
+
+def ask(url: str) -> dict:
+    """One query to one mirror. An overloaded or broken server can still answer 200: with a 'remark'
+    instead of (or next to) partial data, or with an HTML error page. Both count as failures."""
+    r = httpx.post(url, data={"data": QUERY}, headers=HEADERS, timeout=120)
+    r.raise_for_status()
+    if "json" not in r.headers.get("content-type", ""):
+        raise ValueError(f"not JSON: {' '.join(re.sub('<[^>]*>', ' ', r.text).split())[-160:]}")
+    data = r.json()
+    if data.get("remark") or not data.get("elements"):
+        raise ValueError(data.get("remark") or "no elements in answer")
+    return data
 
 
 def fetch() -> dict:
-    """Try each public Overpass mirror once. Overpass answers 200 with a 'remark' and no
-    'elements' when it is overloaded, so that counts as a failure too."""
-    errors = []
-    for url in MIRRORS:
-        try:
-            r = httpx.post(url, data={"data": QUERY}, headers=HEADERS, timeout=120)
-            r.raise_for_status()
-            data = r.json()
-            if "elements" in data:
-                return data
-            errors.append(f"{url}: {data.get('remark', 'no elements in answer')}")
-        except (httpx.HTTPError, ValueError) as exc:
-            errors.append(f"{url}: {exc}")
-    raise SystemExit("every Overpass mirror failed:\n" + "\n".join(errors))
+    """Try each public Overpass mirror, then wait longer before every new round."""
+    errors: list[str] = []
+    for wait in WAITS:
+        if wait:
+            print(f"every Overpass mirror failed, next round in {wait} s", flush=True)
+            time.sleep(wait)
+        errors = []
+        for url in MIRRORS:
+            try:
+                return ask(url)
+            except (httpx.HTTPError, ValueError) as exc:
+                errors.append(f"{url}: {exc}")
+    raise SystemExit(f"every Overpass mirror failed in {len(WAITS)} rounds, last errors:\n" + "\n".join(errors))
 
 
 def main() -> None:

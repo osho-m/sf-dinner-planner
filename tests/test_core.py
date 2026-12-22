@@ -288,3 +288,36 @@ def test_gemini_429_waits_and_retries_only_when_allowed(monkeypatch):
     monkeypatch.setenv("GEMINI_RETRY_WAIT_S", "0")  # the web app: no waiting, fail with the status in the message
     with pytest.raises(RuntimeError, match="HTTP 429"):
         llm._gemini_post("m", {}, 1)
+
+
+# ---------- weekly refresh ----------------------------------------------------------------------
+def _overpass(monkeypatch, answers):
+    """Serve `answers` in order to every httpx.post call and record the waits between rounds."""
+    import httpx
+
+    from kb import ingest_overpass
+    waits, queue = [], iter(answers)
+
+    def fake_post(url, **kw):
+        status, body = next(queue)
+        extra = {"json": body} if isinstance(body, dict) else {"html": body}
+        return httpx.Response(status, request=httpx.Request("POST", url), **extra)
+    monkeypatch.setattr(httpx, "post", fake_post)
+    monkeypatch.setattr(ingest_overpass.time, "sleep", waits.append)
+    return ingest_overpass, waits
+
+
+def test_overpass_refresh_waits_longer_and_tries_again(monkeypatch):
+    full, broken = (502, "at capacity"), (200, "<p>Error: runtime error: open64</p>")
+    timed_out = (200, {"elements": [{"id": 1}], "remark": "runtime error: Query timed out"})
+    good = (200, {"elements": [{"id": 1}]})
+    mod, waits = _overpass(monkeypatch, [full, broken, broken, full, timed_out, good])
+    assert mod.fetch() == good[1]
+    assert waits == [30]
+
+
+def test_overpass_refresh_gives_up_with_the_last_errors(monkeypatch):
+    mod, waits = _overpass(monkeypatch, [(200, "<p>Error: runtime error: open64</p>")] * 15)
+    with pytest.raises(SystemExit, match="runtime error: open64"):
+        mod.fetch()
+    assert waits == [30, 60, 120, 240]

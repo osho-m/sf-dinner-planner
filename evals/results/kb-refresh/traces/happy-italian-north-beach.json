@@ -42,137 +42,162 @@
  "picks": [
   {
    "candidate": {
-    "id": "n4614039299",
-    "name": "Sodini's",
-    "website": "https://sodinisgreenvalley.com/",
-    "phone": "+1 415-291-0499",
-    "address": "510 Green Street",
+    "id": "n366699257",
+    "name": "Barbara Pinseria & Cocktail Bar",
+    "website": "https://www.sfbarbara.com/",
+    "phone": "+1 415-445-3009",
+    "address": "431 Columbus Avenue",
     "neighborhood": "North Beach",
     "cuisines": [
-     "italian"
+     "italian",
+     "pizza",
+     "pinsa"
     ],
     "source": "kb",
-    "score": 6.5,
+    "score": 5.0,
     "reasons": [
      "in North Beach",
-     "matches cuisine",
-     "open at that time per listed hours"
+     "matches cuisine"
     ],
     "evidence": [
      {
       "field": "hours",
-      "status": "confirmed_kb",
-      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 17:00-00:00; Sa-Su16:00-00:00'",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown)",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-07-30"
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
      }
     ]
    },
    "why": [
     "in North Beach",
-    "matches cuisine",
-    "open at that time per listed hours"
+    "matches cuisine"
    ],
-   "caveats": [],
-   "call_script": null
+   "caveats": [
+    "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Barbara Pinseria & Cocktail Bar at +1 415-445-3009: Are you open on Tuesday, December 15 around 19:30, and is the kitchen serving then?"
   },
   {
    "candidate": {
-    "id": "w1344640916",
-    "name": "Modi",
-    "website": "https://www.sfmodi.com/",
-    "phone": "+1 415-757-0245",
-    "address": null,
-    "neighborhood": "Financial District",
+    "id": "n5170500259",
+    "name": "Il Casaro Pizzeria",
+    "website": "https://www.ilcasaropizzeria.com/",
+    "phone": "+1 415-677-9455",
+    "address": "348 Columbus Avenue",
+    "neighborhood": "North Beach",
     "cuisines": [
-     "mexican",
-     "italian"
+     "italian",
+     "pizza",
+     "napoletana"
     ],
     "source": "kb",
-    "score": 5.5,
+    "score": 5.0,
     "reasons": [
-     "nearby in Financial District",
-     "matches cuisine",
-     "open at that time per listed hours"
+     "in North Beach",
+     "matches cuisine"
     ],
     "evidence": [
      {
       "field": "hours",
-      "status": "confirmed_kb",
-      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 11:30-22:00; Su 16:00-21:30; Sa 12:00-22:00'",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown)",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-09-28"
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
      }
     ]
    },
    "why": [
-    "nearby in Financial District",
-    "matches cuisine",
-    "open at that time per listed hours"
+    "in North Beach",
+    "matches cuisine"
    ],
-   "caveats": [],
-   "call_script": null
+   "caveats": [
+    "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Il Casaro Pizzeria at +1 415-677-9455: Are you open on Tuesday, December 15 around 19:30, and is the kitchen serving then?"
   },
   {
    "candidate": {
-    "id": "w288472567",
-    "name": "The Franciscan",
-    "website": "https://www.franciscanrestaurant.com/",
-    "phone": "+1 415-362-7733",
-    "address": "Pier 43 1/2",
-    "neighborhood": "Fisherman's Wharf",
+    "id": "n366701342",
+    "name": "Original Joe's",
+    "website": "https://originaljoes.com/",
+    "phone": "+1 415-775-4877",
+    "address": "601 Union Street",
+    "neighborhood": "North Beach",
     "cuisines": [
-     "seafood",
-     "sandwich",
+     "italian",
      "burger",
-     "steak_house",
-     "salad",
-     "pizza"
+     "pasta",
+     "steak"
     ],
     "source": "kb",
-    "score": 5.5,
+    "score": 5.0,
     "reasons": [
-     "nearby in Fisherman's Wharf",
-     "matches cuisine",
-     "open at that time per listed hours"
+     "in North Beach",
+     "matches cuisine"
     ],
     "evidence": [
      {
       "field": "hours",
-      "status": "confirmed_kb",
-      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Su 12:00-21:30'",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown)",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-09-10"
+      "as_of": null
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": null
      }
     ]
    },
    "why": [
-    "nearby in Fisherman's Wharf",
-    "matches cuisine",
-    "open at that time per listed hours"
+    "in North Beach",
+    "matches cuisine"
    ],
-   "caveats": [],
-   "call_script": null
+   "caveats": [
+    "hours that day: open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing"
+   ],
+   "call_script": "Call Original Joe's at +1 415-775-4877: Are you open on Tuesday, December 15 around 19:30, and is the kitchen serving then?"
   }
  ],
  "declined_reason": null,
  "widened_area": false,
  "widen_reason": "",
- "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Sodini's (North Beach): in North Beach; matches cuisine; open at that time per listed hours.\nBackup: Modi (Financial District): nearby in Financial District; matches cuisine.\nBackup: The Franciscan (Fisherman's Wharf): nearby in Fisherman's Wharf; matches cuisine.",
+ "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Barbara Pinseria & Cocktail Bar (North Beach): in North Beach; matches cuisine.\nBackup: Il Casaro Pizzeria (North Beach): in North Beach; matches cuisine.\nBackup: Original Joe's (North Beach): in North Beach; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Barbara Pinseria & Cocktail Bar +1 415-445-3009; Il Casaro Pizzeria +1 415-677-9455; Original Joe's +1 415-775-4877.",
  "message_source": "template",
  "web_used": true,
  "web_reasons": [
   "Barbara Pinseria & Cocktail Bar: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown))",
-  "Il Casaro Pizzeria: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 12:00-23:00' (last checked date unknown))",
+  "Il Casaro Pizzeria: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown))",
   "Original Joe's: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown))",
   "Piazza Pellegrini: hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Fr-Sa 11:30-23:00; Su-Th 11:30-22:00' (last checked date unknown))"
  ],
  "trace": [
   {
-   "id": "2fc21ab8",
+   "id": "83a5d467",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -194,11 +219,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 18.4
+   "latency_ms": 18.3
   },
   {
-   "id": "520806aa",
-   "parent": "2fc21ab8",
+   "id": "658a68f4",
+   "parent": "83a5d467",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -246,8 +271,8 @@
    "latency_ms": 0.3
   },
   {
-   "id": "e47bb639",
-   "parent": "2fc21ab8",
+   "id": "a4a77b0b",
+   "parent": "83a5d467",
    "name": "retriever",
    "kind": "agent",
    "start_ms": 0.4,
@@ -269,7 +294,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 191,
+    "considered": 187,
     "excluded": [
      {
       "name": "Freddie's Sandwiches",
@@ -280,13 +305,13 @@
      {
       "name": "Cafe Mason",
       "why": [
-       "listed hours '06:00-14:30' say closed Tue Dec 15, 7:30 PM"
+       "listed hours '06:30-14:30' say closed Tue Dec 15, 7:30 PM"
       ]
      },
      {
-      "name": "Tommy's Joynt",
+      "name": "Tlaloc",
       "why": [
-       "listed hours 'Su-We 12:00-19:00; Th,Fr 12:00-24:00; Sa 13:00-24:00' say closed Tue Dec 15, 7:30 PM"
+       "listed hours 'Mo-Fr 11:00-14:00' say closed Tue Dec 15, 7:30 PM"
       ]
      },
      {
@@ -317,12 +342,6 @@
       "name": "Roxanne Cafe",
       "why": [
        "listed hours 'Mo-Su 07:00-16:00' say closed Tue Dec 15, 7:30 PM"
-      ]
-     },
-     {
-      "name": "Yank Sing",
-      "why": [
-       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Tue Dec 15, 7:30 PM"
       ]
      },
      {
@@ -360,21 +379,15 @@
       "why": [
        "listed hours 'Mo-We 11:00-14:00; Th, Fr 11:00-14:00, 17:00-20:00' say closed Tue Dec 15, 7:30 PM"
       ]
+     },
+     {
+      "name": "Yank Sing",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-15:00; Sa, Su 10:00-16:00' say closed Tue Dec 15, 7:30 PM"
+      ]
      }
     ],
     "top": [
-     [
-      "Sodini's",
-      6.5
-     ],
-     [
-      "Modi",
-      5.5
-     ],
-     [
-      "The Franciscan",
-      5.5
-     ],
      [
       "Barbara Pinseria & Cocktail Bar",
       5.0
@@ -394,27 +407,39 @@
      [
       "Pizzelle di North Beach",
       5.0
+     ],
+     [
+      "Sodini's",
+      5.0
+     ],
+     [
+      "Sotto Mare",
+      5.0
+     ],
+     [
+      "The Italian Homemade Company",
+      5.0
      ]
     ]
    },
-   "latency_ms": 6.3
+   "latency_ms": 6.1
   },
   {
-   "id": "fd3c9578",
-   "parent": "2fc21ab8",
+   "id": "875980b4",
+   "parent": "83a5d467",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 6.9,
+   "start_ms": 6.7,
    "input": {
     "candidates": [
-     "Sodini's",
-     "Modi",
-     "The Franciscan",
      "Barbara Pinseria & Cocktail Bar",
      "Il Casaro Pizzeria",
      "Original Joe's",
      "Piazza Pellegrini",
-     "Pizzelle di North Beach"
+     "Pizzelle di North Beach",
+     "Sodini's",
+     "Sotto Mare",
+     "The Italian Homemade Company"
     ]
    },
    "status": "ok",
@@ -424,7 +449,7 @@
       "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown))"
      ],
      "Il Casaro Pizzeria": [
-      "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-00:00; Su 12:00-23:00' (last checked date unknown))"
+      "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown))"
      ],
      "Original Joe's": [
       "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown))"
@@ -433,20 +458,16 @@
       "hours: stale_kb (open Tue Dec 15, 7:30 PM per listed hours 'Fr-Sa 11:30-23:00; Su-Th 11:30-22:00' (last checked date unknown))"
      ]
     },
-    "kb_enough_for": [
-     "Sodini's",
-     "Modi",
-     "The Franciscan"
-    ]
+    "kb_enough_for": []
    },
    "latency_ms": 0.0
   },
   {
-   "id": "d9085e19",
-   "parent": "2fc21ab8",
+   "id": "f46423d6",
+   "parent": "83a5d467",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.3,
+   "start_ms": 7.0,
    "input": {
     "restaurant": "Barbara Pinseria & Cocktail Bar",
     "need": [
@@ -458,40 +479,40 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.6
+   "latency_ms": 0.3
   },
   {
-   "id": "74ee2f01",
-   "parent": "d9085e19",
+   "id": "2b101687",
+   "parent": "f46423d6",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.4,
+   "start_ms": 7.1,
    "input": {
     "query": "\"Barbara Pinseria & Cocktail Bar\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "e2511f8d",
-   "parent": "d9085e19",
+   "id": "2dbba9b6",
+   "parent": "f46423d6",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 7.5,
+   "start_ms": 7.3,
    "input": {
     "url": "https://www.sfbarbara.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.4
+   "latency_ms": 0.1
   },
   {
-   "id": "f5c13c64",
-   "parent": "2fc21ab8",
+   "id": "41ab0b42",
+   "parent": "83a5d467",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.7,
+   "start_ms": 7.4,
    "input": {
     "restaurant": "Il Casaro Pizzeria",
     "need": [
@@ -506,11 +527,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "cc8107db",
-   "parent": "f5c13c64",
+   "id": "7521b46d",
+   "parent": "41ab0b42",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.7,
+   "start_ms": 7.4,
    "input": {
     "query": "\"Il Casaro Pizzeria\" San Francisco hours"
    },
@@ -519,11 +540,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "ebe28ebe",
-   "parent": "f5c13c64",
+   "id": "feea3eaf",
+   "parent": "41ab0b42",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 7.8,
+   "start_ms": 7.5,
    "input": {
     "url": "https://www.ilcasaropizzeria.com/"
    },
@@ -532,11 +553,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "9627e3c4",
-   "parent": "2fc21ab8",
+   "id": "98b651de",
+   "parent": "83a5d467",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.0,
+   "start_ms": 7.7,
    "input": {
     "restaurant": "Original Joe's",
     "need": [
@@ -548,40 +569,53 @@
     "settled": [],
     "fetches": 2
    },
-   "latency_ms": 0.5
+   "latency_ms": 0.1
   },
   {
-   "id": "ab76282d",
-   "parent": "9627e3c4",
+   "id": "b73b87bb",
+   "parent": "98b651de",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.0,
+   "start_ms": 7.7,
    "input": {
     "query": "\"Original Joe's\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "3574fbbc",
-   "parent": "9627e3c4",
+   "id": "d3b63254",
+   "parent": "98b651de",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.1,
+   "start_ms": 7.7,
    "input": {
     "url": "https://originaljoes.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.2
+   "latency_ms": 0.0
   },
   {
-   "id": "0809194e",
-   "parent": "2fc21ab8",
+   "id": "32df96de",
+   "parent": "98b651de",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 7.8,
+   "input": {
+    "url": "https://originaljoes.com/north-beach/menu/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "09ce3e6f",
+   "parent": "83a5d467",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.2,
+   "start_ms": 7.8,
    "input": {
     "restaurant": "Piazza Pellegrini",
     "need": [
@@ -596,11 +630,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "f632e5c5",
-   "parent": "0809194e",
+   "id": "e677e6d5",
+   "parent": "09ce3e6f",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.2,
+   "start_ms": 7.8,
    "input": {
     "query": "\"Piazza Pellegrini\" San Francisco hours"
    },
@@ -609,11 +643,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "ba951724",
-   "parent": "0809194e",
+   "id": "b57d4e6b",
+   "parent": "09ce3e6f",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 7.9,
    "input": {
     "url": "https://www.piazzapellegrini.com"
    },
@@ -622,53 +656,40 @@
    "latency_ms": 0.0
   },
   {
-   "id": "bafecb9a",
-   "parent": "9627e3c4",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 8.4,
-   "input": {
-    "url": "https://originaljoes.com/north-beach/menu/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.1
-  },
-  {
-   "id": "f581f33a",
-   "parent": "2fc21ab8",
+   "id": "99621950",
+   "parent": "83a5d467",
    "name": "selector",
    "kind": "step",
-   "start_ms": 8.7,
+   "start_ms": 8.0,
    "input": {
     "ranked": [
-     "Sodini's",
-     "Modi",
-     "The Franciscan",
      "Barbara Pinseria & Cocktail Bar",
      "Il Casaro Pizzeria",
      "Original Joe's",
      "Piazza Pellegrini",
-     "Pizzelle di North Beach"
+     "Pizzelle di North Beach",
+     "Sodini's",
+     "Sotto Mare",
+     "The Italian Homemade Company"
     ]
    },
    "status": "ok",
    "output": {
     "picks": [
-     "Sodini's",
-     "Modi",
-     "The Franciscan"
+     "Barbara Pinseria & Cocktail Bar",
+     "Il Casaro Pizzeria",
+     "Original Joe's"
     ],
     "declined": null
    },
    "latency_ms": 0.0
   },
   {
-   "id": "37009483",
-   "parent": "2fc21ab8",
+   "id": "2dab7219",
+   "parent": "83a5d467",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 8.7,
+   "start_ms": 8.1,
    "input": {
     "group": {
      "size": 2,
@@ -682,73 +703,77 @@
     },
     "picks": [
      {
-      "name": "Sodini's",
+      "name": "Barbara Pinseria & Cocktail Bar",
       "neighborhood": "North Beach",
       "cuisines": [
-       "italian"
+       "italian",
+       "pizza",
+       "pinsa"
       ],
-      "phone": "+1 415-291-0499",
-      "website": "https://sodinisgreenvalley.com/",
+      "phone": "+1 415-445-3009",
+      "website": "https://www.sfbarbara.com/",
       "why": [
        "in North Beach",
-       "matches cuisine",
-       "open at that time per listed hours"
+       "matches cuisine"
       ],
       "checks": {
        "hours": {
-        "status": "confirmed_kb",
-        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 17:00-00:00; Sa-Su16:00-00:00'"
+        "status": "stale_kb",
+        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing"
        }
       },
-      "not_confirmed": []
+      "not_confirmed": [
+       "hours that day"
+      ]
      },
      {
-      "name": "Modi",
-      "neighborhood": "Financial District",
+      "name": "Il Casaro Pizzeria",
+      "neighborhood": "North Beach",
       "cuisines": [
-       "mexican",
-       "italian"
+       "italian",
+       "pizza",
+       "napoletana"
       ],
-      "phone": "+1 415-757-0245",
-      "website": "https://www.sfmodi.com/",
+      "phone": "+1 415-677-9455",
+      "website": "https://www.ilcasaropizzeria.com/",
       "why": [
-       "nearby in Financial District",
-       "matches cuisine",
-       "open at that time per listed hours"
+       "in North Beach",
+       "matches cuisine"
       ],
       "checks": {
        "hours": {
-        "status": "confirmed_kb",
-        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 11:30-22:00; Su 16:00-21:30; Sa 12:00-22:00'"
+        "status": "stale_kb",
+        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown); web check found nothing"
        }
       },
-      "not_confirmed": []
+      "not_confirmed": [
+       "hours that day"
+      ]
      },
      {
-      "name": "The Franciscan",
-      "neighborhood": "Fisherman's Wharf",
+      "name": "Original Joe's",
+      "neighborhood": "North Beach",
       "cuisines": [
-       "seafood",
-       "sandwich",
+       "italian",
        "burger",
-       "steak_house",
-       "salad",
-       "pizza"
+       "pasta",
+       "steak"
       ],
-      "phone": "+1 415-362-7733",
-      "website": "https://www.franciscanrestaurant.com/",
+      "phone": "+1 415-775-4877",
+      "website": "https://originaljoes.com/",
       "why": [
-       "nearby in Fisherman's Wharf",
-       "matches cuisine",
-       "open at that time per listed hours"
+       "in North Beach",
+       "matches cuisine"
       ],
       "checks": {
        "hours": {
-        "status": "confirmed_kb",
-        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Su 12:00-21:30'"
+        "status": "stale_kb",
+        "detail": "open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 15:00-22:00; Fr 12:00-22:00; Sa,Su 10:00-22:00' (last checked date unknown); web check found nothing"
        }
       },
-      "not_confirmed": []
+      "not_confirmed": [
+       "hours that day"
+      ]
      }
     ],
     "nothing_fits": null,
@@ -760,18 +785,18 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Sodini's (North Beach): in North Beach; matches cuisine; open at that time per listed hours.\nBackup: Modi (Financial District): nearby in Financial District; matches cuisine.\nBackup: The Franciscan (Fisherman's Wharf): nearby in Fisherman's Wharf; matches cuisine."
+    "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Barbara Pinseria & Cocktail Bar (North Beach): in North Beach; matches cuisine.\nBackup: Il Casaro Pizzeria (North Beach): in North Beach; matches cuisine.\nBackup: Original Joe's (North Beach): in North Beach; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Barbara Pinseria & Cocktail Bar +1 415-445-3009; Il Casaro Pizzeria +1 415-677-9455; Original Joe's +1 415-775-4877."
    },
-   "latency_ms": 9.7
+   "latency_ms": 10.1
   },
   {
-   "id": "5adf1435",
-   "parent": "37009483",
+   "id": "6175182f",
+   "parent": "2dab7219",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 8.9,
+   "start_ms": 8.2,
    "input": {
-    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"North Beach\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Sodini's\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-291-0499\",\n   \"website\": \"https://sodinisgreenvalley.com/\",\n   \"why\": [\n    \"in North Beach\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 17:00-00:00; Sa-Su16:00-00:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Modi\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [\n    \"mexican\",\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-757-0245\",\n   \"website\": \"https://www.sfmodi.com/\",\n   \"why\": [\n    \"nearby in Financial District\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 11:30-22:00; Su 16:00-21:30; Sa 12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"The Franciscan\",\n   \"neighborhood\": \"Fisherman's Wharf\",\n   \"cuisines\": [\n    \"seafood\",\n    \"sandwich\",\n    \"burger\",\n    \"steak_house\",\n    \"salad\",\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-362-7733\",\n   \"web"
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"North Beach\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Barbara Pinseria & Cocktail Bar\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\",\n    \"pizza\",\n    \"pinsa\"\n   ],\n   \"phone\": \"+1 415-445-3009\",\n   \"website\": \"https://www.sfbarbara.com/\",\n   \"why\": [\n    \"in North Beach\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Su-Th 12:00-22:00; Fr-Sa 12:00-23:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Il Casaro Pizzeria\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\",\n    \"pizza\",\n    \"napoletana\"\n   ],\n   \"phone\": \"+1 415-677-9455\",\n   \"website\": \"https://www.ilcasaropizzeria.com/\",\n   \"why\": [\n    \"in North Beach\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Mo-Th 11:30-23:00; Fr-Sa 11:30-0:00; Su 12:00-23:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Original Joe's\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"ital"
    },
    "status": "skipped",
    "model": "claude-sonnet-5-5",
@@ -781,8 +806,8 @@
   }
  ],
  "meta": {
-  "trace_id": "f65bd07fe49d",
-  "latency_ms": 19,
+  "trace_id": "31e25092def0",
+  "latency_ms": 18,
   "web_mode": "replay",
   "web_calls": 9,
   "models_used": [],

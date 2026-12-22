@@ -41,55 +41,6 @@
  "picks": [
   {
    "candidate": {
-    "id": "w261725040",
-    "name": "Brenda's Meat & Three",
-    "website": "https://brendasmeatandthree.com/",
-    "phone": "+1 415-926-8657",
-    "address": "919 Divisadero Street",
-    "neighborhood": "NoPa",
-    "cuisines": [
-     "southern",
-     "comfort",
-     "american"
-    ],
-    "source": "kb",
-    "score": 9.5,
-    "reasons": [
-     "nearby in NoPa",
-     "matches cuisine",
-     "vegetarian listed",
-     "open at that time per listed hours"
-    ],
-    "evidence": [
-     {
-      "field": "diet:vegetarian",
-      "status": "confirmed_kb",
-      "detail": "listed as vegetarian",
-      "source": "openstreetmap",
-      "quote": null,
-      "as_of": "2026-12-01"
-     },
-     {
-      "field": "hours",
-      "status": "confirmed_kb",
-      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00'",
-      "source": "openstreetmap",
-      "quote": null,
-      "as_of": "2026-12-01"
-     }
-    ]
-   },
-   "why": [
-    "nearby in NoPa",
-    "matches cuisine",
-    "vegetarian listed",
-    "vegetarian options confirmed (listing)"
-   ],
-   "caveats": [],
-   "call_script": null
-  },
-  {
-   "candidate": {
     "id": "w253224305",
     "name": "1428 Haight",
     "website": "https://1428haight.com/",
@@ -146,6 +97,64 @@
   },
   {
    "candidate": {
+    "id": "w261725040",
+    "name": "Brenda's Meat & Three",
+    "website": "https://brendasmeatandthree.com/",
+    "phone": "+1 415-926-8657",
+    "address": "919 Divisadero Street",
+    "neighborhood": "NoPa",
+    "cuisines": [
+     "southern",
+     "comfort",
+     "american"
+    ],
+    "source": "kb",
+    "score": 8.0,
+    "reasons": [
+     "nearby in NoPa",
+     "matches cuisine",
+     "vegetarian listed"
+    ],
+    "evidence": [
+     {
+      "field": "diet:vegetarian",
+      "status": "confirmed_kb",
+      "detail": "listed as vegetarian",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-09"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00' (last checked 2026-06-09)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-09"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00' (last checked 2026-06-09); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-06-09"
+     }
+    ]
+   },
+   "why": [
+    "nearby in NoPa",
+    "matches cuisine",
+    "vegetarian listed",
+    "vegetarian options confirmed (listing)"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00' (last checked 2026-06-09); web check found nothing"
+   ],
+   "call_script": "Call Brenda's Meat & Three at +1 415-926-8657: Are you open on Saturday, December 12 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
     "id": "n4030526512",
     "name": "Otra",
     "website": "https://www.otrasf.com/",
@@ -169,7 +178,7 @@
       "detail": "listed as vegetarian",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-03"
+      "as_of": "2026-07-13"
      },
      {
       "field": "hours",
@@ -177,7 +186,7 @@
       "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr,Sa 10:30-15:00,16:30-22:00; Su 10:30-15:00,16:30-21:30'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-03"
+      "as_of": "2026-07-13"
      }
     ]
    },
@@ -194,15 +203,18 @@
  "declined_reason": null,
  "widened_area": false,
  "widen_reason": "",
- "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.\nBackup: 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nFor 1428 Haight I couldn't confirm hours that day. Call +1 415-864-8484 before you go.",
+ "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine; vegetarian listed.\nBackup: Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nI couldn't confirm hours that day for either, so call ahead: 1428 Haight +1 415-864-8484; Brenda's Meat & Three +1 415-926-8657.",
  "message_source": "template",
  "web_used": true,
  "web_reasons": [
-  "1428 Haight: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))"
+  "1428 Haight: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))",
+  "Brenda's Meat & Three: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00' (last checked 2026-06-09))",
+  "The Little Chihuahua: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03))",
+  "Bizza: hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-00:15' (last checked 2026-04-12))"
  ],
  "trace": [
   {
-   "id": "17a9ea8e",
+   "id": "dedc326b",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -224,11 +236,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 16.3
+   "latency_ms": 16.8
   },
   {
-   "id": "30c334e4",
-   "parent": "17a9ea8e",
+   "id": "6e5fbd5a",
+   "parent": "dedc326b",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -272,14 +284,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.3
   },
   {
-   "id": "744b5340",
-   "parent": "17a9ea8e",
+   "id": "6d0445b8",
+   "parent": "dedc326b",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.5,
+   "start_ms": 0.4,
    "input": {
     "area": [
      "Lower Haight",
@@ -299,18 +311,12 @@
    },
    "status": "ok",
    "output": {
-    "considered": 136,
+    "considered": 135,
     "excluded": [
      {
       "name": "Kate's Kitchen",
       "why": [
        "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Sat Dec 12, 7:00 PM"
-      ]
-     },
-     {
-      "name": "Memphis Minnie's BBQ Joint",
-      "why": [
-       "listed as not vegetarian"
       ]
      },
      {
@@ -334,7 +340,7 @@
      {
       "name": "Salty's",
       "why": [
-       "listed hours 'Mo-Fr 07:00-14:30; Sa,Su off' say closed Sat Dec 12, 7:00 PM"
+       "listed hours 'Mo-Fr 7:00-14:30; Sa,Su off' say closed Sat Dec 12, 7:00 PM"
       ]
      },
      {
@@ -368,12 +374,6 @@
       ]
      },
      {
-      "name": "Wise Sons Bagel & Bakery",
-      "why": [
-       "listed hours 'Mo-Su 07:00-15:00' say closed Sat Dec 12, 7:00 PM"
-      ]
-     },
-     {
       "name": "Ginza",
       "why": [
        "listed hours 'Mo-Fr 12:00-22:00' say closed Sat Dec 12, 7:00 PM"
@@ -390,15 +390,27 @@
       "why": [
        "listed hours 'Mo-Su 08:00-14:00' say closed Sat Dec 12, 7:00 PM"
       ]
+     },
+     {
+      "name": "Spice of America: Modern Indian Cusine",
+      "why": [
+       "listed hours 'Mo-Fr 09:00-17:00' say closed Sat Dec 12, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Early to Rise",
+      "why": [
+       "listed hours 'Mo-Fr 08:00-13:30; Sa-Su 08:00-14:30' say closed Sat Dec 12, 7:00 PM"
+      ]
      }
     ],
     "top": [
      [
-      "Brenda's Meat & Three",
-      9.5
+      "1428 Haight",
+      8.0
      ],
      [
-      "1428 Haight",
+      "Brenda's Meat & Three",
       8.0
      ],
      [
@@ -414,37 +426,37 @@
       6.5
      ],
      [
+      "The Little Chihuahua",
+      6.0
+     ],
+     [
+      "Bizza",
+      5.0
+     ],
+     [
       "Cha Cha Cha",
-      6.5
-     ],
-     [
-      "Om Indian Cuisine",
-      6.5
-     ],
-     [
-      "Papa's Kitchen",
-      6.5
+      5.0
      ]
     ]
    },
-   "latency_ms": 5.1
+   "latency_ms": 5.0
   },
   {
-   "id": "bcd4ac99",
-   "parent": "17a9ea8e",
+   "id": "8eeb45c1",
+   "parent": "dedc326b",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 5.7,
+   "start_ms": 5.6,
    "input": {
     "candidates": [
-     "Brenda's Meat & Three",
      "1428 Haight",
+     "Brenda's Meat & Three",
      "Otra",
      "Shizen",
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
-     "Om Indian Cuisine",
-     "Papa's Kitchen"
+     "The Little Chihuahua",
+     "Bizza",
+     "Cha Cha Cha"
     ]
    },
    "status": "ok",
@@ -452,23 +464,28 @@
     "web_needed_for": {
      "1428 Haight": [
       "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))"
+     ],
+     "Brenda's Meat & Three": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00' (last checked 2026-06-09))"
+     ],
+     "The Little Chihuahua": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00' (last checked 2026-04-03))"
+     ],
+     "Bizza": [
+      "hours: stale_kb (open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-00:15' (last checked 2026-04-12))"
      ]
     },
     "kb_enough_for": [
-     "Brenda's Meat & Three",
      "Otra",
      "Shizen",
-     "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
-     "Om Indian Cuisine",
-     "Papa's Kitchen"
+     "Abu Salim Middle Eastern Grill"
     ]
    },
    "latency_ms": 0.0
   },
   {
-   "id": "2ac0ad41",
-   "parent": "17a9ea8e",
+   "id": "ee9f73fd",
+   "parent": "dedc326b",
    "name": "web_researcher",
    "kind": "agent",
    "start_ms": 5.8,
@@ -483,14 +500,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.3
   },
   {
-   "id": "859f24d4",
-   "parent": "2ac0ad41",
+   "id": "ae81546e",
+   "parent": "ee9f73fd",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 5.8,
+   "start_ms": 5.9,
    "input": {
     "query": "\"1428 Haight\" San Francisco hours"
    },
@@ -499,8 +516,8 @@
    "latency_ms": 0.1
   },
   {
-   "id": "72da012f",
-   "parent": "2ac0ad41",
+   "id": "d8512bd4",
+   "parent": "ee9f73fd",
    "name": "web.fetch",
    "kind": "tool",
    "start_ms": 6.0,
@@ -512,28 +529,163 @@
    "latency_ms": 0.0
   },
   {
-   "id": "8c179a90",
-   "parent": "17a9ea8e",
+   "id": "11744b28",
+   "parent": "dedc326b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.2,
+   "input": {
+    "restaurant": "Brenda's Meat & Three",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "c26bf43f",
+   "parent": "11744b28",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.3,
+   "input": {
+    "query": "\"Brenda's Meat & Three\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "c8028c21",
+   "parent": "11744b28",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.4,
+   "input": {
+    "url": "https://brendasmeatandthree.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "0095086a",
+   "parent": "dedc326b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.5,
+   "input": {
+    "restaurant": "The Little Chihuahua",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "852afae2",
+   "parent": "0095086a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.5,
+   "input": {
+    "query": "\"The Little Chihuahua\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "1d7bf6a5",
+   "parent": "0095086a",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.5,
+   "input": {
+    "url": "https://www.thelittlechihuahua.com/locations/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "edf8edad",
+   "parent": "dedc326b",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 6.7,
+   "input": {
+    "restaurant": "Bizza",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "42ea98f0",
+   "parent": "edf8edad",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 6.7,
+   "input": {
+    "query": "\"Bizza\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "25af102e",
+   "parent": "edf8edad",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 6.8,
+   "input": {
+    "url": "https://eatbizza.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "c71bce49",
+   "parent": "dedc326b",
    "name": "selector",
    "kind": "step",
-   "start_ms": 6.1,
+   "start_ms": 7.0,
    "input": {
     "ranked": [
-     "Brenda's Meat & Three",
      "1428 Haight",
+     "Brenda's Meat & Three",
      "Otra",
      "Shizen",
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
-     "Om Indian Cuisine",
-     "Papa's Kitchen"
+     "The Little Chihuahua",
+     "Bizza",
+     "Cha Cha Cha"
     ]
    },
    "status": "ok",
    "output": {
     "picks": [
-     "Brenda's Meat & Three",
      "1428 Haight",
+     "Brenda's Meat & Three",
      "Otra"
     ],
     "declined": null
@@ -541,11 +693,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "04ccc0d5",
-   "parent": "17a9ea8e",
+   "id": "ab38f6e5",
+   "parent": "dedc326b",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 6.1,
+   "start_ms": 7.0,
    "input": {
     "group": {
      "size": 4,
@@ -560,34 +712,6 @@
      "budget": "any"
     },
     "picks": [
-     {
-      "name": "Brenda's Meat & Three",
-      "neighborhood": "NoPa",
-      "cuisines": [
-       "southern",
-       "comfort",
-       "american"
-      ],
-      "phone": "+1 415-926-8657",
-      "website": "https://brendasmeatandthree.com/",
-      "why": [
-       "nearby in NoPa",
-       "matches cuisine",
-       "vegetarian listed",
-       "vegetarian options confirmed (listing)"
-      ],
-      "checks": {
-       "diet:vegetarian": {
-        "status": "confirmed_kb",
-        "detail": "listed as vegetarian"
-       },
-       "hours": {
-        "status": "confirmed_kb",
-        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00'"
-       }
-      },
-      "not_confirmed": []
-     },
      {
       "name": "1428 Haight",
       "neighborhood": "Haight-Ashbury",
@@ -610,6 +734,36 @@
        "hours": {
         "status": "stale_kb",
         "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
+     },
+     {
+      "name": "Brenda's Meat & Three",
+      "neighborhood": "NoPa",
+      "cuisines": [
+       "southern",
+       "comfort",
+       "american"
+      ],
+      "phone": "+1 415-926-8657",
+      "website": "https://brendasmeatandthree.com/",
+      "why": [
+       "nearby in NoPa",
+       "matches cuisine",
+       "vegetarian listed",
+       "vegetarian options confirmed (listing)"
+      ],
+      "checks": {
+       "diet:vegetarian": {
+        "status": "confirmed_kb",
+        "detail": "listed as vegetarian"
+       },
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00' (last checked 2026-06-09); web check found nothing"
        }
       },
       "not_confirmed": [
@@ -652,18 +806,18 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.\nBackup: 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nFor 1428 Haight I couldn't confirm hours that day. Call +1 415-864-8484 before you go."
+    "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine; vegetarian listed.\nBackup: Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nI couldn't confirm hours that day for either, so call ahead: 1428 Haight +1 415-864-8484; Brenda's Meat & Three +1 415-926-8657."
    },
-   "latency_ms": 10.1
+   "latency_ms": 9.7
   },
   {
-   "id": "e33bf33c",
-   "parent": "04ccc0d5",
+   "id": "fe44a1f3",
+   "parent": "ab38f6e5",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 6.2,
+   "start_ms": 7.2,
    "input": {
-    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Lower Haight\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Brenda's Meat & Three\",\n   \"neighborhood\": \"NoPa\",\n   \"cuisines\": [\n    \"southern\",\n    \"comfort\",\n    \"american\"\n   ],\n   \"phone\": \"+1 415-926-8657\",\n   \"website\": \"https://brendasmeatandthree.com/\",\n   \"why\": [\n    \"nearby in NoPa\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 08:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"1428 Haight\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-864-8484\",\n   \"website\": \"https://1428haight.com/\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21"
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Lower Haight\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"1428 Haight\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-864-8484\",\n   \"website\": \"https://1428haight.com/\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Brenda's Meat & Three\",\n   \"neighborhood\": \"NoPa\",\n   \"cuisines\": [\n    \"southern\",\n    \"comfort\",\n    \"american\"\n   ],\n   \"phone\": \"+1 415-926-8657\",\n   \"website\": \"https://brendasmeatandthree.com/\",\n   \"why\": [\n    \"nearby in NoPa\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n "
    },
    "status": "skipped",
    "model": "claude-sonnet-5-5",
@@ -673,10 +827,10 @@
   }
  ],
  "meta": {
-  "trace_id": "e6ba090e414e",
-  "latency_ms": 16,
+  "trace_id": "aad28ec5818f",
+  "latency_ms": 17,
   "web_mode": "replay",
-  "web_calls": 2,
+  "web_calls": 8,
   "models_used": [],
   "llm_enabled": false,
   "cost_usd": 0,

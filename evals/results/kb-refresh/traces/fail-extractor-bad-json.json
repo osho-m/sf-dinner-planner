@@ -102,60 +102,6 @@
   },
   {
    "candidate": {
-    "id": "n1362359508",
-    "name": "Mashaallah",
-    "website": "https://www.mashallahhalalfood.com",
-    "phone": "+1 510-685-5254",
-    "address": "315 5th Street",
-    "neighborhood": "SoMa",
-    "cuisines": [
-     "pakistani"
-    ],
-    "source": "kb",
-    "score": 5.0,
-    "reasons": [
-     "nearby in SoMa",
-     "halal listed"
-    ],
-    "evidence": [
-     {
-      "field": "diet:halal",
-      "status": "confirmed_kb",
-      "detail": "listed as halal",
-      "source": "openstreetmap",
-      "quote": null,
-      "as_of": "2026-09-25"
-     },
-     {
-      "field": "hours",
-      "status": "unknown",
-      "detail": "no hours listed",
-      "source": null,
-      "quote": null,
-      "as_of": null
-     },
-     {
-      "field": "hours",
-      "status": "unknown",
-      "detail": "no hours listed; web check found nothing",
-      "source": null,
-      "quote": null,
-      "as_of": null
-     }
-    ]
-   },
-   "why": [
-    "nearby in SoMa",
-    "halal listed",
-    "halal options confirmed (listing)"
-   ],
-   "caveats": [
-    "hours that day: no hours listed; web check found nothing"
-   ],
-   "call_script": "Call Mashaallah at +1 510-685-5254: Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
-  },
-  {
-   "candidate": {
     "id": "n3365191935",
     "name": "Oasis Grill",
     "website": "https://oasisgrill.com/",
@@ -216,26 +162,90 @@
     "hours that day: listed hours 'closed \"Temporarily closed\"' do not cover that day; web check found nothing"
    ],
    "call_script": "Call Oasis Grill at +1 415-240-4291: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n4118223692",
+    "name": "Oasis Grill",
+    "website": "https://oasisgrill.com/",
+    "phone": "+1 415-543-3232",
+    "address": "200 4th Street",
+    "neighborhood": "SoMa",
+    "cuisines": [
+     "mediterranean",
+     "kebab"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "nearby in SoMa",
+     "halal listed (needs re-check)"
+    ],
+    "evidence": [
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2022-08-26)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2022-08-26"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     },
+     {
+      "field": "diet:halal",
+      "status": "stale_kb",
+      "detail": "listed as halal (last checked 2022-08-26); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2022-08-26"
+     },
+     {
+      "field": "hours",
+      "status": "unknown",
+      "detail": "no hours listed; web check found nothing",
+      "source": null,
+      "quote": null,
+      "as_of": null
+     }
+    ]
+   },
+   "why": [
+    "nearby in SoMa",
+    "halal listed (needs re-check)"
+   ],
+   "caveats": [
+    "halal options: listed as halal (last checked 2022-08-26); web check found nothing",
+    "hours that day: no hours listed; web check found nothing"
+   ],
+   "call_script": "Call Oasis Grill at +1 415-543-3232: Do you have halal options for one of us? What on the menu works? Are you open on Friday, December 11 around 19:00, and is the kitchen serving then?"
   }
  ],
  "declined_reason": null,
  "widened_area": false,
  "widen_reason": "",
- "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nBackup: Oasis Grill (Financial District): nearby in Financial District; halal listed (needs re-check).\nI couldn't confirm hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254.\nFor Oasis Grill I couldn't confirm halal options, hours that day. Call +1 415-240-4291 before you go.",
+ "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Oasis Grill (Financial District): nearby in Financial District; halal listed (needs re-check).\nBackup: Oasis Grill (SoMa): nearby in SoMa; halal listed (needs re-check).\nFor Pakwan I couldn't confirm hours that day. Call +1 415-776-0160 before you go.\nI couldn't confirm halal options, hours that day for either, so call ahead: Oasis Grill +1 415-240-4291; Oasis Grill +1 415-543-3232.",
  "message_source": "template",
  "web_used": true,
  "web_reasons": [
-  "Mashaallah: hours: unknown (no hours listed)",
   "Oasis Grill: diet:halal: stale_kb (listed as halal (last checked date unknown))",
   "Oasis Grill: hours: unknown (listed hours 'closed \"Temporarily closed\"' do not cover that day)",
   "Oasis Grill: diet:halal: stale_kb (listed as halal (last checked 2022-08-26))",
   "Oasis Grill: hours: unknown (no hours listed)",
   "Pakwan: diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
-  "Pakwan: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))"
+  "Pakwan: hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))",
+  "Pharaohs Mediterranean Sandwiches: diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+  "Pharaohs Mediterranean Sandwiches: hours: unknown (no hours listed)"
  ],
  "trace": [
   {
-   "id": "8549848d",
+   "id": "7e5e1a09",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -255,11 +265,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 21.2
+   "latency_ms": 20.6
   },
   {
-   "id": "49ef4415",
-   "parent": "8549848d",
+   "id": "4b250479",
+   "parent": "7e5e1a09",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -301,14 +311,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.4
   },
   {
-   "id": "0ea85c35",
-   "parent": "8549848d",
+   "id": "2872c6cb",
+   "parent": "7e5e1a09",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.5,
    "input": {
     "area": [
      "Union Square",
@@ -328,7 +338,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 223,
+    "considered": 218,
     "excluded": [
      {
       "name": "Freddie's Sandwiches",
@@ -339,7 +349,13 @@
      {
       "name": "Cafe Mason",
       "why": [
-       "listed hours '06:00-14:30' say closed Fri Dec 11, 7:00 PM"
+       "listed hours '06:30-14:30' say closed Fri Dec 11, 7:00 PM"
+      ]
+     },
+     {
+      "name": "Tlaloc",
+      "why": [
+       "listed hours 'Mo-Fr 11:00-14:00' say closed Fri Dec 11, 7:00 PM"
       ]
      },
      {
@@ -370,12 +386,6 @@
       "name": "Roxanne Cafe",
       "why": [
        "listed hours 'Mo-Su 07:00-16:00' say closed Fri Dec 11, 7:00 PM"
-      ]
-     },
-     {
-      "name": "Yank Sing",
-      "why": [
-       "listed hours 'Mo off; Tu-Fr 11:00-15:00; Sa-Su 10:00-15:00' say closed Fri Dec 11, 7:00 PM"
       ]
      },
      {
@@ -423,10 +433,6 @@
     ],
     "top": [
      [
-      "Mashaallah",
-      5.0
-     ],
-     [
       "Oasis Grill",
       4.0
      ],
@@ -447,41 +453,42 @@
       3.5
      ],
      [
-      "Biscuits & Blues",
-      3.5
+      "Basil Canteen",
+      2.5
      ],
      [
-      "Oma Sushi",
-      3.5
+      "Hang Ah Tea Room",
+      2.5
+     ],
+     [
+      "Monte's Bar",
+      2.5
      ]
     ]
    },
-   "latency_ms": 7.2
+   "latency_ms": 7.1
   },
   {
-   "id": "2bda6ce4",
-   "parent": "8549848d",
+   "id": "7a9175fd",
+   "parent": "7e5e1a09",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 7.8,
+   "start_ms": 7.7,
    "input": {
     "candidates": [
-     "Mashaallah",
      "Oasis Grill",
      "Oasis Grill",
      "Pakwan",
      "Pharaohs Mediterranean Sandwiches",
      "Akiko's Sushi Bar",
-     "Biscuits & Blues",
-     "Oma Sushi"
+     "Basil Canteen",
+     "Hang Ah Tea Room",
+     "Monte's Bar"
     ]
    },
    "status": "ok",
    "output": {
     "web_needed_for": {
-     "Mashaallah": [
-      "hours: unknown (no hours listed)"
-     ],
      "Oasis Grill": [
       "diet:halal: stale_kb (listed as halal (last checked 2022-08-26))",
       "hours: unknown (no hours listed)"
@@ -489,6 +496,10 @@
      "Pakwan": [
       "diet:halal: stale_kb (listed as halal (last checked 2025-06-29))",
       "hours: stale_kb (open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29))"
+     ],
+     "Pharaohs Mediterranean Sandwiches": [
+      "diet:halal: stale_kb (listed as halal (last checked 2023-07-05))",
+      "hours: unknown (no hours listed)"
      ]
     },
     "kb_enough_for": []
@@ -496,14 +507,15 @@
    "latency_ms": 0.0
   },
   {
-   "id": "b652d00c",
-   "parent": "8549848d",
+   "id": "312778dc",
+   "parent": "7e5e1a09",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.2,
+   "start_ms": 7.9,
    "input": {
-    "restaurant": "Mashaallah",
+    "restaurant": "Oasis Grill",
     "need": [
+     "diet:halal",
      "hours"
     ]
    },
@@ -515,129 +527,70 @@
    "latency_ms": 0.2
   },
   {
-   "id": "f6bf45c1",
-   "parent": "b652d00c",
+   "id": "270ffff0",
+   "parent": "312778dc",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 8.0,
    "input": {
-    "query": "\"Mashaallah\" San Francisco hours"
+    "query": "\"Oasis Grill\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
    "latency_ms": 0.1
   },
   {
-   "id": "22cf4381",
-   "parent": "b652d00c",
+   "id": "71e837a1",
+   "parent": "312778dc",
    "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.1,
+   "input": {
+    "url": "https://oasisgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "4818d36f",
+   "parent": "7e5e1a09",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 8.3,
+   "input": {
+    "restaurant": "Oasis Grill",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "1b2b750a",
+   "parent": "4818d36f",
+   "name": "web.search",
    "kind": "tool",
    "start_ms": 8.4,
    "input": {
-    "url": "https://www.mashallahhalalfood.com"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "7d4d84d6",
-   "parent": "8549848d",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 8.6,
-   "input": {
-    "restaurant": "Oasis Grill",
-    "need": [
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.2
-  },
-  {
-   "id": "6626c347",
-   "parent": "7d4d84d6",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 8.6,
-   "input": {
     "query": "\"Oasis Grill\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "00dd3e76",
-   "parent": "7d4d84d6",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 8.7,
-   "input": {
-    "url": "https://oasisgrill.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "d0e5f457",
-   "parent": "8549848d",
+   "id": "65d72ea9",
+   "parent": "7e5e1a09",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.8,
-   "input": {
-    "restaurant": "Oasis Grill",
-    "need": [
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "0c0a34d4",
-   "parent": "d0e5f457",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 8.8,
-   "input": {
-    "query": "\"Oasis Grill\" San Francisco halal hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.0
-  },
-  {
-   "id": "dff647eb",
-   "parent": "d0e5f457",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 8.8,
-   "input": {
-    "url": "https://oasisgrill.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "3aa321c4",
-   "parent": "8549848d",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 9.0,
+   "start_ms": 8.6,
    "input": {
     "restaurant": "Pakwan",
     "need": [
@@ -659,27 +612,86 @@
     ],
     "fetches": 1
    },
+   "latency_ms": 0.8
+  },
+  {
+   "id": "1af0ee06",
+   "parent": "65d72ea9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 8.6,
+   "input": {
+    "query": "\"Pakwan\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
    "latency_ms": 0.4
   },
   {
-   "id": "11454510",
-   "parent": "3aa321c4",
+   "id": "9d52c467",
+   "parent": "7e5e1a09",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 8.7,
+   "input": {
+    "restaurant": "Pharaohs Mediterranean Sandwiches",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "54a92dbf",
+   "parent": "9d52c467",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 9.0,
+   "start_ms": 8.7,
    "input": {
-    "query": "\"Pakwan\" San Francisco halal hours"
+    "query": "\"Pharaohs Mediterranean Sandwiches\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
    "latency_ms": 0.0
   },
   {
-   "id": "1931d83c",
-   "parent": "3aa321c4",
+   "id": "7f265f54",
+   "parent": "9d52c467",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 9.1,
+   "start_ms": 8.7,
+   "input": {
+    "url": "http://pharaohssf.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "124699c4",
+   "parent": "4818d36f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.9,
+   "input": {
+    "url": "https://oasisgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "b79fe0d5",
+   "parent": "65d72ea9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.0,
    "input": {
     "url": "https://pakwanrestaurant.com/oferrell/"
    },
@@ -688,8 +700,8 @@
    "latency_ms": 0.1
   },
   {
-   "id": "97815f47",
-   "parent": "3aa321c4",
+   "id": "db8378d5",
+   "parent": "65d72ea9",
    "name": "extract_evidence",
    "kind": "step",
    "start_ms": 9.1,
@@ -715,8 +727,8 @@
    "latency_ms": 0.2
   },
   {
-   "id": "b76d9552",
-   "parent": "97815f47",
+   "id": "4ccffea9",
+   "parent": "db8378d5",
    "name": "llm.extract",
    "kind": "model",
    "start_ms": 9.2,
@@ -730,28 +742,28 @@
    "latency_ms": 0.0
   },
   {
-   "id": "697a24af",
-   "parent": "8549848d",
+   "id": "d910c9b7",
+   "parent": "7e5e1a09",
    "name": "selector",
    "kind": "step",
-   "start_ms": 9.5,
+   "start_ms": 9.6,
    "input": {
     "ranked": [
      "Pakwan",
-     "Mashaallah",
      "Oasis Grill",
      "Oasis Grill",
      "Pharaohs Mediterranean Sandwiches",
      "Akiko's Sushi Bar",
-     "Biscuits & Blues",
-     "Oma Sushi"
+     "Basil Canteen",
+     "Hang Ah Tea Room",
+     "Monte's Bar"
     ]
    },
    "status": "ok",
    "output": {
     "picks": [
      "Pakwan",
-     "Mashaallah",
+     "Oasis Grill",
      "Oasis Grill"
     ],
     "declined": null
@@ -759,11 +771,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "584a8967",
-   "parent": "8549848d",
+   "id": "c53a27a0",
+   "parent": "7e5e1a09",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 9.6,
+   "start_ms": 9.7,
    "input": {
     "group": {
      "size": 5,
@@ -807,33 +819,6 @@
       ]
      },
      {
-      "name": "Mashaallah",
-      "neighborhood": "SoMa",
-      "cuisines": [
-       "pakistani"
-      ],
-      "phone": "+1 510-685-5254",
-      "website": "https://www.mashallahhalalfood.com",
-      "why": [
-       "nearby in SoMa",
-       "halal listed",
-       "halal options confirmed (listing)"
-      ],
-      "checks": {
-       "diet:halal": {
-        "status": "confirmed_kb",
-        "detail": "listed as halal"
-       },
-       "hours": {
-        "status": "unknown",
-        "detail": "no hours listed; web check found nothing"
-       }
-      },
-      "not_confirmed": [
-       "hours that day"
-      ]
-     },
-     {
       "name": "Oasis Grill",
       "neighborhood": "Financial District",
       "cuisines": [
@@ -860,6 +845,34 @@
        "halal options",
        "hours that day"
       ]
+     },
+     {
+      "name": "Oasis Grill",
+      "neighborhood": "SoMa",
+      "cuisines": [
+       "mediterranean",
+       "kebab"
+      ],
+      "phone": "+1 415-543-3232",
+      "website": "https://oasisgrill.com/",
+      "why": [
+       "nearby in SoMa",
+       "halal listed (needs re-check)"
+      ],
+      "checks": {
+       "diet:halal": {
+        "status": "stale_kb",
+        "detail": "listed as halal (last checked 2022-08-26); web check found nothing"
+       },
+       "hours": {
+        "status": "unknown",
+        "detail": "no hours listed; web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "halal options",
+       "hours that day"
+      ]
      }
     ],
     "nothing_fits": null,
@@ -871,18 +884,18 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nBackup: Oasis Grill (Financial District): nearby in Financial District; halal listed (needs re-check).\nI couldn't confirm hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254.\nFor Oasis Grill I couldn't confirm halal options, hours that day. Call +1 415-240-4291 before you go."
+    "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Oasis Grill (Financial District): nearby in Financial District; halal listed (needs re-check).\nBackup: Oasis Grill (SoMa): nearby in SoMa; halal listed (needs re-check).\nFor Pakwan I couldn't confirm hours that day. Call +1 415-776-0160 before you go.\nI couldn't confirm halal options, hours that day for either, so call ahead: Oasis Grill +1 415-240-4291; Oasis Grill +1 415-543-3232."
    },
-   "latency_ms": 11.6
+   "latency_ms": 10.9
   },
   {
-   "id": "0d5c1e03",
-   "parent": "584a8967",
+   "id": "dd8dc1f4",
+   "parent": "c53a27a0",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 9.7,
+   "start_ms": 9.8,
    "input": {
-    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Mashaallah\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 510-685-5254\",\n   \"website\": \"https://www.mashallahhalalfood.com\",\n   \"why\": [\n    \"nearby in SoMa\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   "
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Oasis Grill\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [\n    \"mediterranean\",\n    \"kebab\"\n   ],\n   \"phone\": \"+1 415-240-4291\",\n   \"website\": \"https://oasisgrill.com/\",\n   \"why\": [\n    \"nearby in Financial District\",\n    \"halal listed (needs re-check)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"listed as halal (last checked date unknown); web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"listed hours 'closed \\\"Temporarily close"
    },
    "status": "skipped",
    "model": "claude-sonnet-5-5",
@@ -892,7 +905,7 @@
   }
  ],
  "meta": {
-  "trace_id": "a1819153ecb1",
+  "trace_id": "06aef6d1acf8",
   "latency_ms": 21,
   "web_mode": "replay",
   "web_calls": 8,

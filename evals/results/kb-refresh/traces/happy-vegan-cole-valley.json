@@ -104,7 +104,7 @@
       "detail": "listed as vegan",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      },
      {
       "field": "hours",
@@ -112,7 +112,7 @@
       "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-21:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      }
     ]
    },
@@ -127,21 +127,20 @@
   },
   {
    "candidate": {
-    "id": "n1932984609",
-    "name": "Cha Cha Cha",
-    "website": "https://www.chachachasf.com/",
-    "phone": "+1 415-386-7670",
-    "address": "1801 Haight Street",
-    "neighborhood": "Haight-Ashbury",
+    "id": "n3658310646",
+    "name": "Cybelle's Front Room",
+    "website": "https://cybellesfrontroom.com",
+    "phone": "+1 415-665-8088",
+    "address": "1385 9th Avenue",
+    "neighborhood": "Inner Sunset",
     "cuisines": [
-     "caribbean",
-     "cuban",
-     "tapas"
+     "regional",
+     "pizza"
     ],
     "source": "kb",
     "score": 6.5,
     "reasons": [
-     "nearby in Haight-Ashbury",
+     "nearby in Inner Sunset",
      "vegan listed",
      "open at that time per listed hours"
     ],
@@ -152,20 +151,20 @@
       "detail": "listed as vegan",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-07-17"
      },
      {
       "field": "hours",
       "status": "confirmed_kb",
-      "detail": "open Sun Dec 13, 12:30 PM per listed hours '12:00-22:00'",
+      "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo,We-Th 11:00-20:00; Tu off; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-07-17"
      }
     ]
    },
    "why": [
-    "nearby in Haight-Ashbury",
+    "nearby in Inner Sunset",
     "vegan listed",
     "open at that time per listed hours",
     "vegan options confirmed (listing)"
@@ -177,13 +176,17 @@
  "declined_reason": null,
  "widened_area": false,
  "widen_reason": "",
- "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.",
+ "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cybelle's Front Room (Inner Sunset): nearby in Inner Sunset; vegan listed.",
  "message_source": "template",
- "web_used": false,
- "web_reasons": [],
+ "web_used": true,
+ "web_reasons": [
+  "Beit Rima: hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))",
+  "1428 Haight: hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))",
+  "Bizza: hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-00:15' (last checked 2026-04-12))"
+ ],
  "trace": [
   {
-   "id": "205e7c33",
+   "id": "aa209fc4",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -203,11 +206,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 12.7
+   "latency_ms": 13.6
   },
   {
-   "id": "4ab47c07",
-   "parent": "205e7c33",
+   "id": "97f492f6",
+   "parent": "aa209fc4",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -244,14 +247,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.3
   },
   {
-   "id": "c5fb4a46",
-   "parent": "205e7c33",
+   "id": "fd89c274",
+   "parent": "aa209fc4",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.5,
+   "start_ms": 0.4,
    "input": {
     "area": [
      "Cole Valley",
@@ -266,7 +269,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 61,
+    "considered": 59,
     "excluded": [
      {
       "name": "Fish in the Box",
@@ -290,12 +293,6 @@
       "name": "Koo",
       "why": [
        "listed hours 'Tu-Th 17:30-22:00, Fr-Sa 17:30-22:30, Su 17:30-21:30' say closed Sun Dec 13, 12:30 PM"
-      ]
-     },
-     {
-      "name": "New Eritrea Restaurant",
-      "why": [
-       "listed hours 'Tu-Sa 16:00-22:00; Su 16:00-21:00' say closed Sun Dec 13, 12:30 PM"
       ]
      },
      {
@@ -333,12 +330,6 @@
       "why": [
        "listed as not vegan"
       ]
-     },
-     {
-      "name": "Canela Bistro Bar",
-      "why": [
-       "listed hours 'Tu-Su 17:00-21:30' say closed Sun Dec 13, 12:30 PM"
-      ]
      }
     ],
     "top": [
@@ -351,10 +342,6 @@
       6.5
      ],
      [
-      "Cha Cha Cha",
-      6.5
-     ],
-     [
       "Cybelle's Front Room",
       6.5
      ],
@@ -363,71 +350,217 @@
       6.5
      ],
      [
-      "Inle Burmese Cuisine",
-      6.5
-     ],
-     [
       "Marnee Thai",
       6.5
      ],
      [
-      "Mini Potstickers",
-      6.5
+      "Beit Rima",
+      6.0
+     ],
+     [
+      "1428 Haight",
+      5.0
+     ],
+     [
+      "Bizza",
+      5.0
      ]
     ]
    },
    "latency_ms": 2.2
   },
   {
-   "id": "45727963",
-   "parent": "205e7c33",
+   "id": "f7bbd050",
+   "parent": "aa209fc4",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.8,
+   "start_ms": 2.7,
    "input": {
     "candidates": [
      "Blue Barn Cole Valley",
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
      "Cybelle's Front Room",
      "Gurung Kitchen",
-     "Inle Burmese Cuisine",
      "Marnee Thai",
-     "Mini Potstickers"
+     "Beit Rima",
+     "1428 Haight",
+     "Bizza"
     ]
    },
    "status": "ok",
    "output": {
-    "web_needed_for": {},
+    "web_needed_for": {
+     "Beit Rima": [
+      "hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Fr,Sa 11:00-21:30; We,Th,Su,Mo 11:00-21:00' (last checked 2026-05-25))"
+     ],
+     "1428 Haight": [
+      "hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15))"
+     ],
+     "Bizza": [
+      "hours: stale_kb (open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-00:15' (last checked 2026-04-12))"
+     ]
+    },
     "kb_enough_for": [
      "Blue Barn Cole Valley",
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
      "Cybelle's Front Room",
      "Gurung Kitchen",
-     "Inle Burmese Cuisine",
-     "Marnee Thai",
-     "Mini Potstickers"
+     "Marnee Thai"
     ]
    },
    "latency_ms": 0.0
   },
   {
-   "id": "96ac47f1",
-   "parent": "205e7c33",
+   "id": "1b152bf9",
+   "parent": "aa209fc4",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 2.9,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "5d04d937",
+   "parent": "1b152bf9",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.0,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "216aa941",
+   "parent": "1b152bf9",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.1,
+   "input": {
+    "url": "https://beitrimasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5d8a8516",
+   "parent": "aa209fc4",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.3,
+   "input": {
+    "restaurant": "1428 Haight",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "fbecdb75",
+   "parent": "5d8a8516",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.3,
+   "input": {
+    "query": "\"1428 Haight\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "5d91deda",
+   "parent": "5d8a8516",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.4,
+   "input": {
+    "url": "https://1428haight.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "d681d9d2",
+   "parent": "aa209fc4",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.5,
+   "input": {
+    "restaurant": "Bizza",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.1
+  },
+  {
+   "id": "a4532b87",
+   "parent": "d681d9d2",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.5,
+   "input": {
+    "query": "\"Bizza\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a5b0de28",
+   "parent": "d681d9d2",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.6,
+   "input": {
+    "url": "https://eatbizza.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "85aaf59d",
+   "parent": "aa209fc4",
    "name": "selector",
    "kind": "step",
-   "start_ms": 2.9,
+   "start_ms": 3.8,
    "input": {
     "ranked": [
      "Blue Barn Cole Valley",
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
      "Cybelle's Front Room",
      "Gurung Kitchen",
-     "Inle Burmese Cuisine",
      "Marnee Thai",
-     "Mini Potstickers"
+     "Beit Rima",
+     "1428 Haight",
+     "Bizza"
     ]
    },
    "status": "ok",
@@ -435,18 +568,18 @@
     "picks": [
      "Blue Barn Cole Valley",
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha"
+     "Cybelle's Front Room"
     ],
     "declined": null
    },
    "latency_ms": 0.0
   },
   {
-   "id": "fd57773d",
-   "parent": "205e7c33",
+   "id": "cd257a50",
+   "parent": "aa209fc4",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 2.9,
+   "start_ms": 3.9,
    "input": {
     "group": {
      "size": 3,
@@ -515,17 +648,16 @@
       "not_confirmed": []
      },
      {
-      "name": "Cha Cha Cha",
-      "neighborhood": "Haight-Ashbury",
+      "name": "Cybelle's Front Room",
+      "neighborhood": "Inner Sunset",
       "cuisines": [
-       "caribbean",
-       "cuban",
-       "tapas"
+       "regional",
+       "pizza"
       ],
-      "phone": "+1 415-386-7670",
-      "website": "https://www.chachachasf.com/",
+      "phone": "+1 415-665-8088",
+      "website": "https://cybellesfrontroom.com",
       "why": [
-       "nearby in Haight-Ashbury",
+       "nearby in Inner Sunset",
        "vegan listed",
        "open at that time per listed hours",
        "vegan options confirmed (listing)"
@@ -537,7 +669,7 @@
        },
        "hours": {
         "status": "confirmed_kb",
-        "detail": "open Sun Dec 13, 12:30 PM per listed hours '12:00-22:00'"
+        "detail": "open Sun Dec 13, 12:30 PM per listed hours 'Mo,We-Th 11:00-20:00; Tu off; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00'"
        }
       },
       "not_confirmed": []
@@ -552,16 +684,16 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed."
+    "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cybelle's Front Room (Inner Sunset): nearby in Inner Sunset; vegan listed."
    },
-   "latency_ms": 9.8
+   "latency_ms": 9.7
   },
   {
-   "id": "b58ccc9d",
-   "parent": "fd57773d",
+   "id": "6b7c1eec",
+   "parent": "cd257a50",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 3.0,
+   "start_ms": 4.0,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Cole Valley\",\n  \"date\": \"2026-12-13\",\n  \"time\": \"12:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegan\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"in Cole Valley\",\n    \"vegan listed\",\n    \"open at that time per listed hours\",\n    \"vegan options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegan\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegan\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"vegan listed\",\n    \"open at that time per listed hours\",\n    \"vegan options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegan\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegan\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-21:00'\""
    },
@@ -573,10 +705,10 @@
   }
  ],
  "meta": {
-  "trace_id": "b17f2b790204",
-  "latency_ms": 13,
+  "trace_id": "0e47b250c3ef",
+  "latency_ms": 14,
   "web_mode": "replay",
-  "web_calls": 0,
+  "web_calls": 6,
   "models_used": [],
   "llm_enabled": false,
   "cost_usd": 0,

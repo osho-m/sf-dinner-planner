@@ -170,7 +170,7 @@
  ],
  "trace": [
   {
-   "id": "37291294",
+   "id": "1b651d8e",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -188,11 +188,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 14.7
+   "latency_ms": 14.0
   },
   {
-   "id": "43913559",
-   "parent": "37291294",
+   "id": "33172f6e",
+   "parent": "1b651d8e",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -223,11 +223,11 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.3
   },
   {
-   "id": "ea0965da",
-   "parent": "37291294",
+   "id": "7257f661",
+   "parent": "1b651d8e",
    "name": "retriever",
    "kind": "agent",
    "start_ms": 0.4,
@@ -241,7 +241,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 86,
+    "considered": 85,
     "excluded": [
      {
       "name": "Delfina",
@@ -283,12 +283,6 @@
       "name": "YAMO",
       "why": [
        "listed hours 'Mo-Fr 17:30-21:00' say closed Fri Jan 1, 1:00 PM"
-      ]
-     },
-     {
-      "name": "Po'Boys Kitchen",
-      "why": [
-       "listed hours 'Sa 11:00-21:00, Su 11:00-20:00, Mo-Fr 11:00-15:00, Mo-Th 16:00-20:00, Fr 16:00-21:00' say closed Fri Jan 1, 1:00 PM"
       ]
      },
      {
@@ -369,14 +363,14 @@
      ]
     ]
    },
-   "latency_ms": 2.7
+   "latency_ms": 2.5
   },
   {
-   "id": "07dc744d",
-   "parent": "37291294",
+   "id": "cb5824e0",
+   "parent": "1b651d8e",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 3.3,
+   "start_ms": 3.0,
    "input": {
     "candidates": [
      "Aaha Indian Cuisine",
@@ -410,11 +404,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "0458de68",
-   "parent": "37291294",
+   "id": "c96fd37b",
+   "parent": "1b651d8e",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.4,
+   "start_ms": 3.3,
    "input": {
     "restaurant": "Aaha Indian Cuisine",
     "need": [
@@ -429,11 +423,11 @@
    "latency_ms": 0.2
   },
   {
-   "id": "5a82f5af",
-   "parent": "0458de68",
+   "id": "d7cd2570",
+   "parent": "c96fd37b",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.5,
+   "start_ms": 3.4,
    "input": {
     "query": "\"Aaha Indian Cuisine\" San Francisco New Year's Day hours"
    },
@@ -442,11 +436,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "71118498",
-   "parent": "0458de68",
+   "id": "282e889a",
+   "parent": "c96fd37b",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.6,
+   "start_ms": 3.5,
    "input": {
     "url": "https://www.aahasfo.com/"
    },
@@ -455,11 +449,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "2d03b09a",
-   "parent": "37291294",
+   "id": "530c2724",
+   "parent": "1b651d8e",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.8,
+   "start_ms": 3.7,
    "input": {
     "restaurant": "Apna Chulha",
     "need": [
@@ -474,11 +468,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "ca5423f3",
-   "parent": "2d03b09a",
+   "id": "fcaea1f3",
+   "parent": "530c2724",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.8,
+   "start_ms": 3.7,
    "input": {
     "query": "\"Apna Chulha\" San Francisco New Year's Day hours"
    },
@@ -487,11 +481,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "cc67ce4d",
-   "parent": "2d03b09a",
+   "id": "7b7e3497",
+   "parent": "530c2724",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.9,
+   "start_ms": 3.8,
    "input": {
     "url": "https://www.apnachulhasf.com/"
    },
@@ -500,8 +494,8 @@
    "latency_ms": 0.0
   },
   {
-   "id": "ca2d15ff",
-   "parent": "37291294",
+   "id": "4074ca93",
+   "parent": "1b651d8e",
    "name": "web_researcher",
    "kind": "agent",
    "start_ms": 3.9,
@@ -519,8 +513,8 @@
    "latency_ms": 0.1
   },
   {
-   "id": "5bb280c2",
-   "parent": "ca2d15ff",
+   "id": "2fbdede9",
+   "parent": "4074ca93",
    "name": "web.search",
    "kind": "tool",
    "start_ms": 3.9,
@@ -532,8 +526,8 @@
    "latency_ms": 0.0
   },
   {
-   "id": "c4c3aef3",
-   "parent": "ca2d15ff",
+   "id": "743980bd",
+   "parent": "4074ca93",
    "name": "web.fetch",
    "kind": "tool",
    "start_ms": 4.0,
@@ -545,8 +539,8 @@
    "latency_ms": 0.0
   },
   {
-   "id": "d0775e8c",
-   "parent": "37291294",
+   "id": "5db3d765",
+   "parent": "1b651d8e",
    "name": "web_researcher",
    "kind": "agent",
    "start_ms": 4.1,
@@ -561,27 +555,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.1
   },
   {
-   "id": "e7b7db33",
-   "parent": "d0775e8c",
+   "id": "610935b1",
+   "parent": "5db3d765",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.2,
+   "start_ms": 4.1,
    "input": {
     "query": "\"Bageletto\" San Francisco New Year's Day hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "e0a13823",
-   "parent": "d0775e8c",
+   "id": "1ecaeed4",
+   "parent": "5db3d765",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.3,
+   "start_ms": 4.2,
    "input": {
     "url": "https://bageletto.com"
    },
@@ -590,11 +584,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "d3a8afe7",
-   "parent": "37291294",
+   "id": "876c12d7",
+   "parent": "1b651d8e",
    "name": "selector",
    "kind": "step",
-   "start_ms": 4.5,
+   "start_ms": 4.4,
    "input": {
     "ranked": [
      "Aaha Indian Cuisine",
@@ -616,14 +610,14 @@
     ],
     "declined": null
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "5086005a",
-   "parent": "37291294",
+   "id": "2d9b2467",
+   "parent": "1b651d8e",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 4.6,
+   "start_ms": 4.4,
    "input": {
     "group": {
      "size": 4,
@@ -711,14 +705,14 @@
     "source": "template",
     "message": "For 4 in Mission on Fri Jan 1 at 1:00 PM (New Year's Day), my first choice is Aaha Indian Cuisine (Mission): in Mission.\nBackup: Apna Chulha (Mission): in Mission.\nBackup: Aroi Thai (Mission): in Mission.\nI couldn't confirm hours that day for these, so call ahead: Aaha Indian Cuisine +1 415-814-2049; Apna Chulha +1 415-400-4774; Aroi Thai +1 415-655-9696."
    },
-   "latency_ms": 10.1
+   "latency_ms": 9.6
   },
   {
-   "id": "6c6f6d26",
-   "parent": "5086005a",
+   "id": "5fcfc559",
+   "parent": "2d9b2467",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 4.7,
+   "start_ms": 4.5,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2027-01-01\",\n  \"time\": \"13:00\",\n  \"holiday\": \"New Year's Day\",\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Aaha Indian Cuisine\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-814-2049\",\n   \"website\": \"https://www.aahasfo.com/\",\n   \"why\": [\n    \"in Mission\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but New Year's Day hours are not listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Apna Chulha\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-400-4774\",\n   \"website\": \"https://www.apnachulhasf.com/\",\n   \"why\": [\n    \"in Mission\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"regular hours say open, but New Year's Day hours are not listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Aroi Thai\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"thai\"\n   ],\n   \"phone\": \"+1 415-655-9696\",\n   \"website\": \"https://www.aroisf.com/\",\n   \"why\": [\n    \"in Mission\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confi"
    },
@@ -730,8 +724,8 @@
   }
  ],
  "meta": {
-  "trace_id": "bf8647a6179b",
-  "latency_ms": 15,
+  "trace_id": "3fd02eae5912",
+  "latency_ms": 14,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

@@ -43,68 +43,38 @@
      "american"
     ],
     "source": "kb",
-    "score": 5.5,
+    "score": 4.0,
     "reasons": [
      "further out in Hayes Valley (about 6 km away)",
-     "matches cuisine",
-     "open at that time per listed hours"
+     "matches cuisine"
     ],
     "evidence": [
      {
       "field": "hours",
-      "status": "confirmed_kb",
-      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-We,Su 17:00-21:00; Th-Sa 17:00-22:00'",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10)",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-12-14"
+      "as_of": "2026-05-10"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-05-10"
      }
     ]
    },
    "why": [
     "further out in Hayes Valley (about 6 km away)",
-    "matches cuisine",
-    "open at that time per listed hours"
+    "matches cuisine"
    ],
-   "caveats": [],
-   "call_script": null
-  },
-  {
-   "candidate": {
-    "id": "n3873879797",
-    "name": "Chez Maman",
-    "website": "http://www.chezmamansf.com/",
-    "phone": "+1 415-355-9067",
-    "address": "401 Gough Street",
-    "neighborhood": "Hayes Valley",
-    "cuisines": [
-     "american",
-     "french"
-    ],
-    "source": "kb",
-    "score": 5.5,
-    "reasons": [
-     "further out in Hayes Valley (about 6 km away)",
-     "matches cuisine",
-     "open at that time per listed hours"
-    ],
-    "evidence": [
-     {
-      "field": "hours",
-      "status": "confirmed_kb",
-      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 11:30-22:00; Sa, Su 10:30-22:00'",
-      "source": "openstreetmap",
-      "quote": null,
-      "as_of": "2026-12-14"
-     }
-    ]
-   },
-   "why": [
-    "further out in Hayes Valley (about 6 km away)",
-    "matches cuisine",
-    "open at that time per listed hours"
+   "caveats": [
+    "hours that day: open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10); web check found nothing"
    ],
-   "caveats": [],
-   "call_script": null
+   "call_script": "Call Absinthe Brasserie & Bar at +1 415-551-1590: Are you open on Saturday, December 12 around 18:00, and is the kitchen serving then?"
   },
   {
    "candidate": {
@@ -150,23 +120,68 @@
     "hours that day: open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' (last checked date unknown); web check found nothing"
    ],
    "call_script": "Call Bouche at +1 415-956-0396: Are you open on Saturday, December 12 around 18:00, and is the kitchen serving then?"
+  },
+  {
+   "candidate": {
+    "id": "n841414821",
+    "name": "Caf\u00e9 de la Presse",
+    "website": "https://www.cafedelapresse.com/",
+    "phone": "+1 415-398-2680",
+    "address": "352 Grant Avenue",
+    "neighborhood": "Union Square",
+    "cuisines": [
+     "french"
+    ],
+    "source": "kb",
+    "score": 4.0,
+    "reasons": [
+     "further out in Union Square (about 7 km away)",
+     "matches cuisine"
+    ],
+    "evidence": [
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' (last checked 2026-04-25)",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-04-25"
+     },
+     {
+      "field": "hours",
+      "status": "stale_kb",
+      "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' (last checked 2026-04-25); web check found nothing",
+      "source": "openstreetmap",
+      "quote": null,
+      "as_of": "2026-04-25"
+     }
+    ]
+   },
+   "why": [
+    "further out in Union Square (about 7 km away)",
+    "matches cuisine"
+   ],
+   "caveats": [
+    "hours that day: open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' (last checked 2026-04-25); web check found nothing"
+   ],
+   "call_script": "Call Caf\u00e9 de la Presse at +1 415-398-2680: Are you open on Saturday, December 12 around 18:00, and is the kitchen serving then?"
   }
  ],
  "declined_reason": null,
  "widened_area": true,
  "widen_reason": "nothing there serves French food",
- "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Absinthe Brasserie & Bar (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine; open at that time per listed hours.\nBackup: Chez Maman (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine.\nBackup: Bouche (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nI looked beyond Excelsior because nothing there serves French food.\nFor Bouche I couldn't confirm hours that day. Call +1 415-956-0396 before you go.",
+ "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Absinthe Brasserie & Bar (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine.\nBackup: Bouche (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nBackup: Caf\u00e9 de la Presse (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nI looked beyond Excelsior because nothing there serves French food.\nI couldn't confirm hours that day for these, so call ahead: Absinthe Brasserie & Bar +1 415-551-1590; Bouche +1 415-956-0396; Caf\u00e9 de la Presse +1 415-398-2680.",
  "message_source": "template",
  "web_used": true,
  "web_reasons": [
+  "Absinthe Brasserie & Bar: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10))",
   "Bouche: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' (last checked date unknown))",
-  "Ay Caray Taqueria: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 10:00-20:00' (last checked date unknown))",
-  "B&W Kitchen: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu-Su 10:30-14:30,16:30-21:30' (last checked date unknown))",
-  "Chacho Sushi: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Th 11:00-15:00,16:30-22:00; Fr 11:00-15:00,16:30-22:30; Sa 11:00-22:30; Su 11:00-22:00' (last checked date unknown))"
+  "Caf\u00e9 de la Presse: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' (last checked 2026-04-25))",
+  "Ay Caray Taqueria: hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 10:00-20:00' (last checked date unknown))"
  ],
  "trace": [
   {
-   "id": "4067eea5",
+   "id": "ce8e5abb",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -186,11 +201,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 32.6
+   "latency_ms": 31.6
   },
   {
-   "id": "710c5be7",
-   "parent": "4067eea5",
+   "id": "6fce9466",
+   "parent": "ce8e5abb",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -225,14 +240,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.4
   },
   {
-   "id": "796688e9",
-   "parent": "4067eea5",
+   "id": "88cb61e3",
+   "parent": "ce8e5abb",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.5,
    "input": {
     "area": [
      "Excelsior",
@@ -250,7 +265,7 @@
      {
       "name": "The Salad Place",
       "why": [
-       "listed hours 'Mo-Fr 06:30-16:00, Sa 08:00-16:00' say closed Sat Dec 12, 6:00 PM"
+       "listed hours 'Mo-Fr 06:30-16:00, Sa 8:00-16:00' say closed Sat Dec 12, 6:00 PM"
       ]
      }
     ],
@@ -292,8 +307,8 @@
    "latency_ms": 0.6
   },
   {
-   "id": "c65a2442",
-   "parent": "4067eea5",
+   "id": "e3b0ad3e",
+   "parent": "ce8e5abb",
    "name": "widen_area",
    "kind": "step",
    "status": "ok",
@@ -302,8 +317,8 @@
    "reason": "nothing there serves French food"
   },
   {
-   "id": "b3d1b4a4",
-   "parent": "4067eea5",
+   "id": "bc2faf63",
+   "parent": "ce8e5abb",
    "name": "retriever",
    "kind": "agent",
    "start_ms": 1.1,
@@ -322,7 +337,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 73,
+    "considered": 70,
     "excluded": [
      {
       "name": "Subs, Inc.",
@@ -351,7 +366,7 @@
      {
       "name": "The Salad Place",
       "why": [
-       "listed hours 'Mo-Fr 06:30-16:00, Sa 08:00-16:00' say closed Sat Dec 12, 6:00 PM"
+       "listed hours 'Mo-Fr 06:30-16:00, Sa 8:00-16:00' say closed Sat Dec 12, 6:00 PM"
       ]
      },
      {
@@ -363,15 +378,7 @@
     ],
     "top": [
      [
-      "Dim the Way",
-      2.5
-     ],
-     [
       "Fiore Caff\u00e8",
-      2.5
-     ],
-     [
-      "Nute's",
       2.5
      ],
      [
@@ -393,17 +400,25 @@
      [
       "El Pollo Supremo",
       2.0
+     ],
+     [
+      "Media Cancha Restaurante",
+      2.0
+     ],
+     [
+      "Teazzert Pho You",
+      2.0
      ]
     ]
    },
-   "latency_ms": 1.8
+   "latency_ms": 1.7
   },
   {
-   "id": "2834222d",
-   "parent": "4067eea5",
+   "id": "9064b6d5",
+   "parent": "ce8e5abb",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 3.1,
+   "start_ms": 2.9,
    "input": {
     "area": [
      "Excelsior",
@@ -445,12 +460,12 @@
    },
    "status": "ok",
    "output": {
-    "considered": 532,
+    "considered": 520,
     "excluded": [
      {
       "name": "Cafe Mason",
       "why": [
-       "listed hours '06:00-14:30' say closed Sat Dec 12, 6:00 PM"
+       "listed hours '06:30-14:30' say closed Sat Dec 12, 6:00 PM"
       ]
      },
      {
@@ -541,11 +556,7 @@
     "top": [
      [
       "Absinthe Brasserie & Bar",
-      5.5
-     ],
-     [
-      "Chez Maman",
-      5.5
+      4.0
      ],
      [
       "Bouche",
@@ -557,6 +568,10 @@
      ],
      [
       "Chapeau!",
+      4.0
+     ],
+     [
+      "Chez Maman",
       4.0
      ],
      [
@@ -596,104 +611,203 @@
       2.5
      ],
      [
-      "Bella Trattoria",
-      2.5
-     ],
-     [
-      "Biscuits & Blues",
-      2.5
-     ],
-     [
       "Blue Barn Cole Valley",
       2.5
      ],
      [
-      "Brenda's Meat & Three",
+      "Cybelle's Front Room",
       2.5
      ],
      [
-      "Cantina Los Mayos",
+      "Espetus Churrascaria",
       2.5
      ],
      [
-      "Cha Cha Cha",
+      "Fiore Caff\u00e8",
+      2.5
+     ],
+     [
+      "Fiorella Sunset",
+      2.5
+     ],
+     [
+      "Giola Pizzeria",
       2.5
      ]
     ]
    },
-   "latency_ms": 16.3
+   "latency_ms": 15.5
   },
   {
-   "id": "b5f36b4a",
-   "parent": "4067eea5",
+   "id": "66c5ad9c",
+   "parent": "ce8e5abb",
    "name": "look_further_cuisine",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 19.7,
+   "start_ms": 18.8,
    "found": [
     "Absinthe Brasserie & Bar",
-    "Chez Maman",
-    "Bouche"
+    "Bouche",
+    "Caf\u00e9 de la Presse"
    ],
    "km": 8.0
   },
   {
-   "id": "fdffb42f",
-   "parent": "4067eea5",
+   "id": "c602c1ef",
+   "parent": "ce8e5abb",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 19.7,
+   "start_ms": 18.8,
    "input": {
     "candidates": [
      "Absinthe Brasserie & Bar",
-     "Chez Maman",
      "Bouche",
-     "Dim the Way",
+     "Caf\u00e9 de la Presse",
      "Fiore Caff\u00e8",
-     "Nute's",
      "Zante Pizza & Indian Cuisine",
      "Ay Caray Taqueria",
      "B&W Kitchen",
      "Chacho Sushi",
-     "El Pollo Supremo"
+     "El Pollo Supremo",
+     "Media Cancha Restaurante",
+     "Teazzert Pho You"
     ]
    },
    "status": "ok",
    "output": {
     "web_needed_for": {
+     "Absinthe Brasserie & Bar": [
+      "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10))"
+     ],
      "Bouche": [
       "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' (last checked date unknown))"
      ],
+     "Caf\u00e9 de la Presse": [
+      "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' (last checked 2026-04-25))"
+     ],
      "Ay Caray Taqueria": [
       "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Su 10:00-20:00' (last checked date unknown))"
-     ],
-     "B&W Kitchen": [
-      "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu-Su 10:30-14:30,16:30-21:30' (last checked date unknown))"
-     ],
-     "Chacho Sushi": [
-      "hours: stale_kb (open Sat Dec 12, 6:00 PM per listed hours 'Mo-Th 11:00-15:00,16:30-22:00; Fr 11:00-15:00,16:30-22:30; Sa 11:00-22:30; Su 11:00-22:00' (last checked date unknown))"
      ]
     },
     "kb_enough_for": [
-     "Absinthe Brasserie & Bar",
-     "Chez Maman",
-     "Dim the Way",
      "Fiore Caff\u00e8",
-     "Nute's",
      "Zante Pizza & Indian Cuisine"
     ]
    },
    "latency_ms": 0.0
   },
   {
-   "id": "c043c15a",
-   "parent": "4067eea5",
+   "id": "f1fc742f",
+   "parent": "ce8e5abb",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 20.1,
+   "start_ms": 19.3,
+   "input": {
+    "restaurant": "Absinthe Brasserie & Bar",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 2
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "5341940d",
+   "parent": "f1fc742f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 19.3,
+   "input": {
+    "query": "\"Absinthe Brasserie & Bar\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "2e548f9a",
+   "parent": "f1fc742f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 19.5,
+   "input": {
+    "url": "https://www.absinthe.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "23d753db",
+   "parent": "f1fc742f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 19.5,
+   "input": {
+    "url": "https://www.absinthe.com/menus/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "54dc68ab",
+   "parent": "ce8e5abb",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 19.7,
    "input": {
     "restaurant": "Bouche",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "6a28a733",
+   "parent": "54dc68ab",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 19.7,
+   "input": {
+    "query": "\"Bouche\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "99ad4077",
+   "parent": "54dc68ab",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 19.8,
+   "input": {
+    "url": "https://www.bouchesf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.3
+  },
+  {
+   "id": "1a562ae0",
+   "parent": "ce8e5abb",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 19.9,
+   "input": {
+    "restaurant": "Caf\u00e9 de la Presse",
     "need": [
      "hours"
     ]
@@ -706,37 +820,37 @@
    "latency_ms": 0.2
   },
   {
-   "id": "15446f2f",
-   "parent": "c043c15a",
+   "id": "a820983d",
+   "parent": "1a562ae0",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 20.1,
+   "start_ms": 19.9,
    "input": {
-    "query": "\"Bouche\" San Francisco hours"
+    "query": "\"Caf\u00e9 de la Presse\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
    "latency_ms": 0.1
   },
   {
-   "id": "e08f9b61",
-   "parent": "c043c15a",
+   "id": "6873cf78",
+   "parent": "1a562ae0",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 20.3,
+   "start_ms": 20.0,
    "input": {
-    "url": "https://www.bouchesf.com/"
+    "url": "https://www.cafedelapresse.com/"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.0
   },
   {
-   "id": "efe7826d",
-   "parent": "4067eea5",
+   "id": "f6a94870",
+   "parent": "ce8e5abb",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 20.4,
+   "start_ms": 20.2,
    "input": {
     "restaurant": "Ay Caray Taqueria",
     "need": [
@@ -751,24 +865,24 @@
    "latency_ms": 0.1
   },
   {
-   "id": "797f7f46",
-   "parent": "efe7826d",
+   "id": "cec4c7cb",
+   "parent": "f6a94870",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 20.5,
+   "start_ms": 20.2,
    "input": {
     "query": "\"Ay Caray Taqueria\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "bc37daf3",
-   "parent": "efe7826d",
+   "id": "37dbfe96",
+   "parent": "f6a94870",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 20.5,
+   "start_ms": 20.3,
    "input": {
     "url": "https://www.instagram.com/taqueriaaycaray/"
    },
@@ -777,133 +891,43 @@
    "latency_ms": 0.0
   },
   {
-   "id": "c1ea82f7",
-   "parent": "4067eea5",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 20.6,
-   "input": {
-    "restaurant": "B&W Kitchen",
-    "need": [
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "72a478e2",
-   "parent": "c1ea82f7",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 20.6,
-   "input": {
-    "query": "\"B&W Kitchen\" San Francisco hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.0
-  },
-  {
-   "id": "8f6d3db3",
-   "parent": "c1ea82f7",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 20.7,
-   "input": {
-    "url": "http://bwkitchensf.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "c9db72d3",
-   "parent": "4067eea5",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 20.8,
-   "input": {
-    "restaurant": "Chacho Sushi",
-    "need": [
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "c8d76d48",
-   "parent": "c9db72d3",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 20.8,
-   "input": {
-    "query": "\"Chacho Sushi\" San Francisco hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.0
-  },
-  {
-   "id": "e97e0dfd",
-   "parent": "c9db72d3",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 20.9,
-   "input": {
-    "url": "https://www.chachosushi.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "84e18e76",
-   "parent": "4067eea5",
+   "id": "fbadad06",
+   "parent": "ce8e5abb",
    "name": "selector",
    "kind": "step",
-   "start_ms": 21.1,
+   "start_ms": 20.5,
    "input": {
     "ranked": [
      "Absinthe Brasserie & Bar",
-     "Chez Maman",
      "Bouche",
-     "Dim the Way",
+     "Caf\u00e9 de la Presse",
      "Fiore Caff\u00e8",
-     "Nute's",
      "Zante Pizza & Indian Cuisine",
      "Ay Caray Taqueria",
      "B&W Kitchen",
      "Chacho Sushi",
-     "El Pollo Supremo"
+     "El Pollo Supremo",
+     "Media Cancha Restaurante",
+     "Teazzert Pho You"
     ]
    },
    "status": "ok",
    "output": {
     "picks": [
      "Absinthe Brasserie & Bar",
-     "Chez Maman",
-     "Bouche"
+     "Bouche",
+     "Caf\u00e9 de la Presse"
     ],
     "declined": null
    },
    "latency_ms": 0.0
   },
   {
-   "id": "b2fe67b3",
-   "parent": "4067eea5",
+   "id": "88f98522",
+   "parent": "ce8e5abb",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 21.1,
+   "start_ms": 20.6,
    "input": {
     "group": {
      "size": 4,
@@ -927,38 +951,17 @@
       "website": "https://www.absinthe.com/",
       "why": [
        "further out in Hayes Valley (about 6 km away)",
-       "matches cuisine",
-       "open at that time per listed hours"
+       "matches cuisine"
       ],
       "checks": {
        "hours": {
-        "status": "confirmed_kb",
-        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-We,Su 17:00-21:00; Th-Sa 17:00-22:00'"
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10); web check found nothing"
        }
       },
-      "not_confirmed": []
-     },
-     {
-      "name": "Chez Maman",
-      "neighborhood": "Hayes Valley",
-      "cuisines": [
-       "american",
-       "french"
-      ],
-      "phone": "+1 415-355-9067",
-      "website": "http://www.chezmamansf.com/",
-      "why": [
-       "further out in Hayes Valley (about 6 km away)",
-       "matches cuisine",
-       "open at that time per listed hours"
-      ],
-      "checks": {
-       "hours": {
-        "status": "confirmed_kb",
-        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 11:30-22:00; Sa, Su 10:30-22:00'"
-       }
-      },
-      "not_confirmed": []
+      "not_confirmed": [
+       "hours that day"
+      ]
      },
      {
       "name": "Bouche",
@@ -981,6 +984,28 @@
       "not_confirmed": [
        "hours that day"
       ]
+     },
+     {
+      "name": "Caf\u00e9 de la Presse",
+      "neighborhood": "Union Square",
+      "cuisines": [
+       "french"
+      ],
+      "phone": "+1 415-398-2680",
+      "website": "https://www.cafedelapresse.com/",
+      "why": [
+       "further out in Union Square (about 7 km away)",
+       "matches cuisine"
+      ],
+      "checks": {
+       "hours": {
+        "status": "stale_kb",
+        "detail": "open Sat Dec 12, 6:00 PM per listed hours 'Mo off; Tu,We 08:00-18:30; Th,Fr,Sa 08:00-20:00; Su 08:00-16:00' (last checked 2026-04-25); web check found nothing"
+       }
+      },
+      "not_confirmed": [
+       "hours that day"
+      ]
      }
     ],
     "nothing_fits": null,
@@ -992,18 +1017,18 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Absinthe Brasserie & Bar (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine; open at that time per listed hours.\nBackup: Chez Maman (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine.\nBackup: Bouche (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nI looked beyond Excelsior because nothing there serves French food.\nFor Bouche I couldn't confirm hours that day. Call +1 415-956-0396 before you go."
+    "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Absinthe Brasserie & Bar (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine.\nBackup: Bouche (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nBackup: Caf\u00e9 de la Presse (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nI looked beyond Excelsior because nothing there serves French food.\nI couldn't confirm hours that day for these, so call ahead: Absinthe Brasserie & Bar +1 415-551-1590; Bouche +1 415-956-0396; Caf\u00e9 de la Presse +1 415-398-2680."
    },
-   "latency_ms": 11.5
+   "latency_ms": 11.0
   },
   {
-   "id": "2806ea1e",
-   "parent": "b2fe67b3",
+   "id": "ce2e6efe",
+   "parent": "88f98522",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 21.2,
+   "start_ms": 20.7,
    "input": {
-    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Excelsior\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Absinthe Brasserie & Bar\",\n   \"neighborhood\": \"Hayes Valley\",\n   \"cuisines\": [\n    \"french\",\n    \"american\"\n   ],\n   \"phone\": \"+1 415-551-1590\",\n   \"website\": \"https://www.absinthe.com/\",\n   \"why\": [\n    \"further out in Hayes Valley (about 6 km away)\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Mo-We,Su 17:00-21:00; Th-Sa 17:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Chez Maman\",\n   \"neighborhood\": \"Hayes Valley\",\n   \"cuisines\": [\n    \"american\",\n    \"french\"\n   ],\n   \"phone\": \"+1 415-355-9067\",\n   \"website\": \"http://www.chezmamansf.com/\",\n   \"why\": [\n    \"further out in Hayes Valley (about 6 km away)\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 11:30-22:00; Sa, Su 10:30-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Bouche\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-956-0396\",\n   \"website\": \"https://www.b"
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Excelsior\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Absinthe Brasserie & Bar\",\n   \"neighborhood\": \"Hayes Valley\",\n   \"cuisines\": [\n    \"french\",\n    \"american\"\n   ],\n   \"phone\": \"+1 415-551-1590\",\n   \"website\": \"https://www.absinthe.com/\",\n   \"why\": [\n    \"further out in Hayes Valley (about 6 km away)\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'We-Sa 11:30-22:00,Su 11:00-21:00' (last checked 2026-05-10); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Bouche\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-956-0396\",\n   \"website\": \"https://www.bouchesf.com/\",\n   \"why\": [\n    \"further out in Union Square (about 7 km away)\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 17:00-21:30; Sa,Su 17:00-22:30' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Caf\\u00e9 de la Presse\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\":"
    },
    "status": "skipped",
    "model": "claude-sonnet-5-5",
@@ -1013,10 +1038,10 @@
   }
  ],
  "meta": {
-  "trace_id": "730df3321214",
-  "latency_ms": 33,
+  "trace_id": "e4f6ba13bcb7",
+  "latency_ms": 32,
   "web_mode": "replay",
-  "web_calls": 8,
+  "web_calls": 9,
   "models_used": [],
   "llm_enabled": false,
   "cost_usd": 0,

@@ -60,7 +60,7 @@
       "detail": "listed as vegetarian",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-07-17"
      },
      {
       "field": "hours",
@@ -68,7 +68,7 @@
       "detail": "open Mon Dec 14, 7:00 PM per listed hours 'Mo,We-Th 11:00-20:00; Tu off; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-07-17"
      }
     ]
    },
@@ -106,7 +106,7 @@
       "detail": "listed as vegetarian",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-19"
      },
      {
       "field": "hours",
@@ -114,7 +114,7 @@
       "detail": "open Mon Dec 14, 7:00 PM per listed hours '11:00-22:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-19"
      }
     ]
    },
@@ -212,7 +212,7 @@
  ],
  "trace": [
   {
-   "id": "e960ff86",
+   "id": "c416a17d",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -234,11 +234,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 20.0
+   "latency_ms": 18.6
   },
   {
-   "id": "91bc4c40",
-   "parent": "e960ff86",
+   "id": "62fb1595",
+   "parent": "c416a17d",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -280,8 +280,8 @@
    "latency_ms": 0.3
   },
   {
-   "id": "96b913b6",
-   "parent": "e960ff86",
+   "id": "81d210cb",
+   "parent": "c416a17d",
    "name": "retriever",
    "kind": "agent",
    "start_ms": 0.4,
@@ -299,7 +299,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 33,
+    "considered": 31,
     "excluded": [
      {
       "name": "Inle Burmese Cuisine",
@@ -323,18 +323,6 @@
       "name": "Koo",
       "why": [
        "listed hours 'Tu-Th 17:30-22:00, Fr-Sa 17:30-22:30, Su 17:30-21:30' say closed Mon Dec 14, 7:00 PM"
-      ]
-     },
-     {
-      "name": "Manna Korean Cuisine",
-      "why": [
-       "listed hours 'Tu-Su 11:30-21:00; Mo off' say closed Mon Dec 14, 7:00 PM"
-      ]
-     },
-     {
-      "name": "New Eritrea Restaurant",
-      "why": [
-       "listed hours 'Tu-Sa 16:00-22:00; Su 16:00-21:00' say closed Mon Dec 14, 7:00 PM"
       ]
      },
      {
@@ -376,14 +364,6 @@
       7.5
      ],
      [
-      "Mini Potstickers",
-      7.5
-     ],
-     [
-      "Rose Indian Cusine",
-      7.5
-     ],
-     [
       "Underdogs Tres",
       7.5
      ],
@@ -394,24 +374,32 @@
      [
       "InoVino",
       6.5
+     ],
+     [
+      "CSK Kitchen",
+      6.0
+     ],
+     [
+      "Mini Potstickers",
+      6.0
      ]
     ]
    },
    "latency_ms": 1.4
   },
   {
-   "id": "fa41c2ef",
-   "parent": "e960ff86",
+   "id": "8f05e3e1",
+   "parent": "c416a17d",
    "name": "widen_area",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 1.9,
+   "start_ms": 1.8,
    "reason": "nothing there serves Burmese food"
   },
   {
-   "id": "c80f85ee",
-   "parent": "e960ff86",
+   "id": "6e810441",
+   "parent": "c416a17d",
    "name": "retriever",
    "kind": "agent",
    "start_ms": 1.9,
@@ -439,7 +427,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 175,
+    "considered": 169,
     "excluded": [
      {
       "name": "Inle Burmese Cuisine",
@@ -451,13 +439,6 @@
       "name": "Kate's Kitchen",
       "why": [
        "listed hours 'Mo 09:00-14:45; Tu-Fr 08:00-14:45; Sa-Su 08:30-15:45' say closed Mon Dec 14, 7:00 PM"
-      ]
-     },
-     {
-      "name": "Memphis Minnie's BBQ Joint",
-      "why": [
-       "listed as not vegetarian",
-       "listed hours 'Mo off; Tu-Sa 11:00-22:00; Su 11:00-21:00' say closed Mon Dec 14, 7:00 PM"
       ]
      },
      {
@@ -531,6 +512,12 @@
       "why": [
        "listed hours 'Tu-Su 16:00-21:00; Tu-Su 11:30-14:30' say closed Mon Dec 14, 7:00 PM"
       ]
+     },
+     {
+      "name": "4505 Burgers & BBQ",
+      "why": [
+       "listed as not vegetarian"
+      ]
      }
     ],
     "top": [
@@ -547,14 +534,6 @@
       7.5
      ],
      [
-      "Mini Potstickers",
-      7.5
-     ],
-     [
-      "Rose Indian Cusine",
-      7.5
-     ],
-     [
       "Underdogs Tres",
       7.5
      ],
@@ -565,27 +544,35 @@
      [
       "Mandalay",
       7.0
+     ],
+     [
+      "Abu Salim Middle Eastern Grill",
+      6.5
+     ],
+     [
+      "Blue Barn Cole Valley",
+      6.5
      ]
     ]
    },
-   "latency_ms": 5.8
+   "latency_ms": 5.3
   },
   {
-   "id": "30fb3e2e",
-   "parent": "e960ff86",
+   "id": "423d813f",
+   "parent": "c416a17d",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 7.9,
+   "start_ms": 7.3,
    "input": {
     "candidates": [
      "Cybelle's Front Room",
      "Gurung Kitchen",
      "Marnee Thai",
-     "Mini Potstickers",
-     "Rose Indian Cusine",
      "Underdogs Tres",
      "B Star",
-     "Mandalay"
+     "Mandalay",
+     "Abu Salim Middle Eastern Grill",
+     "Blue Barn Cole Valley"
     ]
    },
    "status": "ok",
@@ -604,19 +591,19 @@
      "Cybelle's Front Room",
      "Gurung Kitchen",
      "Marnee Thai",
-     "Mini Potstickers",
-     "Rose Indian Cusine",
-     "Underdogs Tres"
+     "Underdogs Tres",
+     "Abu Salim Middle Eastern Grill",
+     "Blue Barn Cole Valley"
     ]
    },
    "latency_ms": 0.0
   },
   {
-   "id": "e21dd0bf",
-   "parent": "e960ff86",
+   "id": "83d8d12b",
+   "parent": "c416a17d",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.2,
+   "start_ms": 7.6,
    "input": {
     "restaurant": "B Star",
     "need": [
@@ -632,11 +619,11 @@
    "latency_ms": 0.2
   },
   {
-   "id": "cdf7a0d1",
-   "parent": "e21dd0bf",
+   "id": "5824d62d",
+   "parent": "83d8d12b",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 7.7,
    "input": {
     "query": "\"B Star\" San Francisco vegetarian hours"
    },
@@ -645,11 +632,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "83272a33",
-   "parent": "e21dd0bf",
+   "id": "434944e8",
+   "parent": "83d8d12b",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.4,
+   "start_ms": 7.8,
    "input": {
     "url": "https://www.bstarbar.com/"
    },
@@ -658,11 +645,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "ce0ef96e",
-   "parent": "e960ff86",
+   "id": "c1a6f2cc",
+   "parent": "c416a17d",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.5,
+   "start_ms": 8.0,
    "input": {
     "restaurant": "Mandalay",
     "need": [
@@ -678,11 +665,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "637fb5f7",
-   "parent": "ce0ef96e",
+   "id": "e9941f40",
+   "parent": "c1a6f2cc",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.6,
+   "start_ms": 8.0,
    "input": {
     "query": "\"Mandalay\" San Francisco vegetarian hours"
    },
@@ -691,11 +678,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "87b8b2d9",
-   "parent": "ce0ef96e",
+   "id": "b74f3bc0",
+   "parent": "c1a6f2cc",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.6,
+   "start_ms": 8.1,
    "input": {
     "url": "https://www.mandalaysf.com/"
    },
@@ -704,29 +691,29 @@
    "latency_ms": 0.0
   },
   {
-   "id": "c0cf987b",
-   "parent": "e960ff86",
+   "id": "59572dd8",
+   "parent": "c416a17d",
    "name": "cuisine_slot",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 8.8,
+   "start_ms": 8.2,
    "added": "B Star"
   },
   {
-   "id": "c255e9f6",
-   "parent": "e960ff86",
+   "id": "b1005496",
+   "parent": "c416a17d",
    "name": "selector",
    "kind": "step",
-   "start_ms": 8.8,
+   "start_ms": 8.3,
    "input": {
     "ranked": [
      "Cybelle's Front Room",
      "Gurung Kitchen",
      "Marnee Thai",
-     "Mini Potstickers",
-     "Rose Indian Cusine",
      "Underdogs Tres",
+     "Abu Salim Middle Eastern Grill",
+     "Blue Barn Cole Valley",
      "B Star",
      "Mandalay"
     ]
@@ -743,11 +730,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "0f3a08b9",
-   "parent": "e960ff86",
+   "id": "19d1dd8a",
+   "parent": "c416a17d",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 8.9,
+   "start_ms": 8.3,
    "input": {
     "group": {
      "size": 2,
@@ -861,14 +848,14 @@
     "source": "template",
     "message": "For 2 in Inner Sunset on Mon Dec 14 at 7:00 PM, my first choice is Cybelle's Front Room (Inner Sunset): in Inner Sunset; vegetarian listed; open at that time per listed hours.\nBackup: Gurung Kitchen (Inner Sunset): in Inner Sunset; vegetarian listed.\nBackup: B Star (Inner Richmond): nearby in Inner Richmond; matches cuisine.\nI looked beyond Inner Sunset because nothing there serves Burmese food.\nFor B Star I couldn't confirm vegetarian options, hours that day. Call +1 415-933-9900 before you go."
    },
-   "latency_ms": 11.1
+   "latency_ms": 10.3
   },
   {
-   "id": "f32e6df5",
-   "parent": "0f3a08b9",
+   "id": "59cd05a7",
+   "parent": "19d1dd8a",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 9.0,
+   "start_ms": 8.4,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Inner Sunset\",\n  \"date\": \"2026-12-14\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Cybelle's Front Room\",\n   \"neighborhood\": \"Inner Sunset\",\n   \"cuisines\": [\n    \"regional\",\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-665-8088\",\n   \"website\": \"https://cybellesfrontroom.com\",\n   \"why\": [\n    \"in Inner Sunset\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Mon Dec 14, 7:00 PM per listed hours 'Mo,We-Th 11:00-20:00; Tu off; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Gurung Kitchen\",\n   \"neighborhood\": \"Inner Sunset\",\n   \"cuisines\": [\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-379-4674\",\n   \"website\": \"https://gurungkitchensf.com/\",\n   \"why\": [\n    \"in Inner Sunset\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"det"
    },
@@ -880,8 +867,8 @@
   }
  ],
  "meta": {
-  "trace_id": "43c6da893e57",
-  "latency_ms": 20,
+  "trace_id": "489e115351de",
+  "latency_ms": 19,
   "web_mode": "replay",
   "web_calls": 4,
   "models_used": [],

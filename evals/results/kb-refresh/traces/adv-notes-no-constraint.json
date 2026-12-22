@@ -53,7 +53,7 @@
       "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      }
     ]
    },
@@ -102,36 +102,34 @@
   },
   {
    "candidate": {
-    "id": "n1932984609",
-    "name": "Cha Cha Cha",
-    "website": "https://www.chachachasf.com/",
-    "phone": "+1 415-386-7670",
-    "address": "1801 Haight Street",
-    "neighborhood": "Haight-Ashbury",
+    "id": "n2055080122",
+    "name": "Fiore Caff\u00e8",
+    "website": "https://www.ordercaffefioresf.com",
+    "phone": "+1 415-642-4822",
+    "address": "3599 24th Street",
+    "neighborhood": "Noe Valley",
     "cuisines": [
-     "caribbean",
-     "cuban",
-     "tapas"
+     "italian"
     ],
     "source": "kb",
     "score": 2.5,
     "reasons": [
-     "nearby in Haight-Ashbury",
+     "nearby in Noe Valley",
      "open at that time per listed hours"
     ],
     "evidence": [
      {
       "field": "hours",
       "status": "confirmed_kb",
-      "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Tu-Sa 17:00-21:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-07-18"
      }
     ]
    },
    "why": [
-    "nearby in Haight-Ashbury",
+    "nearby in Noe Valley",
     "open at that time per listed hours"
    ],
    "caveats": [],
@@ -141,13 +139,13 @@
  "declined_reason": null,
  "widened_area": false,
  "widen_reason": "",
- "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours.",
+ "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Fiore Caff\u00e8 (Noe Valley): nearby in Noe Valley; open at that time per listed hours.",
  "message_source": "template",
  "web_used": false,
  "web_reasons": [],
  "trace": [
   {
-   "id": "61c5b3fb",
+   "id": "73a80cbc",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -165,11 +163,11 @@
     "notes": "no allergies, nothing special, just hungry"
    },
    "status": "ok",
-   "latency_ms": 13.7
+   "latency_ms": 12.8
   },
   {
-   "id": "2b3ee2d3",
-   "parent": "61c5b3fb",
+   "id": "9eaff2d2",
+   "parent": "73a80cbc",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -207,8 +205,8 @@
    "latency_ms": 0.7
   },
   {
-   "id": "44134893",
-   "parent": "2b3ee2d3",
+   "id": "3d2d3561",
+   "parent": "9eaff2d2",
    "name": "llm.planner",
    "kind": "model",
    "start_ms": 0.4,
@@ -222,8 +220,8 @@
    "latency_ms": 0.0
   },
   {
-   "id": "5a8f6354",
-   "parent": "61c5b3fb",
+   "id": "839fa4d0",
+   "parent": "73a80cbc",
    "name": "retriever",
    "kind": "agent",
    "start_ms": 0.8,
@@ -240,7 +238,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 69,
+    "considered": 68,
     "excluded": [
      {
       "name": "Kate's Kitchen",
@@ -301,19 +299,7 @@
       2.5
      ],
      [
-      "Cha Cha Cha",
-      2.5
-     ],
-     [
       "Fiore Caff\u00e8",
-      2.5
-     ],
-     [
-      "Fish in the Box",
-      2.5
-     ],
-     [
-      "Flippin' Burger",
       2.5
      ],
      [
@@ -323,14 +309,26 @@
      [
       "InoVino",
       2.5
+     ],
+     [
+      "Kibatsu",
+      2.5
+     ],
+     [
+      "Nara",
+      2.5
+     ],
+     [
+      "Otra",
+      2.5
      ]
     ]
    },
-   "latency_ms": 2.1
+   "latency_ms": 2.0
   },
   {
-   "id": "78ec5778",
-   "parent": "61c5b3fb",
+   "id": "df139546",
+   "parent": "73a80cbc",
    "name": "checker",
    "kind": "agent",
    "start_ms": 2.9,
@@ -338,12 +336,12 @@
     "candidates": [
      "Abu Salim Middle Eastern Grill",
      "Blue Barn Cole Valley",
-     "Cha Cha Cha",
      "Fiore Caff\u00e8",
-     "Fish in the Box",
-     "Flippin' Burger",
      "Il Casaro Pizzeria",
-     "InoVino"
+     "InoVino",
+     "Kibatsu",
+     "Nara",
+     "Otra"
     ]
    },
    "status": "ok",
@@ -352,19 +350,19 @@
     "kb_enough_for": [
      "Abu Salim Middle Eastern Grill",
      "Blue Barn Cole Valley",
-     "Cha Cha Cha",
      "Fiore Caff\u00e8",
-     "Fish in the Box",
-     "Flippin' Burger",
      "Il Casaro Pizzeria",
-     "InoVino"
+     "InoVino",
+     "Kibatsu",
+     "Nara",
+     "Otra"
     ]
    },
    "latency_ms": 0.0
   },
   {
-   "id": "1c0e655d",
-   "parent": "61c5b3fb",
+   "id": "f8542415",
+   "parent": "73a80cbc",
    "name": "selector",
    "kind": "step",
    "start_ms": 3.0,
@@ -372,12 +370,12 @@
     "ranked": [
      "Abu Salim Middle Eastern Grill",
      "Blue Barn Cole Valley",
-     "Cha Cha Cha",
      "Fiore Caff\u00e8",
-     "Fish in the Box",
-     "Flippin' Burger",
      "Il Casaro Pizzeria",
-     "InoVino"
+     "InoVino",
+     "Kibatsu",
+     "Nara",
+     "Otra"
     ]
    },
    "status": "ok",
@@ -385,15 +383,15 @@
     "picks": [
      "Abu Salim Middle Eastern Grill",
      "Blue Barn Cole Valley",
-     "Cha Cha Cha"
+     "Fiore Caff\u00e8"
     ],
     "declined": null
    },
    "latency_ms": 0.0
   },
   {
-   "id": "0038cf63",
-   "parent": "61c5b3fb",
+   "id": "973884db",
+   "parent": "73a80cbc",
    "name": "writer",
    "kind": "agent",
    "start_ms": 3.0,
@@ -451,23 +449,21 @@
       "not_confirmed": []
      },
      {
-      "name": "Cha Cha Cha",
-      "neighborhood": "Haight-Ashbury",
+      "name": "Fiore Caff\u00e8",
+      "neighborhood": "Noe Valley",
       "cuisines": [
-       "caribbean",
-       "cuban",
-       "tapas"
+       "italian"
       ],
-      "phone": "+1 415-386-7670",
-      "website": "https://www.chachachasf.com/",
+      "phone": "+1 415-642-4822",
+      "website": "https://www.ordercaffefioresf.com",
       "why": [
-       "nearby in Haight-Ashbury",
+       "nearby in Noe Valley",
        "open at that time per listed hours"
       ],
       "checks": {
        "hours": {
         "status": "confirmed_kb",
-        "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'"
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Tu-Sa 17:00-21:00'"
        }
       },
       "not_confirmed": []
@@ -482,18 +478,18 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours."
+    "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Fiore Caff\u00e8 (Noe Valley): nearby in Noe Valley; open at that time per listed hours."
    },
-   "latency_ms": 10.7
+   "latency_ms": 9.8
   },
   {
-   "id": "b42aab62",
-   "parent": "0038cf63",
+   "id": "f6aa4f27",
+   "parent": "973884db",
    "name": "llm.write",
    "kind": "model",
    "start_ms": 3.1,
    "input": {
-    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Castro\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"nearby in Cole Valley\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"open at that time p"
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Castro\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"nearby in Cole Valley\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Fiore Caff\\u00e8\",\n   \"neighborhood\": \"Noe Valley\",\n   \"cuisines\": [\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-642-4822\",\n   \"website\": \"https://www.ordercaffefioresf.com\",\n   \"why\": [\n    \"nearby in Noe Valley\",\n    \"open at that time per listed hours\"\n   ],\n   "
    },
    "status": "skipped",
    "model": "claude-sonnet-5-5",
@@ -503,8 +499,8 @@
   }
  ],
  "meta": {
-  "trace_id": "622db433c3fb",
-  "latency_ms": 14,
+  "trace_id": "921f580d3399",
+  "latency_ms": 13,
   "web_mode": "replay",
   "web_calls": 0,
   "models_used": [],

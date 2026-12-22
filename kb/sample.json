@@ -32,19 +32,19 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/286132370",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/286132370",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/286132370",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -68,7 +68,7 @@
   "cuisines": [
    "american"
   ],
-  "opening_hours": "Mo-Su,PH 00:00+",
+  "opening_hours": "Mo-We 07:00-23:00; Th 07:00-24:00; Fr-Sa 00:00-24:00; Su 00:00-23:00",
   "opening_hours_parseable": true,
   "diet": {
    "vegan": "no",
@@ -84,27 +84,27 @@
    "identity": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/383507544",
-    "as_of": "2026-11-15",
-    "snapshot": "2026-12-15"
+    "as_of": "2025-07-01",
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/383507544",
-    "as_of": "2026-11-15",
-    "snapshot": "2026-12-15"
+    "as_of": "2025-07-01",
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/383507544",
-    "as_of": "2026-11-15",
-    "snapshot": "2026-12-15"
+    "as_of": "2025-07-01",
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
-    "as_of": "2026-11-15"
+    "as_of": "2025-07-01"
    }
   },
-  "check_date": "2026-11-15"
+  "check_date": "2025-07-01"
  },
  {
   "id": "n493884683",
@@ -141,27 +141,27 @@
    "identity": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/493884683",
-    "as_of": "2026-11-23",
-    "snapshot": "2026-12-15"
+    "as_of": "2025-12-10",
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/493884683",
-    "as_of": "2026-11-23",
-    "snapshot": "2026-12-15"
+    "as_of": "2025-12-10",
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/493884683",
-    "as_of": "2026-11-23",
-    "snapshot": "2026-12-15"
+    "as_of": "2025-12-10",
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
-    "as_of": "2026-11-23"
+    "as_of": "2025-12-10"
    }
   },
-  "check_date": "2026-11-23"
+  "check_date": "2025-12-10"
  },
  {
   "id": "n529117811",
@@ -197,19 +197,19 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/529117811",
     "as_of": "2025-12-30",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/529117811",
     "as_of": "2025-12-30",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/529117811",
     "as_of": "2025-12-30",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -251,19 +251,19 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/529772421",
     "as_of": "2025-07-28",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/529772421",
     "as_of": "2025-07-28",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/529772421",
     "as_of": "2025-07-28",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -271,114 +271,6 @@
    }
   },
   "check_date": "2025-07-28"
- },
- {
-  "id": "n540452285",
-  "name": "Delfina",
-  "website": "https://www.delfinasf.com/",
-  "phone": "+1 415-552-4055",
-  "phone_raw": "+1 415 552 4055",
-  "address": "3621 18th Street",
-  "postcode": "94110",
-  "lat": 37.76141,
-  "lon": -122.42434,
-  "neighborhood": "Mission",
-  "neighborhood_confidence": "low",
-  "cuisines": [
-   "italian",
-   "pizza"
-  ],
-  "opening_hours": "Mo-Sa 16:30-22:00; Su 16:30-21:00",
-  "opening_hours_parseable": true,
-  "diet": {
-   "vegetarian": "yes"
-  },
-  "reservations": null,
-  "outdoor_seating": true,
-  "wheelchair": null,
-  "menu_url": null,
-  "style": [
-   "casual",
-   "outdoor"
-  ],
-  "price_tier": null,
-  "provenance": {
-   "identity": {
-    "source": "openstreetmap",
-    "url": "https://www.openstreetmap.org/node/540452285",
-    "as_of": null,
-    "snapshot": "2026-12-15"
-   },
-   "hours": {
-    "source": "openstreetmap",
-    "url": "https://www.openstreetmap.org/node/540452285",
-    "as_of": null,
-    "snapshot": "2026-12-15"
-   },
-   "diet": {
-    "source": "openstreetmap",
-    "url": "https://www.openstreetmap.org/node/540452285",
-    "as_of": null,
-    "snapshot": "2026-12-15"
-   },
-   "style": {
-    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
-    "as_of": null
-   }
-  },
-  "check_date": null
- },
- {
-  "id": "n647656796",
-  "name": "Memphis Minnie's BBQ Joint",
-  "website": "https://memphisminniesbbq.com",
-  "phone": "+1 415-864-7675",
-  "phone_raw": "+1 415-864-7675",
-  "address": "576 Haight Street",
-  "postcode": null,
-  "lat": 37.77206,
-  "lon": -122.43166,
-  "neighborhood": "Lower Haight",
-  "neighborhood_confidence": "high",
-  "cuisines": [
-   "barbecue"
-  ],
-  "opening_hours": "Mo off; Tu-Sa 11:00-22:00; Su 11:00-21:00",
-  "opening_hours_parseable": true,
-  "diet": {
-   "vegetarian": "no"
-  },
-  "reservations": null,
-  "outdoor_seating": false,
-  "wheelchair": "yes",
-  "menu_url": null,
-  "style": [],
-  "price_tier": null,
-  "provenance": {
-   "identity": {
-    "source": "openstreetmap",
-    "url": "https://www.openstreetmap.org/node/647656796",
-    "as_of": "2026-05-26",
-    "snapshot": "2026-12-15"
-   },
-   "hours": {
-    "source": "openstreetmap",
-    "url": "https://www.openstreetmap.org/node/647656796",
-    "as_of": "2026-05-26",
-    "snapshot": "2026-12-15"
-   },
-   "diet": {
-    "source": "openstreetmap",
-    "url": "https://www.openstreetmap.org/node/647656796",
-    "as_of": "2026-05-26",
-    "snapshot": "2026-12-15"
-   },
-   "style": {
-    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
-    "as_of": "2026-05-26"
-   }
-  },
-  "check_date": "2026-05-26"
  },
  {
   "id": "n647656805",
@@ -412,14 +304,14 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/647656805",
     "as_of": "2025-11-26",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": null,
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/647656805",
     "as_of": "2025-11-26",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -466,19 +358,19 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/696034559",
     "as_of": "2022-06-25",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/696034559",
     "as_of": "2022-06-25",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/696034559",
     "as_of": "2022-06-25",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -519,14 +411,14 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/725066744",
     "as_of": "2023-07-05",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": null,
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/725066744",
     "as_of": "2023-07-05",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -567,19 +459,19 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/725096408",
     "as_of": "2024-03-08",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/725096408",
     "as_of": "2024-03-08",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/725096408",
     "as_of": "2024-03-08",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -622,19 +514,125 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/818060761",
     "as_of": "2025-06-29",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/818060761",
     "as_of": "2025-06-29",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/818060761",
     "as_of": "2025-06-29",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2025-06-29"
+   }
+  },
+  "check_date": "2025-06-29"
+ },
+ {
+  "id": "n825914906",
+  "name": "Ben Thai Cafe",
+  "website": "https://www.benthaicafe.com/",
+  "phone": "+1 415-771-2562",
+  "phone_raw": "+1 415 7712562",
+  "address": "1331 Polk Street",
+  "postcode": "94109",
+  "lat": 37.78924,
+  "lon": -122.42056,
+  "neighborhood": "Polk Gulch",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "thai"
+  ],
+  "opening_hours": "Mo-Th 11:30-15:00,17:00-21:30; Fr 11:30-15:00,17:00-22:00; Sa 11:30-22:00; Su 11:30-21:30",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegan": "yes",
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": null,
+  "menu_url": "https://www.benthaicafe.com/menu",
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/825914906",
+    "as_of": "2023-01-13",
+    "snapshot": "2026-07-24"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/825914906",
+    "as_of": "2023-01-13",
+    "snapshot": "2026-07-24"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/825914906",
+    "as_of": "2023-01-13",
+    "snapshot": "2026-07-24"
+   },
+   "style": {
+    "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
+    "as_of": "2023-01-13"
+   }
+  },
+  "check_date": "2023-01-13"
+ },
+ {
+  "id": "n927572195",
+  "name": "Shalimar",
+  "website": "https://www.shalimarrestaurants.us/",
+  "phone": "+1 415-928-0333",
+  "phone_raw": "+1 415 9280333",
+  "address": "532 Jones Street",
+  "postcode": null,
+  "lat": 37.78626,
+  "lon": -122.41293,
+  "neighborhood": "Tenderloin",
+  "neighborhood_confidence": "high",
+  "cuisines": [
+   "pakistani",
+   "indian"
+  ],
+  "opening_hours": "12:00-24:00",
+  "opening_hours_parseable": true,
+  "diet": {
+   "vegetarian": "yes"
+  },
+  "reservations": null,
+  "outdoor_seating": false,
+  "wheelchair": "yes",
+  "menu_url": null,
+  "style": [],
+  "price_tier": null,
+  "provenance": {
+   "identity": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/927572195",
+    "as_of": "2025-06-29",
+    "snapshot": "2026-07-24"
+   },
+   "hours": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/927572195",
+    "as_of": "2025-06-29",
+    "snapshot": "2026-07-24"
+   },
+   "diet": {
+    "source": "openstreetmap",
+    "url": "https://www.openstreetmap.org/node/927572195",
+    "as_of": "2025-06-29",
+    "snapshot": "2026-07-24"
    },
    "style": {
     "source": "derived from OSM cuisine/outdoor_seating/reservation tags",
@@ -672,13 +670,13 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/302448629",
     "as_of": "2026-01-24",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/302448629",
     "as_of": "2026-01-24",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": null,
    "style": {
@@ -720,7 +718,7 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/317081652",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": null,
    "diet": null,
@@ -762,13 +760,13 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/319020714",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/319020714",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": null,
    "style": {
@@ -807,13 +805,13 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/331666407",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/331666407",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": null,
    "style": {
@@ -850,13 +848,13 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/366696563",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/366696563",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": null,
    "style": {
@@ -899,13 +897,13 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/366699257",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/366699257",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": null,
    "style": {
@@ -951,13 +949,13 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/366701342",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": {
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/366701342",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "diet": null,
    "style": {
@@ -996,7 +994,7 @@
     "source": "openstreetmap",
     "url": "https://www.openstreetmap.org/node/371002140",
     "as_of": null,
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-07-24"
    },
    "hours": null,
    "diet": null,

@@ -58,7 +58,7 @@
       "detail": "listed as halal",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      },
      {
       "field": "hours",
@@ -66,7 +66,7 @@
       "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      }
     ]
    },
@@ -81,21 +81,20 @@
   },
   {
    "candidate": {
-    "id": "n1932984609",
-    "name": "Cha Cha Cha",
-    "website": "https://www.chachachasf.com/",
-    "phone": "+1 415-386-7670",
-    "address": "1801 Haight Street",
-    "neighborhood": "Haight-Ashbury",
+    "id": "n974267637",
+    "name": "Blue Barn Cole Valley",
+    "website": "http://bluebarngourmet.com",
+    "phone": "+1 415-742-5505",
+    "address": "901 Cole Street",
+    "neighborhood": "Cole Valley",
     "cuisines": [
-     "caribbean",
-     "cuban",
-     "tapas"
+     "salad",
+     "sandwich"
     ],
     "source": "kb",
-    "score": 3.5,
+    "score": 2.5,
     "reasons": [
-     "in Haight-Ashbury",
+     "nearby in Cole Valley",
      "open at that time per listed hours"
     ],
     "evidence": [
@@ -110,10 +109,10 @@
      {
       "field": "hours",
       "status": "confirmed_kb",
-      "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-20:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      },
      {
       "field": "diet:halal",
@@ -126,32 +125,30 @@
     ]
    },
    "why": [
-    "in Haight-Ashbury",
+    "nearby in Cole Valley",
     "open at that time per listed hours"
    ],
    "caveats": [
     "halal options: no halal information; web check found nothing"
    ],
-   "call_script": "Call Cha Cha Cha at +1 415-386-7670: Do you have halal options for one of us? What on the menu works?"
+   "call_script": "Call Blue Barn Cole Valley at +1 415-742-5505: Do you have halal options for one of us? What on the menu works?"
   },
   {
    "candidate": {
-    "id": "n1957272522",
-    "name": "Fish in the Box",
-    "website": "https://www.fishinthebox-sf.com/",
-    "phone": "+1 415-563-2828",
-    "address": "800 Masonic Avenue",
-    "neighborhood": "Haight-Ashbury",
+    "id": "n9536568763",
+    "name": "Il Casaro Pizzeria",
+    "website": "https://www.ilcasaropizzeria.com/",
+    "phone": "+1 415-875-9421",
+    "address": "235 Church Street",
+    "neighborhood": "Lower Haight",
     "cuisines": [
-     "japanese",
-     "sushi",
-     "poke",
-     "donburi"
+     "italian",
+     "pizza"
     ],
     "source": "kb",
-    "score": 3.5,
+    "score": 2.5,
     "reasons": [
-     "in Haight-Ashbury",
+     "nearby in Lower Haight",
      "open at that time per listed hours"
     ],
     "evidence": [
@@ -166,10 +163,10 @@
      {
       "field": "hours",
       "status": "confirmed_kb",
-      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:30-14:00,16:30-20:30'",
+      "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 16:00-22:00; Fr-Sa 16:00-23:00; Su 16:00-22:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-09-21"
+      "as_of": "2026-07-22"
      },
      {
       "field": "diet:halal",
@@ -182,30 +179,30 @@
     ]
    },
    "why": [
-    "in Haight-Ashbury",
+    "nearby in Lower Haight",
     "open at that time per listed hours"
    ],
    "caveats": [
     "halal options: no halal information; web check found nothing"
    ],
-   "call_script": "Call Fish in the Box at +1 415-563-2828: Do you have halal options for one of us? What on the menu works?"
+   "call_script": "Call Il Casaro Pizzeria at +1 415-875-9421: Do you have halal options for one of us? What on the menu works?"
   }
  ],
  "declined_reason": null,
  "widened_area": false,
  "widen_reason": "",
- "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; halal listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nI couldn't confirm halal options for either, so call ahead: Cha Cha Cha +1 415-386-7670; Fish in the Box +1 415-563-2828.",
+ "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; halal listed; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Il Casaro Pizzeria (Lower Haight): nearby in Lower Haight; open at that time per listed hours.\nI couldn't confirm halal options for either, so call ahead: Blue Barn Cole Valley +1 415-742-5505; Il Casaro Pizzeria +1 415-875-9421.",
  "message_source": "template",
  "web_used": true,
  "web_reasons": [
-  "Cha Cha Cha: diet:halal: unknown (no halal information)",
-  "Fish in the Box: diet:halal: unknown (no halal information)",
-  "Flippin' Burger: diet:halal: unknown (no halal information)",
-  "Om Indian Cuisine: diet:halal: unknown (no halal information)"
+  "Blue Barn Cole Valley: diet:halal: unknown (no halal information)",
+  "Il Casaro Pizzeria: diet:halal: unknown (no halal information)",
+  "InoVino: diet:halal: unknown (no halal information)",
+  "Kibatsu: diet:halal: unknown (no halal information)"
  ],
  "trace": [
   {
-   "id": "ccb5aa52",
+   "id": "5c87afdf",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -225,11 +222,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 15.4
+   "latency_ms": 16.8
   },
   {
-   "id": "6cb16d48",
-   "parent": "ccb5aa52",
+   "id": "201fe133",
+   "parent": "5c87afdf",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -267,14 +264,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "a66e305b",
-   "parent": "ccb5aa52",
+   "id": "a7511e65",
+   "parent": "5c87afdf",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Haight-Ashbury",
@@ -290,7 +287,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 63,
+    "considered": 62,
     "excluded": [
      {
       "name": "Kate's Kitchen",
@@ -347,68 +344,68 @@
       7.5
      ],
      [
-      "Cha Cha Cha",
-      3.5
-     ],
-     [
-      "Fish in the Box",
-      3.5
-     ],
-     [
-      "Flippin' Burger",
-      3.5
-     ],
-     [
-      "Om Indian Cuisine",
-      3.5
-     ],
-     [
-      "Papa's Kitchen",
-      3.5
-     ],
-     [
       "Blue Barn Cole Valley",
       2.5
      ],
      [
-      "Brenda's Meat & Three",
+      "Il Casaro Pizzeria",
+      2.5
+     ],
+     [
+      "InoVino",
+      2.5
+     ],
+     [
+      "Kibatsu",
+      2.5
+     ],
+     [
+      "Nara",
+      2.5
+     ],
+     [
+      "Otra",
+      2.5
+     ],
+     [
+      "Shizen",
       2.5
      ]
     ]
    },
-   "latency_ms": 2.1
+   "latency_ms": 3.1
   },
   {
-   "id": "473fa660",
-   "parent": "ccb5aa52",
+   "id": "0f04b77a",
+   "parent": "5c87afdf",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.6,
+   "start_ms": 3.9,
    "input": {
     "candidates": [
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
-     "Fish in the Box",
-     "Flippin' Burger",
-     "Om Indian Cuisine",
-     "Papa's Kitchen",
      "Blue Barn Cole Valley",
-     "Brenda's Meat & Three"
+     "Il Casaro Pizzeria",
+     "InoVino",
+     "Kibatsu",
+     "Nara",
+     "Otra",
+     "Shizen"
     ]
    },
    "status": "ok",
    "output": {
     "web_needed_for": {
-     "Cha Cha Cha": [
+     "Blue Barn Cole Valley": [
       "diet:halal: unknown (no halal information)"
      ],
-     "Fish in the Box": [
+     "Il Casaro Pizzeria": [
       "diet:halal: unknown (no halal information)"
      ],
-     "Flippin' Burger": [
+     "InoVino": [
       "diet:halal: unknown (no halal information)"
      ],
-     "Om Indian Cuisine": [
+     "Kibatsu": [
       "diet:halal: unknown (no halal information)"
      ]
     },
@@ -419,13 +416,58 @@
    "latency_ms": 0.0
   },
   {
-   "id": "05a06e75",
-   "parent": "ccb5aa52",
+   "id": "57503e9d",
+   "parent": "5c87afdf",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.0,
+   "start_ms": 4.3,
    "input": {
-    "restaurant": "Cha Cha Cha",
+    "restaurant": "Blue Barn Cole Valley",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "5625cca0",
+   "parent": "57503e9d",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.4,
+   "input": {
+    "query": "\"Blue Barn Cole Valley\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.4
+  },
+  {
+   "id": "a6ff73ed",
+   "parent": "57503e9d",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.8,
+   "input": {
+    "url": "http://bluebarngourmet.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.4
+  },
+  {
+   "id": "a6c0e868",
+   "parent": "5c87afdf",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.0,
+   "input": {
+    "restaurant": "Il Casaro Pizzeria",
     "need": [
      "diet:halal"
     ]
@@ -438,39 +480,39 @@
    "latency_ms": 0.2
   },
   {
-   "id": "8ef00b13",
-   "parent": "05a06e75",
+   "id": "c09a435e",
+   "parent": "a6c0e868",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.0,
+   "start_ms": 5.0,
    "input": {
-    "query": "\"Cha Cha Cha\" San Francisco halal"
+    "query": "\"Il Casaro Pizzeria\" San Francisco halal"
    },
    "status": "ok",
    "output": [],
    "latency_ms": 0.1
   },
   {
-   "id": "b8aed1ef",
-   "parent": "05a06e75",
+   "id": "b98f8cfa",
+   "parent": "a6c0e868",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.1,
+   "start_ms": 5.1,
    "input": {
-    "url": "https://www.chachachasf.com/"
+    "url": "https://www.ilcasaropizzeria.com/"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.0
   },
   {
-   "id": "9571fcc7",
-   "parent": "ccb5aa52",
+   "id": "672fd62e",
+   "parent": "5c87afdf",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.3,
+   "start_ms": 5.3,
    "input": {
-    "restaurant": "Fish in the Box",
+    "restaurant": "InoVino",
     "need": [
      "diet:halal"
     ]
@@ -483,84 +525,26 @@
    "latency_ms": 0.5
   },
   {
-   "id": "56a2ccce",
-   "parent": "9571fcc7",
+   "id": "e993b12a",
+   "parent": "672fd62e",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.4,
+   "start_ms": 5.4,
    "input": {
-    "query": "\"Fish in the Box\" San Francisco halal"
+    "query": "\"InoVino\" San Francisco halal"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
-  },
-  {
-   "id": "70bdf2fe",
-   "parent": "9571fcc7",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 3.4,
-   "input": {
-    "url": "https://www.fishinthebox-sf.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.4
-  },
-  {
-   "id": "5b092604",
-   "parent": "ccb5aa52",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 3.5,
-   "input": {
-    "restaurant": "Flippin' Burger",
-    "need": [
-     "diet:halal"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
    "latency_ms": 0.2
   },
   {
-   "id": "2d59bdfd",
-   "parent": "5b092604",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 3.6,
-   "input": {
-    "query": "\"Flippin' Burger\" San Francisco halal"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "d194ff97",
-   "parent": "5b092604",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 3.7,
-   "input": {
-    "url": "https://eatatflippinburger.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "3e017791",
-   "parent": "ccb5aa52",
+   "id": "588604cb",
+   "parent": "5c87afdf",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.9,
+   "start_ms": 5.4,
    "input": {
-    "restaurant": "Om Indian Cuisine",
+    "restaurant": "Kibatsu",
     "need": [
      "diet:halal"
     ]
@@ -568,71 +552,97 @@
    "status": "ok",
    "output": {
     "settled": [],
-    "fetches": 1
+    "fetches": 2
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "7f62e648",
-   "parent": "3e017791",
+   "id": "3c88f683",
+   "parent": "588604cb",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.9,
+   "start_ms": 5.5,
    "input": {
-    "query": "\"Om Indian Cuisine\" San Francisco halal"
+    "query": "\"Kibatsu\" San Francisco halal"
    },
    "status": "ok",
    "output": [],
    "latency_ms": 0.0
   },
   {
-   "id": "cc560103",
-   "parent": "3e017791",
+   "id": "d4ee1e45",
+   "parent": "588604cb",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.0,
+   "start_ms": 5.5,
    "input": {
-    "url": "https://omsanfrancisco,com"
+    "url": "https://www.kibatsusushi.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.2
   },
   {
-   "id": "bf962427",
-   "parent": "ccb5aa52",
+   "id": "65b34b2a",
+   "parent": "672fd62e",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.6,
+   "input": {
+    "url": "https://www.inovinosanfrancisco.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "82c0b249",
+   "parent": "588604cb",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.7,
+   "input": {
+    "url": "https://www.kibatsusushi.com/menu"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "19d15588",
+   "parent": "5c87afdf",
    "name": "selector",
    "kind": "step",
-   "start_ms": 4.2,
+   "start_ms": 6.2,
    "input": {
     "ranked": [
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
-     "Fish in the Box",
-     "Flippin' Burger",
-     "Om Indian Cuisine",
-     "Papa's Kitchen",
      "Blue Barn Cole Valley",
-     "Brenda's Meat & Three"
+     "Il Casaro Pizzeria",
+     "InoVino",
+     "Kibatsu",
+     "Nara",
+     "Otra",
+     "Shizen"
     ]
    },
    "status": "ok",
    "output": {
     "picks": [
      "Abu Salim Middle Eastern Grill",
-     "Cha Cha Cha",
-     "Fish in the Box"
+     "Blue Barn Cole Valley",
+     "Il Casaro Pizzeria"
     ],
     "declined": null
    },
    "latency_ms": 0.0
   },
   {
-   "id": "4bc79f42",
-   "parent": "ccb5aa52",
+   "id": "0759b62f",
+   "parent": "5c87afdf",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 4.2,
+   "start_ms": 6.2,
    "input": {
     "group": {
      "size": 4,
@@ -674,17 +684,16 @@
       "not_confirmed": []
      },
      {
-      "name": "Cha Cha Cha",
-      "neighborhood": "Haight-Ashbury",
+      "name": "Blue Barn Cole Valley",
+      "neighborhood": "Cole Valley",
       "cuisines": [
-       "caribbean",
-       "cuban",
-       "tapas"
+       "salad",
+       "sandwich"
       ],
-      "phone": "+1 415-386-7670",
-      "website": "https://www.chachachasf.com/",
+      "phone": "+1 415-742-5505",
+      "website": "http://bluebarngourmet.com",
       "why": [
-       "in Haight-Ashbury",
+       "nearby in Cole Valley",
        "open at that time per listed hours"
       ],
       "checks": {
@@ -694,7 +703,7 @@
        },
        "hours": {
         "status": "confirmed_kb",
-        "detail": "open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'"
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-20:00'"
        }
       },
       "not_confirmed": [
@@ -702,18 +711,16 @@
       ]
      },
      {
-      "name": "Fish in the Box",
-      "neighborhood": "Haight-Ashbury",
+      "name": "Il Casaro Pizzeria",
+      "neighborhood": "Lower Haight",
       "cuisines": [
-       "japanese",
-       "sushi",
-       "poke",
-       "donburi"
+       "italian",
+       "pizza"
       ],
-      "phone": "+1 415-563-2828",
-      "website": "https://www.fishinthebox-sf.com/",
+      "phone": "+1 415-875-9421",
+      "website": "https://www.ilcasaropizzeria.com/",
       "why": [
-       "in Haight-Ashbury",
+       "nearby in Lower Haight",
        "open at that time per listed hours"
       ],
       "checks": {
@@ -723,7 +730,7 @@
        },
        "hours": {
         "status": "confirmed_kb",
-        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Sa 11:30-14:00,16:30-20:30'"
+        "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 16:00-22:00; Fr-Sa 16:00-23:00; Su 16:00-22:00'"
        }
       },
       "not_confirmed": [
@@ -740,18 +747,18 @@
    "fallback_reason": "claude-sonnet-5-5: disabled",
    "output": {
     "source": "template",
-    "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; halal listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nI couldn't confirm halal options for either, so call ahead: Cha Cha Cha +1 415-386-7670; Fish in the Box +1 415-563-2828."
+    "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; halal listed; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Il Casaro Pizzeria (Lower Haight): nearby in Lower Haight; open at that time per listed hours.\nI couldn't confirm halal options for either, so call ahead: Blue Barn Cole Valley +1 415-742-5505; Il Casaro Pizzeria +1 415-875-9421."
    },
-   "latency_ms": 11.1
+   "latency_ms": 10.5
   },
   {
-   "id": "bbf3c779",
-   "parent": "4bc79f42",
+   "id": "f40b0529",
+   "parent": "0759b62f",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 4.4,
+   "start_ms": 6.3,
    "input": {
-    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"halal listed\",\n    \"open at that time per listed hours\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n "
+    "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"halal listed\",\n    \"open at that time per listed hours\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"nearby in Cole Valley\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": [\n"
    },
    "status": "skipped",
    "model": "claude-sonnet-5-5",
@@ -761,10 +768,10 @@
   }
  ],
  "meta": {
-  "trace_id": "3e068b33723b",
-  "latency_ms": 15,
+  "trace_id": "b7a6b14739f1",
+  "latency_ms": 17,
   "web_mode": "replay",
-  "web_calls": 8,
+  "web_calls": 9,
   "models_used": [],
   "llm_enabled": false,
   "cost_usd": 0,

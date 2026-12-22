@@ -63,7 +63,7 @@
       "detail": "listed as halal",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      },
      {
       "field": "hours",
@@ -71,7 +71,7 @@
       "detail": "open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'",
       "source": "openstreetmap",
       "quote": null,
-      "as_of": "2026-11-23"
+      "as_of": "2026-06-30"
      }
     ]
    },
@@ -228,11 +228,11 @@
  ],
  "trace": [
   {
-   "id": "3f477fbd",
+   "id": "c465ec85",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
-   "start_ms": 0.1,
+   "start_ms": 0.0,
    "input": {
     "neighborhood": "Haight-Ashbury",
     "party_size": 4,
@@ -250,11 +250,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 33.0
+   "latency_ms": 27.7
   },
   {
-   "id": "13a0bd60",
-   "parent": "3f477fbd",
+   "id": "a37fc755",
+   "parent": "c465ec85",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -296,14 +296,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 3.4
+   "latency_ms": 3.2
   },
   {
-   "id": "9e530e22",
-   "parent": "3f477fbd",
+   "id": "40a9ff38",
+   "parent": "c465ec85",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 3.6,
+   "start_ms": 3.3,
    "input": {
     "area": [
      "Haight-Ashbury",
@@ -321,7 +321,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 63,
+    "considered": 62,
     "excluded": [
      {
       "name": "Kate's Kitchen",
@@ -398,23 +398,23 @@
       4.0
      ],
      [
-      "Cha Cha Cha",
-      3.5
+      "Blue Barn Cole Valley",
+      2.5
      ],
      [
-      "Fish in the Box",
-      3.5
+      "Il Casaro Pizzeria",
+      2.5
      ]
     ]
    },
-   "latency_ms": 7.9
+   "latency_ms": 7.8
   },
   {
-   "id": "ba196b31",
-   "parent": "3f477fbd",
+   "id": "b2897677",
+   "parent": "c465ec85",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 11.6,
+   "start_ms": 11.2,
    "input": {
     "candidates": [
      "Abu Salim Middle Eastern Grill",
@@ -423,8 +423,8 @@
      "Beit Rima",
      "Mezze and Mooore",
      "The House of Hummus",
-     "Cha Cha Cha",
-     "Fish in the Box"
+     "Blue Barn Cole Valley",
+     "Il Casaro Pizzeria"
     ]
    },
    "status": "ok",
@@ -450,11 +450,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "2954de9b",
-   "parent": "3f477fbd",
+   "id": "6758df1f",
+   "parent": "c465ec85",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 12.1,
+   "start_ms": 11.6,
    "input": {
     "restaurant": "Bizza",
     "need": [
@@ -467,14 +467,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.9
   },
   {
-   "id": "4e7068b9",
-   "parent": "2954de9b",
+   "id": "f23a8657",
+   "parent": "6758df1f",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 12.2,
+   "start_ms": 11.7,
    "input": {
     "query": "\"Bizza\" San Francisco halal hours"
    },
@@ -483,21 +483,67 @@
    "latency_ms": 0.2
   },
   {
-   "id": "9fc4b5f6",
-   "parent": "2954de9b",
+   "id": "b6a0fa63",
+   "parent": "6758df1f",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 12.5,
+   "start_ms": 12.0,
    "input": {
     "url": "https://eatbizza.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.5
+  },
+  {
+   "id": "02c3d5ec",
+   "parent": "c465ec85",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 12.2,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "ce443e9b",
+   "parent": "02c3d5ec",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 12.2,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e06bfbbc",
+   "parent": "02c3d5ec",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 12.3,
+   "input": {
+    "url": "https://beitrimasf.com/"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.0
   },
   {
-   "id": "7c8ea4ac",
-   "parent": "3f477fbd",
+   "id": "159d8449",
+   "parent": "c465ec85",
    "name": "web_researcher",
    "kind": "agent",
    "start_ms": 12.6,
@@ -516,11 +562,11 @@
    "latency_ms": 0.2
   },
   {
-   "id": "668f845c",
-   "parent": "7c8ea4ac",
+   "id": "f4421aa1",
+   "parent": "159d8449",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 12.7,
+   "start_ms": 12.6,
    "input": {
     "query": "\"Beit Rima\" San Francisco halal hours"
    },
@@ -529,70 +575,24 @@
    "latency_ms": 0.1
   },
   {
-   "id": "bcb8b684",
-   "parent": "7c8ea4ac",
+   "id": "b917fd19",
+   "parent": "159d8449",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 12.8,
+   "start_ms": 12.7,
    "input": {
-    "url": "https://beitrimasf.com/"
+    "url": "https://beitrimasf.com/locations/castro/"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.0
   },
   {
-   "id": "8a4ac23b",
-   "parent": "3f477fbd",
+   "id": "53592088",
+   "parent": "c465ec85",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 13.0,
-   "input": {
-    "restaurant": "Beit Rima",
-    "need": [
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.2
-  },
-  {
-   "id": "b4f8b436",
-   "parent": "8a4ac23b",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 13.1,
-   "input": {
-    "query": "\"Beit Rima\" San Francisco halal hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "d3874c0f",
-   "parent": "8a4ac23b",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 13.2,
-   "input": {
-    "url": "https://beitrimasf.com/locations/castro/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.1
-  },
-  {
-   "id": "7d40b88f",
-   "parent": "3f477fbd",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 13.2,
+   "start_ms": 12.7,
    "input": {
     "restaurant": "Mezze and Mooore",
     "need": [
@@ -605,27 +605,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.1
   },
   {
-   "id": "6b9490d8",
-   "parent": "7d40b88f",
+   "id": "f120ac3f",
+   "parent": "53592088",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 13.2,
+   "start_ms": 12.8,
    "input": {
     "query": "\"Mezze and Mooore\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "dafb9105",
-   "parent": "7d40b88f",
+   "id": "4855395e",
+   "parent": "53592088",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 13.3,
+   "start_ms": 12.8,
    "input": {
     "url": "https://www.mezzeandmooore.com/"
    },
@@ -634,11 +634,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "f9bb9b0c",
-   "parent": "3f477fbd",
+   "id": "4a0b4289",
+   "parent": "c465ec85",
    "name": "selector",
    "kind": "step",
-   "start_ms": 13.6,
+   "start_ms": 13.1,
    "input": {
     "ranked": [
      "Abu Salim Middle Eastern Grill",
@@ -647,8 +647,8 @@
      "Beit Rima",
      "Mezze and Mooore",
      "The House of Hummus",
-     "Cha Cha Cha",
-     "Fish in the Box"
+     "Blue Barn Cole Valley",
+     "Il Casaro Pizzeria"
     ]
    },
    "status": "ok",
@@ -663,11 +663,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "9a5732d4",
-   "parent": "3f477fbd",
+   "id": "9c1e93bf",
+   "parent": "c465ec85",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 13.8,
+   "start_ms": 13.3,
    "input": {
     "group": {
      "size": 4,
@@ -775,14 +775,14 @@
     "source": "template",
     "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Bizza (Haight-Ashbury): in Haight-Ashbury; matches cuisine.\nBackup: Beit Rima (Cole Valley): nearby in Cole Valley; matches cuisine.\nI couldn't confirm halal options, hours that day for either, so call ahead: Bizza +1 415-814-2580; Beit Rima +1 415-566-1274."
    },
-   "latency_ms": 19.2
+   "latency_ms": 14.4
   },
   {
-   "id": "cce9ab61",
-   "parent": "9a5732d4",
+   "id": "36dcb464",
+   "parent": "9c1e93bf",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 14.0,
+   "start_ms": 13.4,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Bizza\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"mediterranean\",\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-814-2580\",\n   \"website\": \"https://eatbizza.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-00:15' (last checked 2026-04-12); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hal"
    },
@@ -794,8 +794,8 @@
   }
  ],
  "meta": {
-  "trace_id": "09ed641cc36b",
-  "latency_ms": 33,
+  "trace_id": "dd44dc338562",
+  "latency_ms": 28,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

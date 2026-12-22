@@ -310,10 +310,20 @@ def _overpass(monkeypatch, answers):
 def test_overpass_refresh_waits_longer_and_tries_again(monkeypatch):
     full, broken = (502, "at capacity"), (200, "<p>Error: runtime error: open64</p>")
     timed_out = (200, {"elements": [{"id": 1}], "remark": "runtime error: Query timed out"})
-    good = (200, {"elements": [{"id": 1}]})
+    good = (200, {"elements": [{"id": 1}], "osm3s": {"timestamp_osm_base": "2099-01-01T00:00:00Z"}})
     mod, waits = _overpass(monkeypatch, [full, broken, broken, full, timed_out, good])
     assert mod.fetch() == good[1]
     assert waits == [30]
+
+
+def test_overpass_refresh_skips_a_mirror_with_older_data_than_the_kb(monkeypatch):
+    """On 2026-12-22 a mirror answered with July data, and the "refresh" dropped 29 restaurants."""
+    stale = (200, {"elements": [{"id": 1}], "osm3s": {"timestamp_osm_base": "2026-07-24T11:04:51Z"}})
+    undated = (200, {"elements": [{"id": 2}]})
+    good = (200, {"elements": [{"id": 3}], "osm3s": {"timestamp_osm_base": "2099-01-01T00:00:00Z"}})
+    mod, waits = _overpass(monkeypatch, [stale, undated, good])
+    assert mod.fetch() == good[1]
+    assert waits == []
 
 
 def test_overpass_refresh_gives_up_with_the_last_errors(monkeypatch):

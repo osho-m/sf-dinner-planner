@@ -50,9 +50,10 @@ HEADERS = {"User-Agent": "sf-dinner-planner-kb-refresh/1.0 (weekly, one query)"}
 WAITS = (0, 30, 60, 120, 240)  # seconds before each round; a full Overpass server asks for exponential backoff
 
 
-def ask(url: str) -> dict:
+def ask(url: str, not_before: str) -> dict:
     """One query to one mirror. An overloaded or broken server can still answer 200: with a 'remark'
-    instead of (or next to) partial data, or with an HTML error page. Both count as failures."""
+    instead of (or next to) partial data, with an HTML error page, or from a database that stopped
+    updating months ago. All of these count as failures."""
     r = httpx.post(url, data={"data": QUERY}, headers=HEADERS, timeout=120)
     r.raise_for_status()
     if "json" not in r.headers.get("content-type", ""):
@@ -60,11 +61,16 @@ def ask(url: str) -> dict:
     data = r.json()
     if data.get("remark") or not data.get("elements"):
         raise ValueError(data.get("remark") or "no elements in answer")
+    stamp = data.get("osm3s", {}).get("timestamp_osm_base", "")
+    if stamp < not_before:
+        raise ValueError(f"its data is from {stamp or 'an unknown date'}, older than the KB's {not_before}")
+    print(f"{url} answered with data from {stamp}")
     return data
 
 
 def fetch() -> dict:
     """Try each public Overpass mirror, then wait longer before every new round."""
+    current = json.loads((ROOT / "kb/raw/meta.json").read_text())["timestamp_osm_base"]
     errors: list[str] = []
     for wait in WAITS:
         if wait:
@@ -73,7 +79,7 @@ def fetch() -> dict:
         errors = []
         for url in MIRRORS:
             try:
-                return ask(url)
+                return ask(url, current)
             except (httpx.HTTPError, ValueError) as exc:
                 errors.append(f"{url}: {exc}")
     raise SystemExit(f"every Overpass mirror failed in {len(WAITS)} rounds, last errors:\n" + "\n".join(errors))

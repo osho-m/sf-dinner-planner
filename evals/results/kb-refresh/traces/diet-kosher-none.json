@@ -210,7 +210,7 @@
  ],
  "trace": [
   {
-   "id": "fc5183ce",
+   "id": "89e570fc",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -230,11 +230,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 46.2
+   "latency_ms": 49.3
   },
   {
-   "id": "3416514f",
-   "parent": "fc5183ce",
+   "id": "e8593eaa",
+   "parent": "89e570fc",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -272,14 +272,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.5
   },
   {
-   "id": "3f779d42",
-   "parent": "fc5183ce",
+   "id": "e806d678",
+   "parent": "89e570fc",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.5,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Financial District",
@@ -424,14 +424,14 @@
      ]
     ]
    },
-   "latency_ms": 16.4
+   "latency_ms": 15.5
   },
   {
-   "id": "ad15ff87",
-   "parent": "fc5183ce",
+   "id": "e3416842",
+   "parent": "89e570fc",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 17.0,
+   "start_ms": 16.4,
    "input": {
     "candidates": [
      "Modi",
@@ -465,11 +465,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "49065363",
-   "parent": "fc5183ce",
+   "id": "99b59118",
+   "parent": "89e570fc",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 17.3,
+   "start_ms": 16.6,
    "input": {
     "restaurant": "Modi",
     "need": [
@@ -481,27 +481,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.6
+   "latency_ms": 1.1
   },
   {
-   "id": "dc364c75",
-   "parent": "49065363",
+   "id": "0763d0f2",
+   "parent": "99b59118",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 17.4,
+   "start_ms": 16.7,
    "input": {
     "query": "\"Modi\" San Francisco kosher"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.4
+   "latency_ms": 0.6
   },
   {
-   "id": "f85ec6aa",
-   "parent": "fc5183ce",
+   "id": "9725b46f",
+   "parent": "89e570fc",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 17.6,
+   "start_ms": 16.9,
    "input": {
     "restaurant": "Akiko's Sushi Bar",
     "need": [
@@ -513,53 +513,53 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "8127de2b",
-   "parent": "f85ec6aa",
+   "id": "cd07545b",
+   "parent": "9725b46f",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 17.6,
+   "start_ms": 17.0,
    "input": {
     "query": "\"Akiko's Sushi Bar\" San Francisco kosher"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "56a1ffed",
-   "parent": "f85ec6aa",
+   "id": "35e06608",
+   "parent": "9725b46f",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 17.7,
+   "start_ms": 17.1,
    "input": {
     "url": "https://akikossushibar.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "97a6e357",
-   "parent": "49065363",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 17.8,
-   "input": {
-    "url": "https://www.sfmodi.com/"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.1
   },
   {
-   "id": "f7613b8d",
-   "parent": "fc5183ce",
+   "id": "9136e7ca",
+   "parent": "99b59118",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 17.3,
+   "input": {
+    "url": "https://www.sfmodi.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.5
+  },
+  {
+   "id": "c423cd2a",
+   "parent": "89e570fc",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 18.0,
+   "start_ms": 17.4,
    "input": {
     "restaurant": "Cafe Mason",
     "need": [
@@ -574,11 +574,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "5a4557d8",
-   "parent": "f7613b8d",
+   "id": "519a4cdf",
+   "parent": "c423cd2a",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 18.0,
+   "start_ms": 17.4,
    "input": {
     "query": "\"Cafe Mason\" San Francisco kosher"
    },
@@ -587,11 +587,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "fa8d8272",
-   "parent": "f7613b8d",
+   "id": "e1205f5f",
+   "parent": "c423cd2a",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 18.0,
+   "start_ms": 17.5,
    "input": {
     "url": "https://www.masondiner.com/"
    },
@@ -600,11 +600,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "61414f2a",
-   "parent": "fc5183ce",
+   "id": "16d3298f",
+   "parent": "89e570fc",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 18.1,
+   "start_ms": 17.6,
    "input": {
     "restaurant": "Hang Ah Tea Room",
     "need": [
@@ -619,11 +619,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "7811a464",
-   "parent": "61414f2a",
+   "id": "a59c613e",
+   "parent": "16d3298f",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 18.1,
+   "start_ms": 17.6,
    "input": {
     "query": "\"Hang Ah Tea Room\" San Francisco kosher"
    },
@@ -632,11 +632,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "515a9d61",
-   "parent": "61414f2a",
+   "id": "75336c98",
+   "parent": "16d3298f",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 18.2,
+   "start_ms": 17.7,
    "input": {
     "url": "https://hangahtearoom.com/"
    },
@@ -645,11 +645,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "25f2a857",
-   "parent": "fc5183ce",
+   "id": "83ded362",
+   "parent": "89e570fc",
    "name": "web_discovery",
    "kind": "agent",
-   "start_ms": 18.5,
+   "start_ms": 18.0,
    "input": {
     "query": "kosher restaurant Financial District San Francisco"
    },
@@ -658,14 +658,14 @@
     "added": [],
     "rejected": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.4
   },
   {
-   "id": "a645359b",
-   "parent": "25f2a857",
+   "id": "3d73ceb7",
+   "parent": "83ded362",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 18.5,
+   "start_ms": 18.0,
    "input": {
     "query": "kosher restaurant Financial District San Francisco"
    },
@@ -674,11 +674,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "9fffa2c6",
-   "parent": "fc5183ce",
+   "id": "26699290",
+   "parent": "89e570fc",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 18.9,
+   "start_ms": 18.5,
    "input": {
     "area": [
      "Tenderloin",
@@ -717,7 +717,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 497,
+    "considered": 499,
     "excluded": [
      {
       "name": "Suppenk\u00fcche",
@@ -893,24 +893,24 @@
      ]
     ]
    },
-   "latency_ms": 14.9
+   "latency_ms": 16.8
   },
   {
-   "id": "6abfdc27",
-   "parent": "fc5183ce",
+   "id": "aa997806",
+   "parent": "89e570fc",
    "name": "look_further_for_diets",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 34.4,
+   "start_ms": 35.8,
    "found": []
   },
   {
-   "id": "f5b82a9c",
-   "parent": "fc5183ce",
+   "id": "1f22ee36",
+   "parent": "89e570fc",
    "name": "selector",
    "kind": "step",
-   "start_ms": 34.4,
+   "start_ms": 35.8,
    "input": {
     "ranked": [
      "Modi",
@@ -935,11 +935,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "6b060caa",
-   "parent": "fc5183ce",
+   "id": "936a893d",
+   "parent": "89e570fc",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 34.5,
+   "start_ms": 35.9,
    "input": {
     "group": {
      "size": 2,
@@ -1046,14 +1046,14 @@
     "source": "template",
     "message": "Straight answer: I couldn't confirm a place near Financial District that serves kosher for 2 on Fri Dec 11 at 12:00 PM. These are the closest options worth a call.\nStart with Modi (Financial District): in Financial District; open at that time per listed hours.\nBackup: Akiko's Sushi Bar (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Cafe Mason (Union Square): nearby in Union Square; open at that time per listed hours.\nI couldn't confirm kosher options for these, so call ahead: Modi +1 415-757-0245; Akiko's Sushi Bar +1 415-989-8218; Cafe Mason +1 415-544-0320."
    },
-   "latency_ms": 11.7
+   "latency_ms": 13.4
   },
   {
-   "id": "b069129f",
-   "parent": "6b060caa",
+   "id": "62612974",
+   "parent": "936a893d",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 34.6,
+   "start_ms": 36.0,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Financial District\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"12:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"kosher\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Modi\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [\n    \"mexican\",\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-757-0245\",\n   \"website\": \"https://www.sfmodi.com/\",\n   \"why\": [\n    \"in Financial District\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:kosher\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no kosher information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 12:00 PM per listed hours 'Mo-Fr 11:30-22:00; Su 16:00-21:30; Sa 12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"kosher options\"\n   ]\n  },\n  {\n   \"name\": \"Akiko's Sushi Bar\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"sushi\"\n   ],\n   \"phone\": \"+1 415-989-8218\",\n   \"website\": \"https://akikossushibar.com/\",\n   \"why\": [\n    \"nearby in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:kosher\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no kosher information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 12:00 PM per listed hours '11:00-14:45,16:15-22:00'\"\n    }\n   },\n   \"not_confirmed\":"
    },
@@ -1065,8 +1065,8 @@
   }
  ],
  "meta": {
-  "trace_id": "f8b89e4cafd9",
-  "latency_ms": 46,
+  "trace_id": "1ea5f33a3917",
+  "latency_ms": 49,
   "web_mode": "replay",
   "web_calls": 9,
   "models_used": [],

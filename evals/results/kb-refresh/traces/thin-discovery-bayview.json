@@ -290,11 +290,11 @@
  ],
  "trace": [
   {
-   "id": "a42bdf35",
+   "id": "6034ae54",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
-   "start_ms": 0.0,
+   "start_ms": 0.1,
    "input": {
     "neighborhood": "Bayview",
     "party_size": 8,
@@ -311,11 +311,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 18.3
+   "latency_ms": 21.8
   },
   {
-   "id": "f5f35996",
-   "parent": "a42bdf35",
+   "id": "4203c6f7",
+   "parent": "6034ae54",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -351,14 +351,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "9645d10f",
-   "parent": "a42bdf35",
+   "id": "30634d68",
+   "parent": "6034ae54",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.7,
    "input": {
     "area": [
      "Bayview"
@@ -393,24 +393,24 @@
      ]
     ]
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.5
   },
   {
-   "id": "51463fb7",
-   "parent": "a42bdf35",
+   "id": "8342e342",
+   "parent": "6034ae54",
    "name": "widen_area",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 0.8,
+   "start_ms": 1.2,
    "reason": "my data is thin there (1 matching places)"
   },
   {
-   "id": "6c0a9286",
-   "parent": "a42bdf35",
+   "id": "215cccbc",
+   "parent": "6034ae54",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.8,
+   "start_ms": 1.3,
    "input": {
     "area": [
      "Bayview",
@@ -481,14 +481,14 @@
      ]
     ]
    },
-   "latency_ms": 1.2
+   "latency_ms": 1.5
   },
   {
-   "id": "1b27e597",
-   "parent": "a42bdf35",
+   "id": "c728ba83",
+   "parent": "6034ae54",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.1,
+   "start_ms": 2.8,
    "input": {
     "candidates": [
      "Blue Plate",
@@ -530,11 +530,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "722e65e4",
-   "parent": "a42bdf35",
+   "id": "d059b3ad",
+   "parent": "6034ae54",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 2.3,
+   "start_ms": 3.1,
    "input": {
     "restaurant": "Blue Plate",
     "need": [
@@ -548,53 +548,27 @@
     "settled": [],
     "fetches": 2
    },
-   "latency_ms": 0.5
+   "latency_ms": 1.8
   },
   {
-   "id": "1504fbcb",
-   "parent": "722e65e4",
+   "id": "17a96a00",
+   "parent": "d059b3ad",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 2.4,
+   "start_ms": 3.1,
    "input": {
     "query": "\"Blue Plate\" San Francisco gluten-free halal Christmas Day hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.2
+   "latency_ms": 0.5
   },
   {
-   "id": "e1146b98",
-   "parent": "722e65e4",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 2.7,
-   "input": {
-    "url": "https://www.blueplatesf.com"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.1
-  },
-  {
-   "id": "cbd991dd",
-   "parent": "722e65e4",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 2.8,
-   "input": {
-    "url": "https://www.blueplatesf.com/menu-1"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "81dfcbd4",
-   "parent": "a42bdf35",
+   "id": "dbe43bc8",
+   "parent": "6034ae54",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 2.9,
+   "start_ms": 3.4,
    "input": {
     "restaurant": "Cuisine of Nepal",
     "need": [
@@ -608,100 +582,40 @@
     "settled": [],
     "fetches": 2
    },
-   "latency_ms": 0.2
+   "latency_ms": 1.2
   },
   {
-   "id": "f58b240f",
-   "parent": "81dfcbd4",
+   "id": "3934093a",
+   "parent": "dbe43bc8",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 2.9,
+   "start_ms": 3.4,
    "input": {
     "query": "\"Cuisine of Nepal\" San Francisco gluten-free halal Christmas Day hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.7
   },
   {
-   "id": "e6d54727",
-   "parent": "81dfcbd4",
+   "id": "c2f84db6",
+   "parent": "d059b3ad",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.0,
+   "start_ms": 3.7,
    "input": {
-    "url": "https://cuisineofnepal.com/"
+    "url": "https://www.blueplatesf.com"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 1.1
   },
   {
-   "id": "99a0e568",
-   "parent": "81dfcbd4",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 3.0,
-   "input": {
-    "url": "https://cuisineofnepal.com/food-menu/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "f3720861",
-   "parent": "a42bdf35",
+   "id": "42f7adb0",
+   "parent": "6034ae54",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.2,
-   "input": {
-    "restaurant": "Gumbo Social",
-    "need": [
-     "diet:gluten_free",
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "bf769f22",
-   "parent": "f3720861",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 3.2,
-   "input": {
-    "query": "\"Gumbo Social\" San Francisco gluten-free halal Christmas Day hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.0
-  },
-  {
-   "id": "f83e2071",
-   "parent": "f3720861",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 3.2,
-   "input": {
-    "url": "https://gumbosocial.com"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "7a3be978",
-   "parent": "a42bdf35",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 3.3,
+   "start_ms": 3.9,
    "input": {
     "restaurant": "3rd Cousin",
     "need": [
@@ -715,40 +629,126 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.8
   },
   {
-   "id": "ad6513b3",
-   "parent": "7a3be978",
+   "id": "0dad3964",
+   "parent": "42f7adb0",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.3,
+   "start_ms": 3.9,
    "input": {
     "query": "\"3rd Cousin\" San Francisco gluten-free halal Christmas Day hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.6
   },
   {
-   "id": "279d43a6",
-   "parent": "7a3be978",
+   "id": "96696c5e",
+   "parent": "6034ae54",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.0,
+   "input": {
+    "restaurant": "Gumbo Social",
+    "need": [
+     "diet:gluten_free",
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "9ba23ee1",
+   "parent": "96696c5e",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.0,
+   "input": {
+    "query": "\"Gumbo Social\" San Francisco gluten-free halal Christmas Day hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.2
+  },
+  {
+   "id": "d97b9e71",
+   "parent": "dbe43bc8",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.4,
+   "start_ms": 4.1,
    "input": {
-    "url": "https://www.3rdcousinsf.com/"
+    "url": "https://cuisineofnepal.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "bb5c6b3d",
+   "parent": "96696c5e",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.2,
+   "input": {
+    "url": "https://gumbosocial.com"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.1
   },
   {
-   "id": "61a04e37",
-   "parent": "a42bdf35",
+   "id": "c53a0317",
+   "parent": "dbe43bc8",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.3,
+   "input": {
+    "url": "https://cuisineofnepal.com/food-menu/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "a93d3c49",
+   "parent": "42f7adb0",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.5,
+   "input": {
+    "url": "https://www.3rdcousinsf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "b93c389b",
+   "parent": "d059b3ad",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.8,
+   "input": {
+    "url": "https://www.blueplatesf.com/menu-1"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "03750956",
+   "parent": "6034ae54",
    "name": "web_discovery",
    "kind": "agent",
-   "start_ms": 3.6,
+   "start_ms": 5.1,
    "input": {
     "query": "gluten-free halal restaurant Bayview San Francisco"
    },
@@ -764,14 +764,14 @@
      }
     ]
    },
-   "latency_ms": 1.3
+   "latency_ms": 1.5
   },
   {
-   "id": "12a4743d",
-   "parent": "61a04e37",
+   "id": "5149853d",
+   "parent": "03750956",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.6,
+   "start_ms": 5.1,
    "input": {
     "query": "gluten-free halal restaurant Bayview San Francisco"
    },
@@ -791,24 +791,24 @@
    "latency_ms": 0.1
   },
   {
-   "id": "26abf457",
-   "parent": "61a04e37",
+   "id": "28320fa8",
+   "parent": "03750956",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.0,
+   "start_ms": 5.6,
    "input": {
     "url": "https://fixture-halal-kitchen.test/"
    },
    "status": "ok",
    "output": "312 chars",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "03e0fbd8",
-   "parent": "61a04e37",
+   "id": "a3783dda",
+   "parent": "03750956",
    "name": "extract_evidence",
    "kind": "step",
-   "start_ms": 4.3,
+   "start_ms": 5.9,
    "input": {
     "url": "https://fixture-halal-kitchen.test/",
     "fields": [
@@ -845,14 +845,14 @@
      "as_of": null
     }
    ],
-   "latency_ms": 0.6
+   "latency_ms": 0.7
   },
   {
-   "id": "8274ee1e",
-   "parent": "03e0fbd8",
+   "id": "95adef50",
+   "parent": "a3783dda",
    "name": "llm.extract",
    "kind": "model",
-   "start_ms": 4.3,
+   "start_ms": 6.0,
    "input": {
     "user": "Restaurant: Fixture Halal Kitchen\nURL: https://fixture-halal-kitchen.test/\nQuestions (use the part before ':' as field):\n- diet:gluten_free: does the restaurant serve gluten-free food?\n- diet:halal: does the restaurant serve halal food?\n- hours: is it open on Christmas Day?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Fixture Halal Kitchen, Third Street, Bayview, San Francisco. Call (415) 555-0142. All meat is halal. A separate gluten-free menu is available and the fryer is dedicated. Holiday hours: open Christmas Day 12pm to 9pm. Large groups welcome with a reservation."
    },
@@ -863,11 +863,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "db2e987a",
-   "parent": "a42bdf35",
+   "id": "8571934f",
+   "parent": "6034ae54",
    "name": "selector",
    "kind": "step",
-   "start_ms": 5.0,
+   "start_ms": 6.7,
    "input": {
     "ranked": [
      "Fixture Halal Kitchen",
@@ -890,14 +890,14 @@
     ],
     "declined": null
    },
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "4258bd4e",
-   "parent": "a42bdf35",
+   "id": "b0d3b261",
+   "parent": "6034ae54",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 5.1,
+   "start_ms": 6.8,
    "input": {
     "group": {
      "size": 8,
@@ -1032,14 +1032,14 @@
     "source": "template",
     "message": "For 8 in Bayview on Fri Dec 25 at 7:00 PM (Christmas Day), my first choice is Fixture Halal Kitchen (Bayview): found on the web, not in my list; gluten-free options confirmed (web); halal options confirmed (web).\nBackup: Blue Plate (Bernal Heights): nearby in Bernal Heights; takes reservations.\nBackup: Cuisine of Nepal (Bernal Heights): nearby in Bernal Heights; takes reservations.\nI looked beyond Bayview because my data is thin there (1 matching places).\nFor Fixture Halal Kitchen I couldn't confirm a table for the group. Call +1 415-555-0142 before you go.\nI couldn't confirm gluten-free options, halal options, a table for the group, hours that day for either, so call ahead: Blue Plate +1 415-282-6777; Cuisine of Nepal +1 415-647-2222."
    },
-   "latency_ms": 13.2
+   "latency_ms": 15.0
   },
   {
-   "id": "2a87dfec",
-   "parent": "4258bd4e",
+   "id": "069466ca",
+   "parent": "b0d3b261",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 5.2,
+   "start_ms": 7.0,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 8,\n  \"neighborhood\": \"Bayview\",\n  \"date\": \"2026-12-25\",\n  \"time\": \"19:00\",\n  \"holiday\": \"Christmas Day\",\n  \"diets\": [\n   \"gluten_free\",\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Fixture Halal Kitchen\",\n   \"neighborhood\": \"Bayview\",\n   \"cuisines\": [],\n   \"phone\": \"+1 415-555-0142\",\n   \"website\": \"https://fixture-halal-kitchen.test/\",\n   \"why\": [\n    \"found on the web, not in my list\",\n    \"gluten-free options confirmed (web)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions gluten-free\"\n    },\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page says open on Christmas Day\"\n    },\n    \"group_size\": {\n     \"status\": \"unknown\",\n     \"detail\": \"needs a call\"\n    }\n   },\n   \"not_confirmed\": [\n    \"a table for the group\"\n   ]\n  },\n  {\n   \"name\": \"Blue Plate\",\n   \"neighborhood\": \"Bernal Heights\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-282-6777\",\n   \"website\": \"https://www.blueplatesf.com\",\n   \"why\": [\n    \"nearby in Bernal Heights\",\n    \"takes reservations\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information; web check found nothing\"\n    },\n    "
    },
@@ -1051,8 +1051,8 @@
   }
  ],
  "meta": {
-  "trace_id": "8eec8c6a591d",
-  "latency_ms": 18,
+  "trace_id": "e62a275bbf60",
+  "latency_ms": 22,
   "web_mode": "replay",
   "web_calls": 12,
   "models_used": [],

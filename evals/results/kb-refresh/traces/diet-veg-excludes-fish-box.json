@@ -189,7 +189,7 @@
  "web_reasons": [],
  "trace": [
   {
-   "id": "b7a058cd",
+   "id": "f232d7b0",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -211,11 +211,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 12.4
+   "latency_ms": 14.4
   },
   {
-   "id": "595a8d76",
-   "parent": "b7a058cd",
+   "id": "c99b93eb",
+   "parent": "f232d7b0",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -257,14 +257,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "9f470e8f",
-   "parent": "b7a058cd",
+   "id": "33a54d80",
+   "parent": "f232d7b0",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Haight-Ashbury",
@@ -331,6 +331,12 @@
       "why": [
        "listed hours 'Mo-Fr 08:00-13:30; Sa-Su 08:00-14:30' say closed Fri Dec 11, 6:00 PM"
       ]
+     },
+     {
+      "name": "The Breakfast Club at Midtown",
+      "why": [
+       "listed hours '07:00-15:00' say closed Fri Dec 11, 6:00 PM"
+      ]
      }
     ],
     "top": [
@@ -368,14 +374,14 @@
      ]
     ]
    },
-   "latency_ms": 2.2
+   "latency_ms": 2.6
   },
   {
-   "id": "c73bcea1",
-   "parent": "b7a058cd",
+   "id": "f9f269a9",
+   "parent": "f232d7b0",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.8,
+   "start_ms": 3.3,
    "input": {
     "candidates": [
      "Ginza",
@@ -405,11 +411,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "1355fcfe",
-   "parent": "b7a058cd",
+   "id": "9eb56a35",
+   "parent": "f232d7b0",
    "name": "selector",
    "kind": "step",
-   "start_ms": 2.8,
+   "start_ms": 3.4,
    "input": {
     "ranked": [
      "Ginza",
@@ -434,11 +440,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "280afac7",
-   "parent": "b7a058cd",
+   "id": "3ab2d62d",
+   "parent": "f232d7b0",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 2.9,
+   "start_ms": 3.4,
    "input": {
     "group": {
      "size": 2,
@@ -545,14 +551,14 @@
     "source": "template",
     "message": "For 2 in Haight-Ashbury on Fri Dec 11 at 6:00 PM, my first choice is Ginza (Haight-Ashbury): in Haight-Ashbury; matches cuisine; vegetarian listed.\nBackup: Shizen (Lower Haight): nearby in Lower Haight; matches cuisine.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; vegetarian listed."
    },
-   "latency_ms": 9.5
+   "latency_ms": 11.0
   },
   {
-   "id": "9d11a18e",
-   "parent": "280afac7",
+   "id": "803cbb88",
+   "parent": "3ab2d62d",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 3.0,
+   "start_ms": 3.5,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Ginza\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"japanese\"\n   ],\n   \"phone\": \"+1 415-742-0552\",\n   \"website\": \"https://ginzasanfrancisco.com\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 6:00 PM per listed hours 'Mo-Fr 12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Shizen\",\n   \"neighborhood\": \"Lower Haight\",\n   \"cuisines\": [\n    \"sushi\",\n    \"japanese\",\n    \"ramen\"\n   ],\n   \"phone\": \"+1 415-678-5767\",\n   \"website\": \"https://www.shizensf.com/\",\n   \"why\": [\n    \"nearby in Lower Haight\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 6:00 PM per listed hours 'Mo-Th 17:00-21:30; Fr-Sa 16:00-22:00; Su 16:3"
    },
@@ -564,8 +570,8 @@
   }
  ],
  "meta": {
-  "trace_id": "be675b7f291e",
-  "latency_ms": 12,
+  "trace_id": "3b27a66a7c13",
+  "latency_ms": 15,
   "web_mode": "replay",
   "web_calls": 0,
   "models_used": [],

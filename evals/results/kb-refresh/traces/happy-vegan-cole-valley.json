@@ -183,7 +183,7 @@
  "web_reasons": [],
  "trace": [
   {
-   "id": "205e7c33",
+   "id": "7ae375f1",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -203,11 +203,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 12.7
+   "latency_ms": 15.4
   },
   {
-   "id": "4ab47c07",
-   "parent": "205e7c33",
+   "id": "afffe873",
+   "parent": "7ae375f1",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -244,14 +244,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.5
   },
   {
-   "id": "c5fb4a46",
-   "parent": "205e7c33",
+   "id": "2288b7a3",
+   "parent": "7ae375f1",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.5,
+   "start_ms": 0.7,
    "input": {
     "area": [
      "Cole Valley",
@@ -376,14 +376,14 @@
      ]
     ]
    },
-   "latency_ms": 2.2
+   "latency_ms": 2.8
   },
   {
-   "id": "45727963",
-   "parent": "205e7c33",
+   "id": "9e563b45",
+   "parent": "7ae375f1",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.8,
+   "start_ms": 3.5,
    "input": {
     "candidates": [
      "Blue Barn Cole Valley",
@@ -413,11 +413,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "96ac47f1",
-   "parent": "205e7c33",
+   "id": "2b9ed433",
+   "parent": "7ae375f1",
    "name": "selector",
    "kind": "step",
-   "start_ms": 2.9,
+   "start_ms": 3.6,
    "input": {
     "ranked": [
      "Blue Barn Cole Valley",
@@ -442,11 +442,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "fd57773d",
-   "parent": "205e7c33",
+   "id": "2092a4fd",
+   "parent": "7ae375f1",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 2.9,
+   "start_ms": 3.7,
    "input": {
     "group": {
      "size": 3,
@@ -554,14 +554,14 @@
     "source": "template",
     "message": "For 3 in Cole Valley on Sun Dec 13 at 12:30 PM, my first choice is Blue Barn Cole Valley (Cole Valley): in Cole Valley; vegan listed; open at that time per listed hours.\nBackup: Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; vegan listed."
    },
-   "latency_ms": 9.8
+   "latency_ms": 11.7
   },
   {
-   "id": "b58ccc9d",
-   "parent": "fd57773d",
+   "id": "befef996",
+   "parent": "2092a4fd",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 3.0,
+   "start_ms": 3.8,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Cole Valley\",\n  \"date\": \"2026-12-13\",\n  \"time\": \"12:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegan\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"in Cole Valley\",\n    \"vegan listed\",\n    \"open at that time per listed hours\",\n    \"vegan options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegan\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegan\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"vegan listed\",\n    \"open at that time per listed hours\",\n    \"vegan options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegan\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegan\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sun Dec 13, 12:30 PM per listed hours 'Mo-Su 11:00-21:00'\""
    },
@@ -573,8 +573,8 @@
   }
  ],
  "meta": {
-  "trace_id": "b17f2b790204",
-  "latency_ms": 13,
+  "trace_id": "822b501a51f4",
+  "latency_ms": 15,
   "web_mode": "replay",
   "web_calls": 0,
   "models_used": [],

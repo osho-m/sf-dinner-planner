@@ -217,7 +217,7 @@
  ],
  "trace": [
   {
-   "id": "a3a63e11",
+   "id": "f177af4c",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -239,11 +239,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 15.9
+   "latency_ms": 18.2
   },
   {
-   "id": "71f1cfa9",
-   "parent": "a3a63e11",
+   "id": "779d7fc9",
+   "parent": "f177af4c",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -282,14 +282,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "58c575ed",
-   "parent": "a3a63e11",
+   "id": "c9861768",
+   "parent": "f177af4c",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Mission",
@@ -390,14 +390,14 @@
      ]
     ]
    },
-   "latency_ms": 3.1
+   "latency_ms": 3.7
   },
   {
-   "id": "aec53aef",
-   "parent": "a3a63e11",
+   "id": "6f76dcd3",
+   "parent": "f177af4c",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 3.6,
+   "start_ms": 4.4,
    "input": {
     "candidates": [
      "Taqueria Cancun",
@@ -435,11 +435,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "174e10de",
-   "parent": "a3a63e11",
+   "id": "5ec7df26",
+   "parent": "f177af4c",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.9,
+   "start_ms": 4.6,
    "input": {
     "restaurant": "Taqueria Cancun",
     "need": [
@@ -451,40 +451,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.7
   },
   {
-   "id": "6b446aeb",
-   "parent": "174e10de",
+   "id": "30bf4b1b",
+   "parent": "5ec7df26",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.0,
+   "start_ms": 4.7,
    "input": {
     "query": "\"Taqueria Cancun\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.4
   },
   {
-   "id": "3c289626",
-   "parent": "174e10de",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 4.1,
-   "input": {
-    "url": "https://taqueriacancunsf.net"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "187cc787",
-   "parent": "a3a63e11",
+   "id": "834ac977",
+   "parent": "f177af4c",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 4.3,
+   "start_ms": 4.9,
    "input": {
     "restaurant": "Taqueria El Buen Sabor",
     "need": [
@@ -496,14 +483,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.5
+   "latency_ms": 0.3
   },
   {
-   "id": "3c8d0c9d",
-   "parent": "187cc787",
+   "id": "0cf482b9",
+   "parent": "834ac977",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.3,
+   "start_ms": 5.0,
    "input": {
     "query": "\"Taqueria El Buen Sabor\" San Francisco hours"
    },
@@ -512,24 +499,37 @@
    "latency_ms": 0.0
   },
   {
-   "id": "21386073",
-   "parent": "187cc787",
+   "id": "8ba13be8",
+   "parent": "834ac977",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.4,
+   "start_ms": 5.0,
    "input": {
     "url": "https://www.taqueriaelbuensabor.com"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.4
+   "latency_ms": 0.1
   },
   {
-   "id": "b5ddb465",
-   "parent": "a3a63e11",
+   "id": "a5b8a2df",
+   "parent": "5ec7df26",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.1,
+   "input": {
+    "url": "https://taqueriacancunsf.net"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "034b6998",
+   "parent": "f177af4c",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 4.5,
+   "start_ms": 5.4,
    "input": {
     "restaurant": "Taqueria La Cumbre",
     "need": [
@@ -541,14 +541,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.4
   },
   {
-   "id": "82575b40",
-   "parent": "b5ddb465",
+   "id": "4aa41c1d",
+   "parent": "034b6998",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.6,
+   "start_ms": 5.4,
    "input": {
     "query": "\"Taqueria La Cumbre\" San Francisco hours"
    },
@@ -557,24 +557,24 @@
    "latency_ms": 0.1
   },
   {
-   "id": "a8542c95",
-   "parent": "b5ddb465",
+   "id": "d9efe491",
+   "parent": "034b6998",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.7,
+   "start_ms": 5.5,
    "input": {
     "url": "https://www.tlctaco.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.2
   },
   {
-   "id": "4701cd36",
-   "parent": "a3a63e11",
+   "id": "19386df4",
+   "parent": "f177af4c",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 4.8,
+   "start_ms": 5.6,
    "input": {
     "restaurant": "Aaha Indian Cuisine",
     "need": [
@@ -589,11 +589,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "83e8cbdf",
-   "parent": "4701cd36",
+   "id": "6e1ed265",
+   "parent": "19386df4",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.9,
+   "start_ms": 5.6,
    "input": {
     "query": "\"Aaha Indian Cuisine\" San Francisco hours"
    },
@@ -602,11 +602,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "ed852dcb",
-   "parent": "4701cd36",
+   "id": "31e2943b",
+   "parent": "19386df4",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.9,
+   "start_ms": 5.6,
    "input": {
     "url": "https://www.aahasfo.com/"
    },
@@ -615,11 +615,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "c7d30f75",
-   "parent": "a3a63e11",
+   "id": "ef15aad6",
+   "parent": "f177af4c",
    "name": "selector",
    "kind": "step",
-   "start_ms": 5.1,
+   "start_ms": 6.0,
    "input": {
     "ranked": [
      "Taqueria Cancun",
@@ -644,11 +644,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "583bb4c2",
-   "parent": "a3a63e11",
+   "id": "fddcaf96",
+   "parent": "f177af4c",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 5.2,
+   "start_ms": 6.1,
    "input": {
     "group": {
      "size": 5,
@@ -759,14 +759,14 @@
     "source": "template",
     "message": "For 5 in Mission on Fri Dec 11 at 7:30 PM, my first choice is Taqueria Cancun (Mission): in Mission; matches cuisine; vegetarian listed.\nBackup: Taqueria El Buen Sabor (Mission): in Mission; matches cuisine.\nBackup: Taqueria La Cumbre (Mission): in Mission; matches cuisine.\nI couldn't confirm hours that day for these, so call ahead: Taqueria Cancun +1 415-252-9560; Taqueria El Buen Sabor +1 415-552-8816; Taqueria La Cumbre +1 415-863-8205."
    },
-   "latency_ms": 10.7
+   "latency_ms": 12.1
   },
   {
-   "id": "4cf90d86",
-   "parent": "583bb4c2",
+   "id": "3c25dec8",
+   "parent": "fddcaf96",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 5.3,
+   "start_ms": 6.2,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Taqueria Cancun\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-252-9560\",\n   \"website\": \"https://taqueriacancunsf.net\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Taqueria El Buen Sabor\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-552-8816\",\n   \"website\": \"https://www.taqueriaelbuensabor.com\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\",\n    \"vegetarian listed\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:30 PM per listed hours 'Su-Th 10:00-21:30; Fr-Sa 10:00-22:00' (last checked 2026-05-10); web check found "
    },
@@ -778,8 +778,8 @@
   }
  ],
  "meta": {
-  "trace_id": "829ccd052605",
-  "latency_ms": 16,
+  "trace_id": "0255d9618ab1",
+  "latency_ms": 18,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

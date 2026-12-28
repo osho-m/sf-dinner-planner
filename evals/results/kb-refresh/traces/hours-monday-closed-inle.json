@@ -212,7 +212,7 @@
  ],
  "trace": [
   {
-   "id": "e960ff86",
+   "id": "b91d3718",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -234,11 +234,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 20.0
+   "latency_ms": 22.6
   },
   {
-   "id": "91bc4c40",
-   "parent": "e960ff86",
+   "id": "f2805308",
+   "parent": "b91d3718",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -277,14 +277,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "96b913b6",
-   "parent": "e960ff86",
+   "id": "3bd29009",
+   "parent": "b91d3718",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Inner Sunset",
@@ -397,24 +397,24 @@
      ]
     ]
    },
-   "latency_ms": 1.4
+   "latency_ms": 1.6
   },
   {
-   "id": "fa41c2ef",
-   "parent": "e960ff86",
+   "id": "aee72eb0",
+   "parent": "b91d3718",
    "name": "widen_area",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 1.9,
+   "start_ms": 2.3,
    "reason": "nothing there serves Burmese food"
   },
   {
-   "id": "c80f85ee",
-   "parent": "e960ff86",
+   "id": "bf96746f",
+   "parent": "b91d3718",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 1.9,
+   "start_ms": 2.4,
    "input": {
     "area": [
      "Inner Sunset",
@@ -439,7 +439,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 175,
+    "considered": 176,
     "excluded": [
      {
       "name": "Inle Burmese Cuisine",
@@ -479,7 +479,7 @@
       ]
      },
      {
-      "name": "Lou's Cafe",
+      "name": "Lou's Sandwiches Cafe",
       "why": [
        "listed hours 'Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su 09:00-16:00' say closed Mon Dec 14, 7:00 PM"
       ]
@@ -568,14 +568,14 @@
      ]
     ]
    },
-   "latency_ms": 5.8
+   "latency_ms": 6.3
   },
   {
-   "id": "30fb3e2e",
-   "parent": "e960ff86",
+   "id": "78cb13a7",
+   "parent": "b91d3718",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 7.9,
+   "start_ms": 8.9,
    "input": {
     "candidates": [
      "Cybelle's Front Room",
@@ -612,11 +612,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "e21dd0bf",
-   "parent": "e960ff86",
+   "id": "45777b10",
+   "parent": "b91d3718",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.2,
+   "start_ms": 9.2,
    "input": {
     "restaurant": "B Star",
     "need": [
@@ -629,40 +629,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.7
   },
   {
-   "id": "cdf7a0d1",
-   "parent": "e21dd0bf",
+   "id": "a42aeefa",
+   "parent": "45777b10",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 9.2,
    "input": {
     "query": "\"B Star\" San Francisco vegetarian hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "83272a33",
-   "parent": "e21dd0bf",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 8.4,
-   "input": {
-    "url": "https://www.bstarbar.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "ce0ef96e",
-   "parent": "e960ff86",
+   "id": "96ab67ce",
+   "parent": "b91d3718",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.5,
+   "start_ms": 9.5,
    "input": {
     "restaurant": "Mandalay",
     "need": [
@@ -675,50 +662,63 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "637fb5f7",
-   "parent": "ce0ef96e",
+   "id": "81c4afe5",
+   "parent": "96ab67ce",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.6,
+   "start_ms": 9.6,
    "input": {
     "query": "\"Mandalay\" San Francisco vegetarian hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "87b8b2d9",
-   "parent": "ce0ef96e",
+   "id": "d1828f1d",
+   "parent": "96ab67ce",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.6,
+   "start_ms": 9.7,
    "input": {
     "url": "https://www.mandalaysf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "c0cf987b",
-   "parent": "e960ff86",
+   "id": "7fcd92ab",
+   "parent": "45777b10",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.8,
+   "input": {
+    "url": "https://www.bstarbar.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "e0ea332d",
+   "parent": "b91d3718",
    "name": "cuisine_slot",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 8.8,
+   "start_ms": 10.1,
    "added": "B Star"
   },
   {
-   "id": "c255e9f6",
-   "parent": "e960ff86",
+   "id": "e2792c23",
+   "parent": "b91d3718",
    "name": "selector",
    "kind": "step",
-   "start_ms": 8.8,
+   "start_ms": 10.1,
    "input": {
     "ranked": [
      "Cybelle's Front Room",
@@ -743,11 +743,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "0f3a08b9",
-   "parent": "e960ff86",
+   "id": "8a45fc3a",
+   "parent": "b91d3718",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 8.9,
+   "start_ms": 10.2,
    "input": {
     "group": {
      "size": 2,
@@ -861,14 +861,14 @@
     "source": "template",
     "message": "For 2 in Inner Sunset on Mon Dec 14 at 7:00 PM, my first choice is Cybelle's Front Room (Inner Sunset): in Inner Sunset; vegetarian listed; open at that time per listed hours.\nBackup: Gurung Kitchen (Inner Sunset): in Inner Sunset; vegetarian listed.\nBackup: B Star (Inner Richmond): nearby in Inner Richmond; matches cuisine.\nI looked beyond Inner Sunset because nothing there serves Burmese food.\nFor B Star I couldn't confirm vegetarian options, hours that day. Call +1 415-933-9900 before you go."
    },
-   "latency_ms": 11.1
+   "latency_ms": 12.4
   },
   {
-   "id": "f32e6df5",
-   "parent": "0f3a08b9",
+   "id": "bcba53ac",
+   "parent": "8a45fc3a",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 9.0,
+   "start_ms": 10.3,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Inner Sunset\",\n  \"date\": \"2026-12-14\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"vegetarian\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Cybelle's Front Room\",\n   \"neighborhood\": \"Inner Sunset\",\n   \"cuisines\": [\n    \"regional\",\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-665-8088\",\n   \"website\": \"https://cybellesfrontroom.com\",\n   \"why\": [\n    \"in Inner Sunset\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Mon Dec 14, 7:00 PM per listed hours 'Mo,We-Th 11:00-20:00; Tu off; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Gurung Kitchen\",\n   \"neighborhood\": \"Inner Sunset\",\n   \"cuisines\": [\n    \"indian\"\n   ],\n   \"phone\": \"+1 415-379-4674\",\n   \"website\": \"https://gurungkitchensf.com/\",\n   \"why\": [\n    \"in Inner Sunset\",\n    \"vegetarian listed\",\n    \"open at that time per listed hours\",\n    \"vegetarian options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:vegetarian\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as vegetarian\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"det"
    },
@@ -880,8 +880,8 @@
   }
  ],
  "meta": {
-  "trace_id": "43c6da893e57",
-  "latency_ms": 20,
+  "trace_id": "122234232458",
+  "latency_ms": 23,
   "web_mode": "replay",
   "web_calls": 4,
   "models_used": [],

@@ -181,7 +181,7 @@
  ],
  "trace": [
   {
-   "id": "a36b2295",
+   "id": "84358224",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -201,11 +201,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 16.7
+   "latency_ms": 19.6
   },
   {
-   "id": "1c3ba2e7",
-   "parent": "a36b2295",
+   "id": "a9f506ec",
+   "parent": "84358224",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -239,14 +239,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "586ffade",
-   "parent": "a36b2295",
+   "id": "1bb7708b",
+   "parent": "84358224",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Presidio"
@@ -274,24 +274,24 @@
      ]
     ]
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "ad74ffff",
-   "parent": "a36b2295",
+   "id": "bc9b896f",
+   "parent": "84358224",
    "name": "widen_area",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 0.8,
+   "start_ms": 1.2,
    "reason": "my data is thin there (1 matching places)"
   },
   {
-   "id": "35f9e1c3",
-   "parent": "a36b2295",
+   "id": "733d3a29",
+   "parent": "84358224",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.8,
+   "start_ms": 1.2,
    "input": {
     "area": [
      "Presidio",
@@ -309,7 +309,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 102,
+    "considered": 103,
     "excluded": [
      {
       "name": "Ironwoods",
@@ -318,7 +318,7 @@
       ]
      },
      {
-      "name": "Lou's Cafe",
+      "name": "Lou's Sandwiches Cafe",
       "why": [
        "listed hours 'Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su 09:00-16:00' say closed Sat Dec 12, 7:00 PM"
       ]
@@ -401,14 +401,14 @@
      ]
     ]
    },
-   "latency_ms": 3.0
+   "latency_ms": 3.7
   },
   {
-   "id": "93a3192c",
-   "parent": "a36b2295",
+   "id": "0bb19ab4",
+   "parent": "84358224",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 3.9,
+   "start_ms": 5.1,
    "input": {
     "candidates": [
      "C\u00f4te Ouest Bistro",
@@ -447,13 +447,45 @@
    "latency_ms": 0.0
   },
   {
-   "id": "e8f154e6",
-   "parent": "a36b2295",
+   "id": "17c67efd",
+   "parent": "84358224",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 4.2,
+   "start_ms": 5.3,
    "input": {
     "restaurant": "C\u00f4te Ouest Bistro",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 1.0
+  },
+  {
+   "id": "dc34ea28",
+   "parent": "17c67efd",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.4,
+   "input": {
+    "query": "\"C\u00f4te Ouest Bistro\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.4
+  },
+  {
+   "id": "9fb7ba12",
+   "parent": "84358224",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.6,
+   "input": {
+    "restaurant": "Bistro Aix",
     "need": [
      "hours"
     ]
@@ -466,56 +498,11 @@
    "latency_ms": 0.3
   },
   {
-   "id": "f48b1ec0",
-   "parent": "e8f154e6",
+   "id": "4da32cce",
+   "parent": "9fb7ba12",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.3,
-   "input": {
-    "query": "\"C\u00f4te Ouest Bistro\" San Francisco hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "3041ad25",
-   "parent": "e8f154e6",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 4.4,
-   "input": {
-    "url": "https://www.coteouestbistro.com"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "c429119d",
-   "parent": "a36b2295",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 4.6,
-   "input": {
-    "restaurant": "Bistro Aix",
-    "need": [
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "70bda861",
-   "parent": "c429119d",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 4.6,
+   "start_ms": 5.7,
    "input": {
     "query": "\"Bistro Aix\" San Francisco hours"
    },
@@ -524,24 +511,37 @@
    "latency_ms": 0.0
   },
   {
-   "id": "e7d5c25d",
-   "parent": "c429119d",
+   "id": "8f8586d1",
+   "parent": "9fb7ba12",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.7,
+   "start_ms": 5.7,
    "input": {
     "url": "https://www.bistroaix.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.2
   },
   {
-   "id": "4c490d29",
-   "parent": "a36b2295",
+   "id": "055ea5e5",
+   "parent": "17c67efd",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.8,
+   "input": {
+    "url": "https://www.coteouestbistro.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.5
+  },
+  {
+   "id": "8bff7470",
+   "parent": "84358224",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 4.8,
+   "start_ms": 6.1,
    "input": {
     "restaurant": "Chapeau!",
     "need": [
@@ -553,14 +553,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.4
   },
   {
-   "id": "fc272094",
-   "parent": "4c490d29",
+   "id": "e0b542ec",
+   "parent": "8bff7470",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.8,
+   "start_ms": 6.2,
    "input": {
     "query": "\"Chapeau!\" San Francisco hours"
    },
@@ -569,24 +569,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "0b171f62",
-   "parent": "4c490d29",
+   "id": "dd2adf87",
+   "parent": "8bff7470",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.9,
+   "start_ms": 6.3,
    "input": {
     "url": "https://www.chapeausf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.3
   },
   {
-   "id": "722a1c8b",
-   "parent": "a36b2295",
+   "id": "e9f858e3",
+   "parent": "84358224",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 5.0,
+   "start_ms": 6.4,
    "input": {
     "restaurant": "Isa",
     "need": [
@@ -598,14 +598,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "6ce6eb95",
-   "parent": "722a1c8b",
+   "id": "45037e61",
+   "parent": "e9f858e3",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 5.0,
+   "start_ms": 6.4,
    "input": {
     "query": "\"Isa\" San Francisco hours"
    },
@@ -614,24 +614,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "893a79fe",
-   "parent": "722a1c8b",
+   "id": "4c5c13e9",
+   "parent": "e9f858e3",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 5.1,
+   "start_ms": 6.5,
    "input": {
     "url": "https://www.isarestaurant.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "dfb16f4a",
-   "parent": "a36b2295",
+   "id": "6c42da5d",
+   "parent": "84358224",
    "name": "selector",
    "kind": "step",
-   "start_ms": 5.3,
+   "start_ms": 6.8,
    "input": {
     "ranked": [
      "C\u00f4te Ouest Bistro",
@@ -656,11 +656,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "7c2da6d3",
-   "parent": "a36b2295",
+   "id": "c56c0532",
+   "parent": "84358224",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 5.3,
+   "start_ms": 6.9,
    "input": {
     "group": {
      "size": 6,
@@ -752,14 +752,14 @@
     "source": "template",
     "message": "For 6 in Presidio on Sat Dec 12 at 7:00 PM, my first choice is C\u00f4te Ouest Bistro (Cow Hollow): nearby in Cow Hollow; matches cuisine; takes reservations.\nBackup: Bistro Aix (Marina): nearby in Marina; matches cuisine.\nBackup: Chapeau! (Inner Richmond): nearby in Inner Richmond; matches cuisine.\nI looked beyond Presidio because my data is thin there (1 matching places).\nI couldn't confirm hours that day for these, so call ahead: C\u00f4te Ouest Bistro +1 415-896-4709; Bistro Aix +1 415-202-0100; Chapeau! +1 415-387-0408."
    },
-   "latency_ms": 11.4
+   "latency_ms": 12.7
   },
   {
-   "id": "efbd8fb5",
-   "parent": "7c2da6d3",
+   "id": "680f6d4e",
+   "parent": "c56c0532",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 5.5,
+   "start_ms": 7.1,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 6,\n  \"neighborhood\": \"Presidio\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"C\\u00f4te Ouest Bistro\",\n   \"neighborhood\": \"Cow Hollow\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-896-4709\",\n   \"website\": \"https://www.coteouestbistro.com\",\n   \"why\": [\n    \"nearby in Cow Hollow\",\n    \"matches cuisine\",\n    \"takes reservations\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30; Su 09:30-14:30' (last checked 2024-07-12); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Bistro Aix\",\n   \"neighborhood\": \"Marina\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-202-0100\",\n   \"website\": \"https://www.bistroaix.com/\",\n   \"why\": [\n    \"nearby in Marina\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 17:30-22:00;Fr-Sa 17:30-23:00' (last checked date unknown); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Chapeau!\",\n   \"neighborhood\": \"Inner Richmond\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-387-040"
    },
@@ -771,8 +771,8 @@
   }
  ],
  "meta": {
-  "trace_id": "3166e867c39e",
-  "latency_ms": 17,
+  "trace_id": "8d837c397e27",
+  "latency_ms": 20,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

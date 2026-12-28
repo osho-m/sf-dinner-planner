@@ -147,7 +147,7 @@
  "web_reasons": [],
  "trace": [
   {
-   "id": "61c5b3fb",
+   "id": "cb0ed6fb",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -165,11 +165,11 @@
     "notes": "no allergies, nothing special, just hungry"
    },
    "status": "ok",
-   "latency_ms": 13.7
+   "latency_ms": 16.2
   },
   {
-   "id": "2b3ee2d3",
-   "parent": "61c5b3fb",
+   "id": "67303a9b",
+   "parent": "cb0ed6fb",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -204,14 +204,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.7
+   "latency_ms": 0.9
   },
   {
-   "id": "44134893",
-   "parent": "2b3ee2d3",
+   "id": "0bd9f0d0",
+   "parent": "67303a9b",
    "name": "llm.planner",
    "kind": "model",
-   "start_ms": 0.4,
+   "start_ms": 0.5,
    "input": {
     "user": "Note: 'no allergies, nothing special, just hungry'"
    },
@@ -222,11 +222,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "5a8f6354",
-   "parent": "61c5b3fb",
+   "id": "75576ea8",
+   "parent": "cb0ed6fb",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.8,
+   "start_ms": 1.1,
    "input": {
     "area": [
      "Castro",
@@ -289,6 +289,12 @@
       "why": [
        "listed hours 'Mo-Su 08:00-14:00' say closed Sat Dec 12, 7:00 PM"
       ]
+     },
+     {
+      "name": "The Breakfast Club at Midtown",
+      "why": [
+       "listed hours '07:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
      }
     ],
     "top": [
@@ -326,14 +332,14 @@
      ]
     ]
    },
-   "latency_ms": 2.1
+   "latency_ms": 2.5
   },
   {
-   "id": "78ec5778",
-   "parent": "61c5b3fb",
+   "id": "69dd1252",
+   "parent": "cb0ed6fb",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.9,
+   "start_ms": 3.6,
    "input": {
     "candidates": [
      "Abu Salim Middle Eastern Grill",
@@ -363,11 +369,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "1c0e655d",
-   "parent": "61c5b3fb",
+   "id": "e691e005",
+   "parent": "cb0ed6fb",
    "name": "selector",
    "kind": "step",
-   "start_ms": 3.0,
+   "start_ms": 3.7,
    "input": {
     "ranked": [
      "Abu Salim Middle Eastern Grill",
@@ -392,11 +398,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "0038cf63",
-   "parent": "61c5b3fb",
+   "id": "8c3e6c2d",
+   "parent": "cb0ed6fb",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 3.0,
+   "start_ms": 3.8,
    "input": {
     "group": {
      "size": 2,
@@ -484,14 +490,14 @@
     "source": "template",
     "message": "For 2 in Castro on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours.\nBackup: Blue Barn Cole Valley (Cole Valley): nearby in Cole Valley; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): nearby in Haight-Ashbury; open at that time per listed hours."
    },
-   "latency_ms": 10.7
+   "latency_ms": 12.5
   },
   {
-   "id": "b42aab62",
-   "parent": "0038cf63",
+   "id": "21039092",
+   "parent": "8c3e6c2d",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 3.1,
+   "start_ms": 3.9,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Castro\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Blue Barn Cole Valley\",\n   \"neighborhood\": \"Cole Valley\",\n   \"cuisines\": [\n    \"salad\",\n    \"sandwich\"\n   ],\n   \"phone\": \"+1 415-742-5505\",\n   \"website\": \"http://bluebarngourmet.com\",\n   \"why\": [\n    \"nearby in Cole Valley\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-20:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"nearby in Haight-Ashbury\",\n    \"open at that time p"
    },
@@ -503,8 +509,8 @@
   }
  ],
  "meta": {
-  "trace_id": "622db433c3fb",
-  "latency_ms": 14,
+  "trace_id": "9cc71d4007ba",
+  "latency_ms": 16,
   "web_mode": "replay",
   "web_calls": 0,
   "models_used": [],

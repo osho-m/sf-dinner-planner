@@ -243,7 +243,7 @@
  ],
  "trace": [
   {
-   "id": "bcf6e6fd",
+   "id": "e98ff2f7",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -263,11 +263,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 21.2
+   "latency_ms": 23.4
   },
   {
-   "id": "abda7098",
-   "parent": "bcf6e6fd",
+   "id": "362b2e57",
+   "parent": "e98ff2f7",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -308,14 +308,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.5
   },
   {
-   "id": "24bc35e1",
-   "parent": "bcf6e6fd",
+   "id": "3300c612",
+   "parent": "e98ff2f7",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.5,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Chinatown",
@@ -334,7 +334,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 196,
+    "considered": 197,
     "excluded": [
      {
       "name": "Tommaso's Ristorante Italiano",
@@ -462,14 +462,14 @@
      ]
     ]
    },
-   "latency_ms": 6.6
+   "latency_ms": 7.3
   },
   {
-   "id": "f9c0c389",
-   "parent": "bcf6e6fd",
+   "id": "6c36ba1a",
+   "parent": "e98ff2f7",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 7.2,
+   "start_ms": 8.1,
    "input": {
     "candidates": [
      "Oasis Grill",
@@ -506,11 +506,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "fa5d7b07",
-   "parent": "bcf6e6fd",
+   "id": "395e25fb",
+   "parent": "e98ff2f7",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.6,
+   "start_ms": 8.4,
    "input": {
     "restaurant": "Oasis Grill",
     "need": [
@@ -523,40 +523,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.9
   },
   {
-   "id": "1a43002f",
-   "parent": "fa5d7b07",
+   "id": "43a4566e",
+   "parent": "395e25fb",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.7,
+   "start_ms": 8.4,
    "input": {
     "query": "\"Oasis Grill\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "12062068",
-   "parent": "fa5d7b07",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 7.8,
-   "input": {
-    "url": "https://oasisgrill.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "cf7e5e7e",
-   "parent": "bcf6e6fd",
+   "id": "0445a27d",
+   "parent": "e98ff2f7",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.0,
+   "start_ms": 8.6,
    "input": {
     "restaurant": "Pakwan",
     "need": [
@@ -578,40 +565,53 @@
     ],
     "fetches": 1
    },
-   "latency_ms": 0.9
+   "latency_ms": 1.3
   },
   {
-   "id": "dc69965b",
-   "parent": "cf7e5e7e",
+   "id": "57453426",
+   "parent": "0445a27d",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.0,
+   "start_ms": 8.7,
    "input": {
     "query": "\"Pakwan\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "eb31831f",
-   "parent": "cf7e5e7e",
+   "id": "d71a8ca8",
+   "parent": "0445a27d",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.1,
+   "start_ms": 8.7,
    "input": {
     "url": "https://pakwanrestaurant.com/oferrell/"
    },
    "status": "ok",
    "output": "195 chars",
-   "latency_ms": 0.6
+   "latency_ms": 0.9
   },
   {
-   "id": "88eb24e2",
-   "parent": "bcf6e6fd",
+   "id": "9b77c9ae",
+   "parent": "395e25fb",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.9,
+   "input": {
+    "url": "https://oasisgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.4
+  },
+  {
+   "id": "6d8f4ed0",
+   "parent": "e98ff2f7",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.3,
+   "start_ms": 9.0,
    "input": {
     "restaurant": "Pharaohs Mediterranean Sandwiches",
     "need": [
@@ -627,24 +627,24 @@
    "latency_ms": 0.2
   },
   {
-   "id": "a7179e91",
-   "parent": "88eb24e2",
+   "id": "f23a93d7",
+   "parent": "6d8f4ed0",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 9.1,
    "input": {
     "query": "\"Pharaohs Mediterranean Sandwiches\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "0727dec8",
-   "parent": "88eb24e2",
+   "id": "3094b024",
+   "parent": "6d8f4ed0",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.4,
+   "start_ms": 9.1,
    "input": {
     "url": "http://pharaohssf.com"
    },
@@ -653,11 +653,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "92221e9e",
-   "parent": "bcf6e6fd",
+   "id": "b058919f",
+   "parent": "e98ff2f7",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.5,
+   "start_ms": 9.4,
    "input": {
     "restaurant": "Hang Ah Tea Room",
     "need": [
@@ -669,14 +669,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "fdad49f4",
-   "parent": "92221e9e",
+   "id": "1cbf5edb",
+   "parent": "b058919f",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.5,
+   "start_ms": 9.4,
    "input": {
     "query": "\"Hang Ah Tea Room\" San Francisco halal"
    },
@@ -685,11 +685,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "cead44fc",
-   "parent": "92221e9e",
+   "id": "b091fb60",
+   "parent": "b058919f",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.5,
+   "start_ms": 9.5,
    "input": {
     "url": "https://hangahtearoom.com/"
    },
@@ -698,11 +698,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "b98c22a1",
-   "parent": "cf7e5e7e",
+   "id": "1ad34815",
+   "parent": "0445a27d",
    "name": "extract_evidence",
    "kind": "step",
-   "start_ms": 8.7,
+   "start_ms": 9.7,
    "input": {
     "url": "https://pakwanrestaurant.com/oferrell/",
     "fields": [
@@ -722,14 +722,14 @@
      "as_of": null
     }
    ],
-   "latency_ms": 0.2
+   "latency_ms": 0.3
   },
   {
-   "id": "f1b9e471",
-   "parent": "b98c22a1",
+   "id": "94370f49",
+   "parent": "1ad34815",
    "name": "llm.extract",
    "kind": "model",
-   "start_ms": 8.8,
+   "start_ms": 9.7,
    "input": {
     "user": "Restaurant: Pakwan\nURL: https://pakwanrestaurant.com/oferrell/\nQuestions (use the part before ':' as field):\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Pakwan O'Farrell. Pakistani and Indian food. All the meat we serve is halal (zabiha). Vegetarian curries every day. Open daily 11am to 11pm."
    },
@@ -740,11 +740,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "023a1276",
-   "parent": "bcf6e6fd",
+   "id": "39f266c1",
+   "parent": "e98ff2f7",
    "name": "selector",
    "kind": "step",
-   "start_ms": 9.2,
+   "start_ms": 10.2,
    "input": {
     "ranked": [
      "Pakwan",
@@ -766,14 +766,14 @@
     ],
     "declined": null
    },
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "fa6d9fe9",
-   "parent": "bcf6e6fd",
+   "id": "882ee5f4",
+   "parent": "e98ff2f7",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 9.3,
+   "start_ms": 10.3,
    "input": {
     "group": {
      "size": 3,
@@ -884,14 +884,14 @@
     "source": "template",
     "message": "For 3 in Chinatown on Fri Dec 11 at 12:30 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Oasis Grill (Financial District): nearby in Financial District; halal listed (needs re-check).\nBackup: Pharaohs Mediterranean Sandwiches (Tenderloin): nearby in Tenderloin; halal listed (needs re-check).\nFor Pakwan I couldn't confirm hours that day. Call +1 415-776-0160 before you go.\nI couldn't confirm halal options, hours that day for either, so call ahead: Oasis Grill +1 415-240-4291; Pharaohs Mediterranean Sandwiches +1 415-802-1824."
    },
-   "latency_ms": 11.9
+   "latency_ms": 13.1
   },
   {
-   "id": "757e1896",
-   "parent": "fa6d9fe9",
+   "id": "7cf38e2f",
+   "parent": "882ee5f4",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 9.4,
+   "start_ms": 10.4,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Chinatown\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"12:30\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 12:30 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Oasis Grill\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [\n    \"mediterranean\",\n    \"kebab\"\n   ],\n   \"phone\": \"+1 415-240-4291\",\n   \"website\": \"https://oasisgrill.com/\",\n   \"why\": [\n    \"nearby in Financial District\",\n    \"halal listed (needs re-check)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"listed as halal (last checked date unknown); web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"listed hours 'closed \\\"Temporarily closed\\"
    },
@@ -903,8 +903,8 @@
   }
  ],
  "meta": {
-  "trace_id": "501ba8025046",
-  "latency_ms": 21,
+  "trace_id": "c727af207ee8",
+  "latency_ms": 23,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

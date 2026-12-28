@@ -235,7 +235,7 @@
  ],
  "trace": [
   {
-   "id": "8549848d",
+   "id": "3bd25616",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -255,11 +255,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 21.2
+   "latency_ms": 23.9
   },
   {
-   "id": "49ef4415",
-   "parent": "8549848d",
+   "id": "744f66d3",
+   "parent": "3bd25616",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -301,14 +301,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "0ea85c35",
-   "parent": "8549848d",
+   "id": "8bf1086f",
+   "parent": "3bd25616",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Union Square",
@@ -328,7 +328,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 223,
+    "considered": 224,
     "excluded": [
      {
       "name": "Freddie's Sandwiches",
@@ -456,14 +456,14 @@
      ]
     ]
    },
-   "latency_ms": 7.2
+   "latency_ms": 8.2
   },
   {
-   "id": "2bda6ce4",
-   "parent": "8549848d",
+   "id": "83c4951d",
+   "parent": "3bd25616",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 7.8,
+   "start_ms": 9.0,
    "input": {
     "candidates": [
      "Mashaallah",
@@ -496,11 +496,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "b652d00c",
-   "parent": "8549848d",
+   "id": "3e174824",
+   "parent": "3bd25616",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.2,
+   "start_ms": 9.2,
    "input": {
     "restaurant": "Mashaallah",
     "need": [
@@ -512,27 +512,73 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 0.6
   },
   {
-   "id": "f6bf45c1",
-   "parent": "b652d00c",
+   "id": "af732bec",
+   "parent": "3e174824",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 9.3,
    "input": {
     "query": "\"Mashaallah\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "22cf4381",
-   "parent": "b652d00c",
+   "id": "28ee498d",
+   "parent": "3bd25616",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.5,
+   "input": {
+    "restaurant": "Oasis Grill",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.2
+  },
+  {
+   "id": "50687fc5",
+   "parent": "28ee498d",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.5,
+   "input": {
+    "query": "\"Oasis Grill\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "14ede3fb",
+   "parent": "28ee498d",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.4,
+   "start_ms": 9.6,
+   "input": {
+    "url": "https://oasisgrill.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "ca7983dc",
+   "parent": "3e174824",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.8,
    "input": {
     "url": "https://www.mashallahhalalfood.com"
    },
@@ -541,11 +587,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "7d4d84d6",
-   "parent": "8549848d",
+   "id": "d84c2d00",
+   "parent": "3bd25616",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.6,
+   "start_ms": 9.9,
    "input": {
     "restaurant": "Oasis Grill",
     "need": [
@@ -561,57 +607,11 @@
    "latency_ms": 0.2
   },
   {
-   "id": "6626c347",
-   "parent": "7d4d84d6",
+   "id": "203512f0",
+   "parent": "d84c2d00",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.6,
-   "input": {
-    "query": "\"Oasis Grill\" San Francisco halal hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "00dd3e76",
-   "parent": "7d4d84d6",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 8.7,
-   "input": {
-    "url": "https://oasisgrill.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "d0e5f457",
-   "parent": "8549848d",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 8.8,
-   "input": {
-    "restaurant": "Oasis Grill",
-    "need": [
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "0c0a34d4",
-   "parent": "d0e5f457",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 8.8,
+   "start_ms": 10.0,
    "input": {
     "query": "\"Oasis Grill\" San Francisco halal hours"
    },
@@ -620,11 +620,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "dff647eb",
-   "parent": "d0e5f457",
+   "id": "80e42e3e",
+   "parent": "d84c2d00",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.8,
+   "start_ms": 10.0,
    "input": {
     "url": "https://oasisgrill.com/"
    },
@@ -633,11 +633,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "3aa321c4",
-   "parent": "8549848d",
+   "id": "e2ed2db7",
+   "parent": "3bd25616",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 9.0,
+   "start_ms": 10.1,
    "input": {
     "restaurant": "Pakwan",
     "need": [
@@ -659,14 +659,14 @@
     ],
     "fetches": 1
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.5
   },
   {
-   "id": "11454510",
-   "parent": "3aa321c4",
+   "id": "a868ec3a",
+   "parent": "e2ed2db7",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 9.0,
+   "start_ms": 10.1,
    "input": {
     "query": "\"Pakwan\" San Francisco halal hours"
    },
@@ -675,24 +675,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "1931d83c",
-   "parent": "3aa321c4",
+   "id": "55a46a40",
+   "parent": "e2ed2db7",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 9.1,
+   "start_ms": 10.2,
    "input": {
     "url": "https://pakwanrestaurant.com/oferrell/"
    },
    "status": "ok",
    "output": "195 chars",
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "97815f47",
-   "parent": "3aa321c4",
+   "id": "f65705ba",
+   "parent": "e2ed2db7",
    "name": "extract_evidence",
    "kind": "step",
-   "start_ms": 9.1,
+   "start_ms": 10.4,
    "input": {
     "url": "https://pakwanrestaurant.com/oferrell/",
     "fields": [
@@ -715,11 +715,11 @@
    "latency_ms": 0.2
   },
   {
-   "id": "b76d9552",
-   "parent": "97815f47",
+   "id": "1e0ea41f",
+   "parent": "f65705ba",
    "name": "llm.extract",
    "kind": "model",
-   "start_ms": 9.2,
+   "start_ms": 10.5,
    "input": {
     "user": "Restaurant: Pakwan\nURL: https://pakwanrestaurant.com/oferrell/\nQuestions (use the part before ':' as field):\n- diet:halal: does the restaurant serve halal food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Pakwan O'Farrell. Pakistani and Indian food. All the meat we serve is halal (zabiha). Vegetarian curries every day. Open daily 11am to 11pm."
    },
@@ -730,11 +730,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "697a24af",
-   "parent": "8549848d",
+   "id": "d7dadf8a",
+   "parent": "3bd25616",
    "name": "selector",
    "kind": "step",
-   "start_ms": 9.5,
+   "start_ms": 10.9,
    "input": {
     "ranked": [
      "Pakwan",
@@ -756,14 +756,14 @@
     ],
     "declined": null
    },
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "584a8967",
-   "parent": "8549848d",
+   "id": "8629c384",
+   "parent": "3bd25616",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 9.6,
+   "start_ms": 11.0,
    "input": {
     "group": {
      "size": 5,
@@ -873,14 +873,14 @@
     "source": "template",
     "message": "For 5 in Union Square on Fri Dec 11 at 7:00 PM, my first choice is Pakwan (Tenderloin): nearby in Tenderloin; halal listed (needs re-check); halal options confirmed (web).\nBackup: Mashaallah (SoMa): nearby in SoMa; halal listed.\nBackup: Oasis Grill (Financial District): nearby in Financial District; halal listed (needs re-check).\nI couldn't confirm hours that day for either, so call ahead: Pakwan +1 415-776-0160; Mashaallah +1 510-685-5254.\nFor Oasis Grill I couldn't confirm halal options, hours that day. Call +1 415-240-4291 before you go."
    },
-   "latency_ms": 11.6
+   "latency_ms": 12.9
   },
   {
-   "id": "0d5c1e03",
-   "parent": "584a8967",
+   "id": "bda38c30",
+   "parent": "8629c384",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 9.7,
+   "start_ms": 11.1,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 5,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pakwan\",\n   \"neighborhood\": \"Tenderloin\",\n   \"cuisines\": [\n    \"indian\",\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 415-776-0160\",\n   \"website\": \"https://pakwanrestaurant.com/oferrell/\",\n   \"why\": [\n    \"nearby in Tenderloin\",\n    \"halal listed (needs re-check)\",\n    \"halal options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions halal\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Su 11:00-23:00' (last checked 2025-06-29); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Mashaallah\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"pakistani\"\n   ],\n   \"phone\": \"+1 510-685-5254\",\n   \"website\": \"https://www.mashallahhalalfood.com\",\n   \"why\": [\n    \"nearby in SoMa\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no hours listed; web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   "
    },
@@ -892,8 +892,8 @@
   }
  ],
  "meta": {
-  "trace_id": "a1819153ecb1",
-  "latency_ms": 21,
+  "trace_id": "79658a5d3c01",
+  "latency_ms": 24,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

@@ -217,7 +217,7 @@
  ],
  "trace": [
   {
-   "id": "eadcdfb4",
+   "id": "2617ef77",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -235,11 +235,11 @@
     "notes": "my sister is celiac, otherwise easy"
    },
    "status": "ok",
-   "latency_ms": 19.7
+   "latency_ms": 21.9
   },
   {
-   "id": "073f065a",
-   "parent": "eadcdfb4",
+   "id": "3f8ff1b8",
+   "parent": "2617ef77",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -278,14 +278,14 @@
      "diet:gluten_free (from notes)"
     ]
    },
-   "latency_ms": 0.7
+   "latency_ms": 0.9
   },
   {
-   "id": "88cd33a0",
-   "parent": "073f065a",
+   "id": "eb4729c2",
+   "parent": "3f8ff1b8",
    "name": "llm.planner",
    "kind": "model",
-   "start_ms": 0.4,
+   "start_ms": 0.5,
    "input": {
     "user": "Note: 'my sister is celiac, otherwise easy'"
    },
@@ -296,11 +296,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "f4656b2f",
-   "parent": "eadcdfb4",
+   "id": "d5badb67",
+   "parent": "2617ef77",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.8,
+   "start_ms": 1.0,
    "input": {
     "area": [
      "SoMa",
@@ -438,14 +438,14 @@
      ]
     ]
    },
-   "latency_ms": 4.5
+   "latency_ms": 5.2
   },
   {
-   "id": "e2a438e4",
-   "parent": "eadcdfb4",
+   "id": "03a5ba70",
+   "parent": "2617ef77",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 5.5,
+   "start_ms": 6.4,
    "input": {
     "candidates": [
      "Burma Love",
@@ -480,11 +480,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "f4cc2609",
-   "parent": "eadcdfb4",
+   "id": "dc0f1ba2",
+   "parent": "2617ef77",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 5.7,
+   "start_ms": 6.6,
    "input": {
     "restaurant": "Burma Love",
     "need": [
@@ -506,40 +506,27 @@
     ],
     "fetches": 1
    },
-   "latency_ms": 1.3
+   "latency_ms": 1.4
   },
   {
-   "id": "e2e5819e",
-   "parent": "f4cc2609",
+   "id": "d2c1507d",
+   "parent": "dc0f1ba2",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 5.7,
+   "start_ms": 6.6,
    "input": {
     "query": "\"Burma Love\" San Francisco gluten-free hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "d6f6eb0d",
-   "parent": "f4cc2609",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 5.8,
-   "input": {
-    "url": "https://www.burmalove.co/"
-   },
-   "status": "ok",
-   "output": "183 chars",
-   "latency_ms": 0.8
-  },
-  {
-   "id": "425af441",
-   "parent": "eadcdfb4",
+   "id": "e87879c0",
+   "parent": "2617ef77",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 5.9,
+   "start_ms": 6.9,
    "input": {
     "restaurant": "Akiko's Sushi Bar",
     "need": [
@@ -551,14 +538,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "bcb74754",
-   "parent": "425af441",
+   "id": "6ab83ed9",
+   "parent": "e87879c0",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 6.0,
+   "start_ms": 6.9,
    "input": {
     "query": "\"Akiko's Sushi Bar\" San Francisco gluten-free"
    },
@@ -567,11 +554,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "18db7668",
-   "parent": "425af441",
+   "id": "589d77fe",
+   "parent": "e87879c0",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 6.0,
+   "start_ms": 7.0,
    "input": {
     "url": "https://akikossushibar.com/"
    },
@@ -580,11 +567,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "9b372bf4",
-   "parent": "eadcdfb4",
+   "id": "344f88ee",
+   "parent": "dc0f1ba2",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 7.2,
+   "input": {
+    "url": "https://www.burmalove.co/"
+   },
+   "status": "ok",
+   "output": "183 chars",
+   "latency_ms": 0.5
+  },
+  {
+   "id": "43fae05f",
+   "parent": "2617ef77",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 6.2,
+   "start_ms": 7.3,
    "input": {
     "restaurant": "Basil Canteen",
     "need": [
@@ -596,27 +596,40 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.2
   },
   {
-   "id": "f8eca023",
-   "parent": "9b372bf4",
+   "id": "26731d72",
+   "parent": "43fae05f",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 6.2,
+   "start_ms": 7.3,
    "input": {
     "query": "\"Basil Canteen\" San Francisco gluten-free"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.3
+   "latency_ms": 0.0
   },
   {
-   "id": "5509d50a",
-   "parent": "eadcdfb4",
+   "id": "89929b2f",
+   "parent": "43fae05f",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 7.4,
+   "input": {
+    "url": "https://www.basilcanteen.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5257bbe0",
+   "parent": "2617ef77",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 6.4,
+   "start_ms": 7.5,
    "input": {
     "restaurant": "Biscuits & Blues",
     "need": [
@@ -631,11 +644,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "2b05fdf9",
-   "parent": "5509d50a",
+   "id": "58c1cb26",
+   "parent": "5257bbe0",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 6.4,
+   "start_ms": 7.5,
    "input": {
     "query": "\"Biscuits & Blues\" San Francisco gluten-free"
    },
@@ -644,11 +657,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "3f26217b",
-   "parent": "5509d50a",
+   "id": "25b97239",
+   "parent": "5257bbe0",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 6.4,
+   "start_ms": 7.6,
    "input": {
     "url": "https://biscuitsandblues.com/"
    },
@@ -657,24 +670,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "14b226ea",
-   "parent": "9b372bf4",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 6.5,
-   "input": {
-    "url": "https://www.basilcanteen.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "affa3099",
-   "parent": "f4cc2609",
+   "id": "6e6b28ac",
+   "parent": "dc0f1ba2",
    "name": "extract_evidence",
    "kind": "step",
-   "start_ms": 6.6,
+   "start_ms": 7.7,
    "input": {
     "url": "https://www.burmalove.co/",
     "fields": [
@@ -697,11 +697,11 @@
    "latency_ms": 0.3
   },
   {
-   "id": "99067c01",
-   "parent": "affa3099",
+   "id": "0ea40d79",
+   "parent": "6e6b28ac",
    "name": "llm.extract",
    "kind": "model",
-   "start_ms": 6.7,
+   "start_ms": 7.8,
    "input": {
     "user": "Restaurant: Burma Love\nURL: https://www.burmalove.co/\nQuestions (use the part before ':' as field):\n- diet:gluten_free: does the restaurant serve gluten-free food?\n- hours: what are the opening hours?\n\nPAGE TEXT:\n[SYNTHETIC TEST FIXTURE - not real restaurant content] Burma Love, Mint Plaza. Many dishes are gluten-free; ask your server for the gluten-free menu. Vegan options marked on the menu."
    },
@@ -712,11 +712,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "bdf74851",
-   "parent": "eadcdfb4",
+   "id": "4903f05a",
+   "parent": "2617ef77",
    "name": "selector",
    "kind": "step",
-   "start_ms": 7.1,
+   "start_ms": 8.3,
    "input": {
     "ranked": [
      "Burma Love",
@@ -741,11 +741,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "7fe0c8f4",
-   "parent": "eadcdfb4",
+   "id": "da3d686d",
+   "parent": "2617ef77",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 7.3,
+   "start_ms": 8.4,
    "input": {
     "group": {
      "size": 3,
@@ -851,14 +851,14 @@
     "source": "template",
     "message": "For 3 in SoMa on Fri Dec 11 at 7:00 PM, my first choice is Burma Love (SoMa): in SoMa; gluten-free listed (needs re-check); gluten-free options confirmed (web).\nBackup: Akiko's Sushi Bar (Union Square): nearby in Union Square; open at that time per listed hours.\nBackup: Basil Canteen (Civic Center): nearby in Civic Center; open at that time per listed hours.\nFor Burma Love I couldn't confirm hours that day. Call +1 415-764-4965 before you go.\nI couldn't confirm gluten-free options for either, so call ahead: Akiko's Sushi Bar +1 415-989-8218; Basil Canteen +1 415-552-3963."
    },
-   "latency_ms": 12.4
+   "latency_ms": 13.5
   },
   {
-   "id": "310eb3ef",
-   "parent": "7fe0c8f4",
+   "id": "3c8832f8",
+   "parent": "da3d686d",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 7.4,
+   "start_ms": 8.5,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"SoMa\",\n  \"date\": \"2026-12-11\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"gluten_free\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Burma Love\",\n   \"neighborhood\": \"SoMa\",\n   \"cuisines\": [\n    \"burmese\"\n   ],\n   \"phone\": \"+1 415-764-4965\",\n   \"website\": \"https://www.burmalove.co/\",\n   \"why\": [\n    \"in SoMa\",\n    \"gluten-free listed (needs re-check)\",\n    \"gluten-free options confirmed (web)\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"confirmed_web\",\n     \"detail\": \"page mentions gluten-free\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours 'Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:00' (last checked 2025-11-10); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Akiko's Sushi Bar\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"sushi\"\n   ],\n   \"phone\": \"+1 415-989-8218\",\n   \"website\": \"https://akikossushibar.com/\",\n   \"why\": [\n    \"nearby in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:gluten_free\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no gluten-free information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Fri Dec 11, 7:00 PM per listed hours '11:00-14:"
    },
@@ -870,8 +870,8 @@
   }
  ],
  "meta": {
-  "trace_id": "7f5ca9e0b2d0",
-  "latency_ms": 20,
+  "trace_id": "7f87deb77deb",
+  "latency_ms": 22,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

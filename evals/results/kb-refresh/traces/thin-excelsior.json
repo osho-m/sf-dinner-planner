@@ -166,7 +166,7 @@
  ],
  "trace": [
   {
-   "id": "4067eea5",
+   "id": "7be9cc73",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -186,11 +186,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 32.6
+   "latency_ms": 37.3
   },
   {
-   "id": "710c5be7",
-   "parent": "4067eea5",
+   "id": "c765eba6",
+   "parent": "7be9cc73",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -225,14 +225,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "796688e9",
-   "parent": "4067eea5",
+   "id": "83507927",
+   "parent": "7be9cc73",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.7,
    "input": {
     "area": [
      "Excelsior",
@@ -289,24 +289,24 @@
      ]
     ]
    },
-   "latency_ms": 0.6
+   "latency_ms": 0.8
   },
   {
-   "id": "c65a2442",
-   "parent": "4067eea5",
+   "id": "d73297c0",
+   "parent": "7be9cc73",
    "name": "widen_area",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 1.1,
+   "start_ms": 1.6,
    "reason": "nothing there serves French food"
   },
   {
-   "id": "b3d1b4a4",
-   "parent": "4067eea5",
+   "id": "b41cb3a0",
+   "parent": "7be9cc73",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 1.1,
+   "start_ms": 1.6,
    "input": {
     "area": [
      "Excelsior",
@@ -375,6 +375,10 @@
       2.5
      ],
      [
+      "The Old Clam House",
+      2.5
+     ],
+     [
       "Zante Pizza & Indian Cuisine",
       2.5
      ],
@@ -389,21 +393,17 @@
      [
       "Chacho Sushi",
       2.0
-     ],
-     [
-      "El Pollo Supremo",
-      2.0
      ]
     ]
    },
-   "latency_ms": 1.8
+   "latency_ms": 2.2
   },
   {
-   "id": "2834222d",
-   "parent": "4067eea5",
+   "id": "6ebd2f76",
+   "parent": "7be9cc73",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 3.1,
+   "start_ms": 3.9,
    "input": {
     "area": [
      "Excelsior",
@@ -445,7 +445,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 532,
+    "considered": 534,
     "excluded": [
      {
       "name": "Cafe Mason",
@@ -502,7 +502,7 @@
       ]
      },
      {
-      "name": "Lou's Cafe",
+      "name": "Lou's Sandwiches Cafe",
       "why": [
        "listed hours 'Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su 09:00-16:00' say closed Sat Dec 12, 6:00 PM"
       ]
@@ -621,16 +621,16 @@
      ]
     ]
    },
-   "latency_ms": 16.3
+   "latency_ms": 17.9
   },
   {
-   "id": "b5f36b4a",
-   "parent": "4067eea5",
+   "id": "2ebcc09d",
+   "parent": "7be9cc73",
    "name": "look_further_cuisine",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 19.7,
+   "start_ms": 22.5,
    "found": [
     "Absinthe Brasserie & Bar",
     "Chez Maman",
@@ -639,11 +639,11 @@
    "km": 8.0
   },
   {
-   "id": "fdffb42f",
-   "parent": "4067eea5",
+   "id": "9e59b780",
+   "parent": "7be9cc73",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 19.7,
+   "start_ms": 22.5,
    "input": {
     "candidates": [
      "Absinthe Brasserie & Bar",
@@ -652,11 +652,11 @@
      "Dim the Way",
      "Fiore Caff\u00e8",
      "Nute's",
+     "The Old Clam House",
      "Zante Pizza & Indian Cuisine",
      "Ay Caray Taqueria",
      "B&W Kitchen",
-     "Chacho Sushi",
-     "El Pollo Supremo"
+     "Chacho Sushi"
     ]
    },
    "status": "ok",
@@ -681,17 +681,18 @@
      "Dim the Way",
      "Fiore Caff\u00e8",
      "Nute's",
+     "The Old Clam House",
      "Zante Pizza & Indian Cuisine"
     ]
    },
    "latency_ms": 0.0
   },
   {
-   "id": "c043c15a",
-   "parent": "4067eea5",
+   "id": "d4e5e981",
+   "parent": "7be9cc73",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 20.1,
+   "start_ms": 22.8,
    "input": {
     "restaurant": "Bouche",
     "need": [
@@ -703,40 +704,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.2
+   "latency_ms": 1.0
   },
   {
-   "id": "15446f2f",
-   "parent": "c043c15a",
+   "id": "b1adbab1",
+   "parent": "d4e5e981",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 20.1,
+   "start_ms": 22.8,
    "input": {
     "query": "\"Bouche\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.5
   },
   {
-   "id": "e08f9b61",
-   "parent": "c043c15a",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 20.3,
-   "input": {
-    "url": "https://www.bouchesf.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "efe7826d",
-   "parent": "4067eea5",
+   "id": "85ef1942",
+   "parent": "7be9cc73",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 20.4,
+   "start_ms": 23.1,
    "input": {
     "restaurant": "Ay Caray Taqueria",
     "need": [
@@ -748,40 +736,53 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "797f7f46",
-   "parent": "efe7826d",
+   "id": "9b372b0b",
+   "parent": "85ef1942",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 20.5,
+   "start_ms": 23.1,
    "input": {
     "query": "\"Ay Caray Taqueria\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "bc37daf3",
-   "parent": "efe7826d",
+   "id": "78ad440e",
+   "parent": "85ef1942",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 20.5,
+   "start_ms": 23.2,
    "input": {
     "url": "https://www.instagram.com/taqueriaaycaray/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.2
   },
   {
-   "id": "c1ea82f7",
-   "parent": "4067eea5",
+   "id": "46175c1a",
+   "parent": "d4e5e981",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 23.3,
+   "input": {
+    "url": "https://www.bouchesf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.4
+  },
+  {
+   "id": "eb70373d",
+   "parent": "7be9cc73",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 20.6,
+   "start_ms": 23.6,
    "input": {
     "restaurant": "B&W Kitchen",
     "need": [
@@ -793,14 +794,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.4
   },
   {
-   "id": "72a478e2",
-   "parent": "c1ea82f7",
+   "id": "bc61f746",
+   "parent": "eb70373d",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 20.6,
+   "start_ms": 23.6,
    "input": {
     "query": "\"B&W Kitchen\" San Francisco hours"
    },
@@ -809,24 +810,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "8f6d3db3",
-   "parent": "c1ea82f7",
+   "id": "85841c5b",
+   "parent": "eb70373d",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 20.7,
+   "start_ms": 23.7,
    "input": {
     "url": "http://bwkitchensf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.3
   },
   {
-   "id": "c9db72d3",
-   "parent": "4067eea5",
+   "id": "f77c5c57",
+   "parent": "7be9cc73",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 20.8,
+   "start_ms": 23.8,
    "input": {
     "restaurant": "Chacho Sushi",
     "need": [
@@ -838,14 +839,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "c8d76d48",
-   "parent": "c9db72d3",
+   "id": "8b30934b",
+   "parent": "f77c5c57",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 20.8,
+   "start_ms": 23.9,
    "input": {
     "query": "\"Chacho Sushi\" San Francisco hours"
    },
@@ -854,24 +855,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "e97e0dfd",
-   "parent": "c9db72d3",
+   "id": "dcb29c1d",
+   "parent": "f77c5c57",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 20.9,
+   "start_ms": 23.9,
    "input": {
     "url": "https://www.chachosushi.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "84e18e76",
-   "parent": "4067eea5",
+   "id": "284878b2",
+   "parent": "7be9cc73",
    "name": "selector",
    "kind": "step",
-   "start_ms": 21.1,
+   "start_ms": 24.3,
    "input": {
     "ranked": [
      "Absinthe Brasserie & Bar",
@@ -880,11 +881,11 @@
      "Dim the Way",
      "Fiore Caff\u00e8",
      "Nute's",
+     "The Old Clam House",
      "Zante Pizza & Indian Cuisine",
      "Ay Caray Taqueria",
      "B&W Kitchen",
-     "Chacho Sushi",
-     "El Pollo Supremo"
+     "Chacho Sushi"
     ]
    },
    "status": "ok",
@@ -899,11 +900,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "b2fe67b3",
-   "parent": "4067eea5",
+   "id": "6abd9e88",
+   "parent": "7be9cc73",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 21.1,
+   "start_ms": 24.4,
    "input": {
     "group": {
      "size": 4,
@@ -994,14 +995,14 @@
     "source": "template",
     "message": "For 4 in Excelsior on Sat Dec 12 at 6:00 PM, my first choice is Absinthe Brasserie & Bar (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine; open at that time per listed hours.\nBackup: Chez Maman (Hayes Valley): further out in Hayes Valley (about 6 km away); matches cuisine.\nBackup: Bouche (Union Square): further out in Union Square (about 7 km away); matches cuisine.\nI looked beyond Excelsior because nothing there serves French food.\nFor Bouche I couldn't confirm hours that day. Call +1 415-956-0396 before you go."
    },
-   "latency_ms": 11.5
+   "latency_ms": 12.9
   },
   {
-   "id": "2806ea1e",
-   "parent": "b2fe67b3",
+   "id": "78f17666",
+   "parent": "6abd9e88",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 21.2,
+   "start_ms": 24.5,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Excelsior\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"18:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Absinthe Brasserie & Bar\",\n   \"neighborhood\": \"Hayes Valley\",\n   \"cuisines\": [\n    \"french\",\n    \"american\"\n   ],\n   \"phone\": \"+1 415-551-1590\",\n   \"website\": \"https://www.absinthe.com/\",\n   \"why\": [\n    \"further out in Hayes Valley (about 6 km away)\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Mo-We,Su 17:00-21:00; Th-Sa 17:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Chez Maman\",\n   \"neighborhood\": \"Hayes Valley\",\n   \"cuisines\": [\n    \"american\",\n    \"french\"\n   ],\n   \"phone\": \"+1 415-355-9067\",\n   \"website\": \"http://www.chezmamansf.com/\",\n   \"why\": [\n    \"further out in Hayes Valley (about 6 km away)\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 6:00 PM per listed hours 'Mo-Fr 11:30-22:00; Sa, Su 10:30-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Bouche\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"french\"\n   ],\n   \"phone\": \"+1 415-956-0396\",\n   \"website\": \"https://www.b"
    },
@@ -1013,8 +1014,8 @@
   }
  ],
  "meta": {
-  "trace_id": "730df3321214",
-  "latency_ms": 33,
+  "trace_id": "d9e7c0b1d6f4",
+  "latency_ms": 37,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

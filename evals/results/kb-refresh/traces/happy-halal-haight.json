@@ -228,7 +228,7 @@
  ],
  "trace": [
   {
-   "id": "3f477fbd",
+   "id": "e1a0427d",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -250,11 +250,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 33.0
+   "latency_ms": 34.1
   },
   {
-   "id": "13a0bd60",
-   "parent": "3f477fbd",
+   "id": "91add5eb",
+   "parent": "e1a0427d",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -296,14 +296,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 3.4
+   "latency_ms": 4.5
   },
   {
-   "id": "9e530e22",
-   "parent": "3f477fbd",
+   "id": "45c4525c",
+   "parent": "e1a0427d",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 3.6,
+   "start_ms": 4.7,
    "input": {
     "area": [
      "Haight-Ashbury",
@@ -370,6 +370,12 @@
       "why": [
        "listed hours 'Mo-Fr 08:00-13:30; Sa-Su 08:00-14:30' say closed Sat Dec 12, 7:00 PM"
       ]
+     },
+     {
+      "name": "The Breakfast Club at Midtown",
+      "why": [
+       "listed hours '07:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
      }
     ],
     "top": [
@@ -407,14 +413,14 @@
      ]
     ]
    },
-   "latency_ms": 7.9
+   "latency_ms": 9.2
   },
   {
-   "id": "ba196b31",
-   "parent": "3f477fbd",
+   "id": "4d4127e4",
+   "parent": "e1a0427d",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 11.6,
+   "start_ms": 14.0,
    "input": {
     "candidates": [
      "Abu Salim Middle Eastern Grill",
@@ -450,13 +456,105 @@
    "latency_ms": 0.0
   },
   {
-   "id": "2954de9b",
-   "parent": "3f477fbd",
+   "id": "ca7c606e",
+   "parent": "e1a0427d",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 12.1,
+   "start_ms": 14.4,
    "input": {
     "restaurant": "Bizza",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.7
+  },
+  {
+   "id": "0d7c104e",
+   "parent": "ca7c606e",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 14.5,
+   "input": {
+    "query": "\"Bizza\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.3
+  },
+  {
+   "id": "65474201",
+   "parent": "ca7c606e",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 14.8,
+   "input": {
+    "url": "https://eatbizza.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.3
+  },
+  {
+   "id": "7be00e35",
+   "parent": "e1a0427d",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 14.9,
+   "input": {
+    "restaurant": "Beit Rima",
+    "need": [
+     "diet:halal",
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "580748f3",
+   "parent": "7be00e35",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 15.0,
+   "input": {
+    "query": "\"Beit Rima\" San Francisco halal hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "207a274a",
+   "parent": "7be00e35",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 15.1,
+   "input": {
+    "url": "https://beitrimasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "d1cd88f4",
+   "parent": "e1a0427d",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 15.3,
+   "input": {
+    "restaurant": "Beit Rima",
     "need": [
      "diet:halal",
      "hours"
@@ -470,129 +568,37 @@
    "latency_ms": 0.4
   },
   {
-   "id": "4e7068b9",
-   "parent": "2954de9b",
+   "id": "da96f527",
+   "parent": "d1cd88f4",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 12.2,
-   "input": {
-    "query": "\"Bizza\" San Francisco halal hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.2
-  },
-  {
-   "id": "9fc4b5f6",
-   "parent": "2954de9b",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 12.5,
-   "input": {
-    "url": "https://eatbizza.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "7c8ea4ac",
-   "parent": "3f477fbd",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 12.6,
-   "input": {
-    "restaurant": "Beit Rima",
-    "need": [
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.2
-  },
-  {
-   "id": "668f845c",
-   "parent": "7c8ea4ac",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 12.7,
+   "start_ms": 15.4,
    "input": {
     "query": "\"Beit Rima\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "bcb8b684",
-   "parent": "7c8ea4ac",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 12.8,
-   "input": {
-    "url": "https://beitrimasf.com/"
-   },
-   "status": "ok",
-   "output": "no page",
    "latency_ms": 0.0
   },
   {
-   "id": "8a4ac23b",
-   "parent": "3f477fbd",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 13.0,
-   "input": {
-    "restaurant": "Beit Rima",
-    "need": [
-     "diet:halal",
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.2
-  },
-  {
-   "id": "b4f8b436",
-   "parent": "8a4ac23b",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 13.1,
-   "input": {
-    "query": "\"Beit Rima\" San Francisco halal hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "d3874c0f",
-   "parent": "8a4ac23b",
+   "id": "1568b39d",
+   "parent": "d1cd88f4",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 13.2,
+   "start_ms": 15.4,
    "input": {
     "url": "https://beitrimasf.com/locations/castro/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "7d40b88f",
-   "parent": "3f477fbd",
+   "id": "7ae0e88b",
+   "parent": "e1a0427d",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 13.2,
+   "start_ms": 15.5,
    "input": {
     "restaurant": "Mezze and Mooore",
     "need": [
@@ -608,37 +614,37 @@
    "latency_ms": 0.2
   },
   {
-   "id": "6b9490d8",
-   "parent": "7d40b88f",
+   "id": "780c010b",
+   "parent": "7ae0e88b",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 13.2,
+   "start_ms": 15.5,
    "input": {
     "query": "\"Mezze and Mooore\" San Francisco halal hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "dafb9105",
-   "parent": "7d40b88f",
+   "id": "e95c2321",
+   "parent": "7ae0e88b",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 13.3,
+   "start_ms": 15.6,
    "input": {
     "url": "https://www.mezzeandmooore.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "f9bb9b0c",
-   "parent": "3f477fbd",
+   "id": "e8ea1be5",
+   "parent": "e1a0427d",
    "name": "selector",
    "kind": "step",
-   "start_ms": 13.6,
+   "start_ms": 16.0,
    "input": {
     "ranked": [
      "Abu Salim Middle Eastern Grill",
@@ -663,11 +669,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "9a5732d4",
-   "parent": "3f477fbd",
+   "id": "236ae843",
+   "parent": "e1a0427d",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 13.8,
+   "start_ms": 16.1,
    "input": {
     "group": {
      "size": 4,
@@ -775,14 +781,14 @@
     "source": "template",
     "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; matches cuisine; halal listed.\nBackup: Bizza (Haight-Ashbury): in Haight-Ashbury; matches cuisine.\nBackup: Beit Rima (Cole Valley): nearby in Cole Valley; matches cuisine.\nI couldn't confirm halal options, hours that day for either, so call ahead: Bizza +1 415-814-2580; Beit Rima +1 415-566-1274."
    },
-   "latency_ms": 19.2
+   "latency_ms": 18.0
   },
   {
-   "id": "cce9ab61",
-   "parent": "9a5732d4",
+   "id": "e51581a6",
+   "parent": "236ae843",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 14.0,
+   "start_ms": 16.2,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\",\n    \"halal listed\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Bizza\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"mediterranean\",\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-814-2580\",\n   \"website\": \"https://eatbizza.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-00:15' (last checked 2026-04-12); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hal"
    },
@@ -794,8 +800,8 @@
   }
  ],
  "meta": {
-  "trace_id": "09ed641cc36b",
-  "latency_ms": 33,
+  "trace_id": "ee0ef2a56f6e",
+  "latency_ms": 34,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

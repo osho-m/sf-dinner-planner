@@ -41,7 +41,7 @@
  ],
  "trace": [
   {
-   "id": "e923311c",
+   "id": "4f8ff7df",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -59,11 +59,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 12.8
+   "latency_ms": 14.9
   },
   {
-   "id": "1c2b8580",
-   "parent": "e923311c",
+   "id": "938567fd",
+   "parent": "4f8ff7df",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -95,14 +95,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "6ffd1785",
-   "parent": "e923311c",
+   "id": "2fe845b1",
+   "parent": "4f8ff7df",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Fisherman's Wharf",
@@ -242,14 +242,14 @@
      ]
     ]
    },
-   "latency_ms": 1.7
+   "latency_ms": 2.1
   },
   {
-   "id": "ed7ee57a",
-   "parent": "e923311c",
+   "id": "732df307",
+   "parent": "4f8ff7df",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.2,
+   "start_ms": 2.8,
    "input": {
     "candidates": [
      "Applebee's",
@@ -283,11 +283,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "99b64532",
-   "parent": "e923311c",
+   "id": "aa63f308",
+   "parent": "4f8ff7df",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 2.5,
+   "start_ms": 3.0,
    "input": {
     "restaurant": "Applebee's",
     "need": [
@@ -299,53 +299,27 @@
     "settled": [],
     "fetches": 2
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.9
   },
   {
-   "id": "b0c374bf",
-   "parent": "99b64532",
+   "id": "a5a328bd",
+   "parent": "aa63f308",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 2.5,
+   "start_ms": 3.0,
    "input": {
     "query": "\"Applebee's\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.4
   },
   {
-   "id": "4dc132f7",
-   "parent": "99b64532",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 2.7,
-   "input": {
-    "url": "https://restaurants.applebees.com/en-us/ca/san-francisco/2770-taylor-st-77043"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.1
-  },
-  {
-   "id": "8cb0fac1",
-   "parent": "99b64532",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 2.8,
-   "input": {
-    "url": "https://www.applebees.com/en/menu?StoreNumber=77043&action=viewmenu"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "0b0cb805",
-   "parent": "e923311c",
+   "id": "f215ee68",
+   "parent": "4f8ff7df",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.0,
+   "start_ms": 3.3,
    "input": {
     "restaurant": "Blue Mermaid",
     "need": [
@@ -357,40 +331,66 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "18a61a93",
-   "parent": "0b0cb805",
+   "id": "567599a6",
+   "parent": "f215ee68",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.0,
+   "start_ms": 3.3,
    "input": {
     "query": "\"Blue Mermaid\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "270540f4",
-   "parent": "0b0cb805",
+   "id": "f109e8fb",
+   "parent": "f215ee68",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.0,
+   "start_ms": 3.4,
    "input": {
     "url": "https://www.argonauthotel.com/fishermans-wharf-seafood-restaurants/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "01a9f48d",
-   "parent": "e923311c",
+   "id": "b353ca34",
+   "parent": "aa63f308",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.5,
+   "input": {
+    "url": "https://restaurants.applebees.com/en-us/ca/san-francisco/2770-taylor-st-77043"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "30c91f3c",
+   "parent": "aa63f308",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 3.7,
+   "input": {
+    "url": "https://www.applebees.com/en/menu?StoreNumber=77043&action=viewmenu"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "af40a5d3",
+   "parent": "4f8ff7df",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.1,
+   "start_ms": 3.8,
    "input": {
     "restaurant": "Acquolina",
     "need": [
@@ -402,14 +402,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.4
   },
   {
-   "id": "43deecb7",
-   "parent": "01a9f48d",
+   "id": "c9be25c1",
+   "parent": "af40a5d3",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.1,
+   "start_ms": 3.8,
    "input": {
     "query": "\"Acquolina\" San Francisco hours"
    },
@@ -418,24 +418,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "f24c5a2a",
-   "parent": "01a9f48d",
+   "id": "08a19088",
+   "parent": "af40a5d3",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.1,
+   "start_ms": 3.9,
    "input": {
     "url": "https://www.facebook.com/Acquolina-446017905573613/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.3
   },
   {
-   "id": "dc088a09",
-   "parent": "e923311c",
+   "id": "9e9ef986",
+   "parent": "4f8ff7df",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.3,
+   "start_ms": 4.0,
    "input": {
     "restaurant": "Blue Barn",
     "need": [
@@ -450,24 +450,24 @@
    "latency_ms": 0.2
   },
   {
-   "id": "e55bf4a7",
-   "parent": "dc088a09",
+   "id": "faf7512d",
+   "parent": "9e9ef986",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.3,
+   "start_ms": 4.0,
    "input": {
     "query": "\"Blue Barn\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "1b3f398a",
-   "parent": "dc088a09",
+   "id": "8546bb7c",
+   "parent": "9e9ef986",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.4,
+   "start_ms": 4.1,
    "input": {
     "url": "http://www.bluebarngourmet.com/"
    },
@@ -476,13 +476,13 @@
    "latency_ms": 0.0
   },
   {
-   "id": "36770d5d",
-   "parent": "e923311c",
+   "id": "afec6cdd",
+   "parent": "4f8ff7df",
    "name": "late_night_filter",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 3.6,
+   "start_ms": 4.4,
    "dropped": [
     "Applebee's",
     "Blue Mermaid",
@@ -491,11 +491,11 @@
    "kept": []
   },
   {
-   "id": "3b37e39d",
-   "parent": "e923311c",
+   "id": "6f2fad83",
+   "parent": "4f8ff7df",
    "name": "selector",
    "kind": "step",
-   "start_ms": 3.7,
+   "start_ms": 4.4,
    "input": {
     "ranked": [
      "Applebee's",
@@ -516,11 +516,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "091475a1",
-   "parent": "e923311c",
+   "id": "93f42dca",
+   "parent": "4f8ff7df",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 3.7,
+   "start_ms": 4.5,
    "input": {
     "group": {
      "size": 2,
@@ -544,14 +544,14 @@
     "source": "template",
     "message": "I don't know a place in or near Fisherman's Wharf that fits everyone for Tue Dec 15 at 4:00 AM. Nothing in my data or on the web fits every hard constraint (time and place) for that time. Try a nearby neighborhood or loosen one preference, and I'll look again."
    },
-   "latency_ms": 9.1
+   "latency_ms": 10.5
   },
   {
-   "id": "1c3b9054",
-   "parent": "091475a1",
+   "id": "356958bc",
+   "parent": "93f42dca",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 3.8,
+   "start_ms": 4.5,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"Fisherman's Wharf\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"04:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [],\n \"nothing_fits\": \"Nothing in my data or on the web fits every hard constraint (time and place) for that time.\",\n \"widened_area\": false,\n \"widen_reason\": \"\",\n \"budget_note\": null\n}"
    },
@@ -563,8 +563,8 @@
   }
  ],
  "meta": {
-  "trace_id": "955362c88c52",
-  "latency_ms": 13,
+  "trace_id": "2b6fea75929c",
+  "latency_ms": 15,
   "web_mode": "replay",
   "web_calls": 9,
   "models_used": [],

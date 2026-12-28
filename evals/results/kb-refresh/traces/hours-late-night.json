@@ -161,7 +161,7 @@
  ],
  "trace": [
   {
-   "id": "e1eebd0b",
+   "id": "b583aae5",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -179,11 +179,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 18.8
+   "latency_ms": 21.9
   },
   {
-   "id": "58206cd9",
-   "parent": "e1eebd0b",
+   "id": "f125992f",
+   "parent": "b583aae5",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -221,14 +221,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "f716e619",
-   "parent": "e1eebd0b",
+   "id": "24a1d97b",
+   "parent": "b583aae5",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Union Square",
@@ -246,7 +246,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 223,
+    "considered": 224,
     "excluded": [
      {
       "name": "Tommaso's Ristorante Italiano",
@@ -374,14 +374,14 @@
      ]
     ]
    },
-   "latency_ms": 6.4
+   "latency_ms": 7.5
   },
   {
-   "id": "8b466705",
-   "parent": "e1eebd0b",
+   "id": "d6944107",
+   "parent": "b583aae5",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 6.9,
+   "start_ms": 8.3,
    "input": {
     "candidates": [
      "Pinecrest Diner",
@@ -417,11 +417,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "91bc17b8",
-   "parent": "e1eebd0b",
+   "id": "c42d357b",
+   "parent": "b583aae5",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.2,
+   "start_ms": 8.6,
    "input": {
     "restaurant": "707 Sutter",
     "need": [
@@ -433,40 +433,85 @@
     "settled": [],
     "fetches": 2
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.7
   },
   {
-   "id": "899129a3",
-   "parent": "91bc17b8",
+   "id": "e6cdca8f",
+   "parent": "c42d357b",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.3,
+   "start_ms": 8.7,
    "input": {
     "query": "\"707 Sutter\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "ca340253",
-   "parent": "91bc17b8",
+   "id": "d06d5d01",
+   "parent": "c42d357b",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 7.4,
+   "start_ms": 9.0,
    "input": {
     "url": "https://www.707suttersf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "c1d699ec",
-   "parent": "91bc17b8",
+   "id": "bd5f3e1f",
+   "parent": "b583aae5",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 9.1,
+   "input": {
+    "restaurant": "Fogo de Ch\u00e3o",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.6
+  },
+  {
+   "id": "f3f81e6a",
+   "parent": "bd5f3e1f",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 9.1,
+   "input": {
+    "query": "\"Fogo de Ch\u00e3o\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "a3a85ee6",
+   "parent": "bd5f3e1f",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 7.5,
+   "start_ms": 9.2,
+   "input": {
+    "url": "https://fogodechao.com/location/san-francisco/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.4
+  },
+  {
+   "id": "03f4ff4a",
+   "parent": "c42d357b",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 9.3,
    "input": {
     "url": "https://www.707suttersf.com/menu"
    },
@@ -475,13 +520,13 @@
    "latency_ms": 0.0
   },
   {
-   "id": "0117e097",
-   "parent": "e1eebd0b",
+   "id": "42fee5e0",
+   "parent": "b583aae5",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.7,
+   "start_ms": 9.5,
    "input": {
-    "restaurant": "Fogo de Ch\u00e3o",
+    "restaurant": "John's Grill Live Jazz",
     "need": [
      "hours"
     ]
@@ -494,39 +539,39 @@
    "latency_ms": 0.5
   },
   {
-   "id": "1201bd93",
-   "parent": "0117e097",
+   "id": "fce498f3",
+   "parent": "42fee5e0",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.8,
+   "start_ms": 9.5,
    "input": {
-    "query": "\"Fogo de Ch\u00e3o\" San Francisco hours"
+    "query": "\"John's Grill Live Jazz\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
    "latency_ms": 0.0
   },
   {
-   "id": "e8ad589b",
-   "parent": "0117e097",
+   "id": "5ef58593",
+   "parent": "42fee5e0",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 7.8,
+   "start_ms": 9.6,
    "input": {
-    "url": "https://fogodechao.com/location/san-francisco/"
+    "url": "https://www.johnsgrill.com/"
    },
    "status": "ok",
    "output": "no page",
    "latency_ms": 0.4
   },
   {
-   "id": "94065917",
-   "parent": "e1eebd0b",
+   "id": "01da47ae",
+   "parent": "b583aae5",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.9,
+   "start_ms": 9.7,
    "input": {
-    "restaurant": "John's Grill Live Jazz",
+    "restaurant": "Lao Table",
     "need": [
      "hours"
     ]
@@ -539,56 +584,11 @@
    "latency_ms": 0.2
   },
   {
-   "id": "75dfde07",
-   "parent": "94065917",
+   "id": "2017dad8",
+   "parent": "01da47ae",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.0,
-   "input": {
-    "query": "\"John's Grill Live Jazz\" San Francisco hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "91121247",
-   "parent": "94065917",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 8.0,
-   "input": {
-    "url": "https://www.johnsgrill.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "1d29ede2",
-   "parent": "e1eebd0b",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 8.1,
-   "input": {
-    "restaurant": "Lao Table",
-    "need": [
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "78b1220d",
-   "parent": "1d29ede2",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 8.1,
+   "start_ms": 9.7,
    "input": {
     "query": "\"Lao Table\" San Francisco hours"
    },
@@ -597,26 +597,26 @@
    "latency_ms": 0.0
   },
   {
-   "id": "3570bee1",
-   "parent": "1d29ede2",
+   "id": "563c2242",
+   "parent": "01da47ae",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.2,
+   "start_ms": 9.8,
    "input": {
     "url": "https://laotablesf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "6e4a91fb",
-   "parent": "e1eebd0b",
+   "id": "cf01009c",
+   "parent": "b583aae5",
    "name": "late_night_filter",
    "kind": "step",
    "status": "ok",
    "latency_ms": 0,
-   "start_ms": 8.5,
+   "start_ms": 10.2,
    "dropped": [
     "Fogo de Ch\u00e3o"
    ],
@@ -627,11 +627,11 @@
    ]
   },
   {
-   "id": "d967a41e",
-   "parent": "e1eebd0b",
+   "id": "b2edf313",
+   "parent": "b583aae5",
    "name": "selector",
    "kind": "step",
-   "start_ms": 8.5,
+   "start_ms": 10.2,
    "input": {
     "ranked": [
      "Pinecrest Diner",
@@ -656,11 +656,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "aa035da7",
-   "parent": "e1eebd0b",
+   "id": "1702aac9",
+   "parent": "b583aae5",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 8.6,
+   "start_ms": 10.3,
    "input": {
     "group": {
      "size": 3,
@@ -747,14 +747,14 @@
     "source": "template",
     "message": "For 3 in Union Square on Sat Dec 12 at 1:00 AM, my first choice is Pinecrest Diner (Union Square): in Union Square; open at that time per listed hours.\nBackup: 707 Sutter (Union Square): in Union Square.\nBackup: Mel's Drive-In (Union Square): in Union Square.\nI couldn't confirm hours that day for either, so call ahead: 707 Sutter +1 415-346-7979; Mel's Drive-In +1 415-227-0793."
    },
-   "latency_ms": 10.2
+   "latency_ms": 11.6
   },
   {
-   "id": "8bf4f66f",
-   "parent": "aa035da7",
+   "id": "8d642ef8",
+   "parent": "1702aac9",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 8.7,
+   "start_ms": 10.4,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 3,\n  \"neighborhood\": \"Union Square\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"01:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Pinecrest Diner\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-885-6407\",\n   \"website\": \"https://pinecrestdiner.com/\",\n   \"why\": [\n    \"in Union Square\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 1:00 AM per listed hours 'Mo-Su,PH 00:00+'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"707 Sutter\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"korean\"\n   ],\n   \"phone\": \"+1 415-346-7979\",\n   \"website\": \"https://www.707suttersf.com/\",\n   \"why\": [\n    \"in Union Square\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 1:00 AM per listed hours 'Mo-Sa 11:30-02:00, Su 17:00-24:00' (last checked 2026-01-10); web check found nothing\"\n    }\n   },\n   \"not_confirmed\": [\n    \"hours that day\"\n   ]\n  },\n  {\n   \"name\": \"Mel's Drive-In\",\n   \"neighborhood\": \"Union Square\",\n   \"cuisines\": [\n    \"american\"\n   ],\n   \"phone\": \"+1 415-227-0793\",\n   \"website\": \"https://melsdrive-in.com/\",\n   \"why\": [\n    \"in Union Square\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": "
    },
@@ -766,8 +766,8 @@
   }
  ],
  "meta": {
-  "trace_id": "534883b83698",
-  "latency_ms": 19,
+  "trace_id": "56ecc8de416e",
+  "latency_ms": 22,
   "web_mode": "replay",
   "web_calls": 9,
   "models_used": [],

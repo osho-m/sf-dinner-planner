@@ -3,7 +3,7 @@
 - Mode: web replay, LLM off (deterministic tiers only), today pinned to 2026-12-09
 - Cases passed: **28 / 28**
 - Hard-rule (G*) failures: **0** across 28 cases
-- Checks run: 780
+- Checks run: 778
 
 | Category | Passed |
 |---|---|
@@ -66,9 +66,8 @@ I couldn't confirm gluten-free options for either, so call ahead: Akiko's Sushi 
 
 ```
 For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.
-Backup: 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine.
 Backup: Otra (Lower Haight): in Lower Haight; vegetarian listed.
-For 1428 Haight I couldn't confirm hours that day. Call +1 415-864-8484 before you go.
+Backup: Shizen (Lower Haight): in Lower Haight; vegetarian listed.
 ```
 </details>
 
@@ -186,11 +185,11 @@ I couldn't confirm hours that day for these, so call ahead: Aaha Indian Cuisine 
 
 ```
 For 4 in Haight-Ashbury on Fri Dec 25 at 6:00 PM (Christmas Day), my first choice is Mashaallah (SoMa): further out in SoMa (about 4 km away); halal listed; halal options confirmed (listing).
-Backup: 1428 Haight (Haight-Ashbury): in Haight-Ashbury.
 Backup: Bizza (Haight-Ashbury): in Haight-Ashbury.
+Backup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury.
 I looked beyond Haight-Ashbury because my data is thin there.
 For Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.
-I couldn't confirm halal options, hours that day for either, so call ahead: 1428 Haight +1 415-864-8484; Bizza +1 415-814-2580.
+I couldn't confirm halal options, hours that day for either, so call ahead: Bizza +1 415-814-2580; Cha Cha Cha +1 415-386-7670.
 ```
 </details>
 

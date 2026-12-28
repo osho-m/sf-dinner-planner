@@ -205,11 +205,11 @@
  ],
  "trace": [
   {
-   "id": "ccb5aa52",
+   "id": "a43f81ba",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
-   "start_ms": 0.0,
+   "start_ms": 0.1,
    "input": {
     "neighborhood": "Haight-Ashbury",
     "party_size": 4,
@@ -225,11 +225,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 15.4
+   "latency_ms": 17.3
   },
   {
-   "id": "6cb16d48",
-   "parent": "ccb5aa52",
+   "id": "385ab79b",
+   "parent": "a43f81ba",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -267,14 +267,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "a66e305b",
-   "parent": "ccb5aa52",
+   "id": "45e87352",
+   "parent": "a43f81ba",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Haight-Ashbury",
@@ -339,6 +339,12 @@
       "why": [
        "listed hours 'Mo-Fr 08:00-13:30; Sa-Su 08:00-14:30' say closed Sat Dec 12, 7:00 PM"
       ]
+     },
+     {
+      "name": "The Breakfast Club at Midtown",
+      "why": [
+       "listed hours '07:00-15:00' say closed Sat Dec 12, 7:00 PM"
+      ]
      }
     ],
     "top": [
@@ -376,14 +382,14 @@
      ]
     ]
    },
-   "latency_ms": 2.1
+   "latency_ms": 2.5
   },
   {
-   "id": "473fa660",
-   "parent": "ccb5aa52",
+   "id": "5fb8cde2",
+   "parent": "a43f81ba",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 2.6,
+   "start_ms": 3.3,
    "input": {
     "candidates": [
      "Abu Salim Middle Eastern Grill",
@@ -419,58 +425,13 @@
    "latency_ms": 0.0
   },
   {
-   "id": "05a06e75",
-   "parent": "ccb5aa52",
+   "id": "c1ece011",
+   "parent": "a43f81ba",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.0,
+   "start_ms": 3.6,
    "input": {
     "restaurant": "Cha Cha Cha",
-    "need": [
-     "diet:halal"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.2
-  },
-  {
-   "id": "8ef00b13",
-   "parent": "05a06e75",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 3.0,
-   "input": {
-    "query": "\"Cha Cha Cha\" San Francisco halal"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "b8aed1ef",
-   "parent": "05a06e75",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 3.1,
-   "input": {
-    "url": "https://www.chachachasf.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "9571fcc7",
-   "parent": "ccb5aa52",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 3.3,
-   "input": {
-    "restaurant": "Fish in the Box",
     "need": [
      "diet:halal"
     ]
@@ -483,11 +444,43 @@
    "latency_ms": 0.5
   },
   {
-   "id": "56a2ccce",
-   "parent": "9571fcc7",
+   "id": "867e3cc3",
+   "parent": "c1ece011",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.4,
+   "start_ms": 3.6,
+   "input": {
+    "query": "\"Cha Cha Cha\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.4
+  },
+  {
+   "id": "ec97a53a",
+   "parent": "a43f81ba",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 3.8,
+   "input": {
+    "restaurant": "Fish in the Box",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.4
+  },
+  {
+   "id": "265f6dae",
+   "parent": "ec97a53a",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 3.9,
    "input": {
     "query": "\"Fish in the Box\" San Francisco halal"
    },
@@ -496,26 +489,84 @@
    "latency_ms": 0.0
   },
   {
-   "id": "70bdf2fe",
-   "parent": "9571fcc7",
+   "id": "d93ec5a8",
+   "parent": "ec97a53a",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 3.4,
+   "start_ms": 4.0,
    "input": {
     "url": "https://www.fishinthebox-sf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.4
+   "latency_ms": 0.2
   },
   {
-   "id": "5b092604",
-   "parent": "ccb5aa52",
+   "id": "a088148e",
+   "parent": "c1ece011",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.0,
+   "input": {
+    "url": "https://www.chachachasf.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.0
+  },
+  {
+   "id": "5a7185c4",
+   "parent": "a43f81ba",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.5,
+   "start_ms": 4.3,
    "input": {
     "restaurant": "Flippin' Burger",
+    "need": [
+     "diet:halal"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.5
+  },
+  {
+   "id": "59e90c37",
+   "parent": "5a7185c4",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.3,
+   "input": {
+    "query": "\"Flippin' Burger\" San Francisco halal"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "7d0c34f3",
+   "parent": "5a7185c4",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 4.4,
+   "input": {
+    "url": "https://eatatflippinburger.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.3
+  },
+  {
+   "id": "8b958d03",
+   "parent": "a43f81ba",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.5,
+   "input": {
+    "restaurant": "Om Indian Cuisine",
     "need": [
      "diet:halal"
     ]
@@ -528,82 +579,37 @@
    "latency_ms": 0.2
   },
   {
-   "id": "2d59bdfd",
-   "parent": "5b092604",
+   "id": "955b69c9",
+   "parent": "8b958d03",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.6,
-   "input": {
-    "query": "\"Flippin' Burger\" San Francisco halal"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "d194ff97",
-   "parent": "5b092604",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 3.7,
-   "input": {
-    "url": "https://eatatflippinburger.com/"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.0
-  },
-  {
-   "id": "3e017791",
-   "parent": "ccb5aa52",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 3.9,
-   "input": {
-    "restaurant": "Om Indian Cuisine",
-    "need": [
-     "diet:halal"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "7f62e648",
-   "parent": "3e017791",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 3.9,
+   "start_ms": 4.5,
    "input": {
     "query": "\"Om Indian Cuisine\" San Francisco halal"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "cc560103",
-   "parent": "3e017791",
+   "id": "3e6c6688",
+   "parent": "8b958d03",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.0,
+   "start_ms": 4.6,
    "input": {
     "url": "https://omsanfrancisco,com"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "bf962427",
-   "parent": "ccb5aa52",
+   "id": "598d7b30",
+   "parent": "a43f81ba",
    "name": "selector",
    "kind": "step",
-   "start_ms": 4.2,
+   "start_ms": 5.0,
    "input": {
     "ranked": [
      "Abu Salim Middle Eastern Grill",
@@ -628,11 +634,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "4bc79f42",
-   "parent": "ccb5aa52",
+   "id": "ad0ef4a0",
+   "parent": "a43f81ba",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 4.2,
+   "start_ms": 5.1,
    "input": {
     "group": {
      "size": 4,
@@ -742,14 +748,14 @@
     "source": "template",
     "message": "For 4 in Haight-Ashbury on Sat Dec 12 at 7:00 PM, my first choice is Abu Salim Middle Eastern Grill (Haight-Ashbury): in Haight-Ashbury; halal listed; open at that time per listed hours.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nBackup: Fish in the Box (Haight-Ashbury): in Haight-Ashbury; open at that time per listed hours.\nI couldn't confirm halal options for either, so call ahead: Cha Cha Cha +1 415-386-7670; Fish in the Box +1 415-563-2828."
    },
-   "latency_ms": 11.1
+   "latency_ms": 12.3
   },
   {
-   "id": "bbf3c779",
-   "parent": "4bc79f42",
+   "id": "8e97c075",
+   "parent": "ad0ef4a0",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 4.4,
+   "start_ms": 5.2,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Haight-Ashbury\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [\n   \"halal\"\n  ],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Abu Salim Middle Eastern Grill\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"middle_eastern\"\n   ],\n   \"phone\": \"+1 415-522-0122\",\n   \"website\": \"https://www.abusalimsf.com/home\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"halal listed\",\n    \"open at that time per listed hours\",\n    \"halal options confirmed (listing)\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"listed as halal\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Su 11:00-21:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Cha Cha Cha\",\n   \"neighborhood\": \"Haight-Ashbury\",\n   \"cuisines\": [\n    \"caribbean\",\n    \"cuban\",\n    \"tapas\"\n   ],\n   \"phone\": \"+1 415-386-7670\",\n   \"website\": \"https://www.chachachasf.com/\",\n   \"why\": [\n    \"in Haight-Ashbury\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"diet:halal\": {\n     \"status\": \"unknown\",\n     \"detail\": \"no halal information; web check found nothing\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours '12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": [\n "
    },
@@ -761,8 +767,8 @@
   }
  ],
  "meta": {
-  "trace_id": "3e068b33723b",
-  "latency_ms": 15,
+  "trace_id": "a807daf0950f",
+  "latency_ms": 17,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

@@ -172,11 +172,11 @@
  ],
  "trace": [
   {
-   "id": "2fc21ab8",
+   "id": "21a32201",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
-   "start_ms": 0.0,
+   "start_ms": 0.1,
    "input": {
     "neighborhood": "North Beach",
     "party_size": 2,
@@ -194,11 +194,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 18.4
+   "latency_ms": 21.3
   },
   {
-   "id": "520806aa",
-   "parent": "2fc21ab8",
+   "id": "d5f3fb3d",
+   "parent": "21a32201",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -243,14 +243,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.3
+   "latency_ms": 0.5
   },
   {
-   "id": "e47bb639",
-   "parent": "2fc21ab8",
+   "id": "011262f3",
+   "parent": "21a32201",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "North Beach",
@@ -269,7 +269,7 @@
    },
    "status": "ok",
    "output": {
-    "considered": 191,
+    "considered": 192,
     "excluded": [
      {
       "name": "Freddie's Sandwiches",
@@ -397,14 +397,14 @@
      ]
     ]
    },
-   "latency_ms": 6.3
+   "latency_ms": 7.3
   },
   {
-   "id": "fd3c9578",
-   "parent": "2fc21ab8",
+   "id": "6c2c9c0a",
+   "parent": "21a32201",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 6.9,
+   "start_ms": 8.1,
    "input": {
     "candidates": [
      "Sodini's",
@@ -442,11 +442,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "d9085e19",
-   "parent": "2fc21ab8",
+   "id": "8c0fc4f7",
+   "parent": "21a32201",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.3,
+   "start_ms": 8.4,
    "input": {
     "restaurant": "Barbara Pinseria & Cocktail Bar",
     "need": [
@@ -458,40 +458,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.6
+   "latency_ms": 0.7
   },
   {
-   "id": "74ee2f01",
-   "parent": "d9085e19",
+   "id": "1beffdd1",
+   "parent": "8c0fc4f7",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.4,
+   "start_ms": 8.4,
    "input": {
     "query": "\"Barbara Pinseria & Cocktail Bar\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
-  },
-  {
-   "id": "e2511f8d",
-   "parent": "d9085e19",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 7.5,
-   "input": {
-    "url": "https://www.sfbarbara.com/"
-   },
-   "status": "ok",
-   "output": "no page",
    "latency_ms": 0.4
   },
   {
-   "id": "f5c13c64",
-   "parent": "2fc21ab8",
+   "id": "b35d6922",
+   "parent": "21a32201",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 7.7,
+   "start_ms": 8.7,
    "input": {
     "restaurant": "Il Casaro Pizzeria",
     "need": [
@@ -503,14 +490,14 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.3
   },
   {
-   "id": "cc8107db",
-   "parent": "f5c13c64",
+   "id": "9499bc27",
+   "parent": "b35d6922",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 7.7,
+   "start_ms": 8.8,
    "input": {
     "query": "\"Il Casaro Pizzeria\" San Francisco hours"
    },
@@ -519,24 +506,37 @@
    "latency_ms": 0.0
   },
   {
-   "id": "ebe28ebe",
-   "parent": "f5c13c64",
+   "id": "9b7be354",
+   "parent": "b35d6922",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 7.8,
+   "start_ms": 8.8,
    "input": {
     "url": "https://www.ilcasaropizzeria.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "9627e3c4",
-   "parent": "2fc21ab8",
+   "id": "468062b1",
+   "parent": "8c0fc4f7",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 8.9,
+   "input": {
+    "url": "https://www.sfbarbara.com/"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.2
+  },
+  {
+   "id": "63ade0db",
+   "parent": "21a32201",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.0,
+   "start_ms": 9.2,
    "input": {
     "restaurant": "Original Joe's",
     "need": [
@@ -548,40 +548,40 @@
     "settled": [],
     "fetches": 2
    },
-   "latency_ms": 0.5
+   "latency_ms": 0.6
   },
   {
-   "id": "ab76282d",
-   "parent": "9627e3c4",
+   "id": "b1d367cc",
+   "parent": "63ade0db",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.0,
+   "start_ms": 9.2,
    "input": {
     "query": "\"Original Joe's\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.1
+   "latency_ms": 0.0
   },
   {
-   "id": "3574fbbc",
-   "parent": "9627e3c4",
+   "id": "f636619d",
+   "parent": "63ade0db",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.1,
+   "start_ms": 9.3,
    "input": {
     "url": "https://originaljoes.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.2
+   "latency_ms": 0.3
   },
   {
-   "id": "0809194e",
-   "parent": "2fc21ab8",
+   "id": "19cbc065",
+   "parent": "21a32201",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 8.2,
+   "start_ms": 9.3,
    "input": {
     "restaurant": "Piazza Pellegrini",
     "need": [
@@ -593,40 +593,40 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.4
   },
   {
-   "id": "f632e5c5",
-   "parent": "0809194e",
+   "id": "e27be5a9",
+   "parent": "19cbc065",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 8.2,
+   "start_ms": 9.4,
    "input": {
     "query": "\"Piazza Pellegrini\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "ba951724",
-   "parent": "0809194e",
+   "id": "a619a32a",
+   "parent": "19cbc065",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.3,
+   "start_ms": 9.5,
    "input": {
     "url": "https://www.piazzapellegrini.com"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.2
   },
   {
-   "id": "bafecb9a",
-   "parent": "9627e3c4",
+   "id": "57587c4f",
+   "parent": "63ade0db",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 8.4,
+   "start_ms": 9.6,
    "input": {
     "url": "https://originaljoes.com/north-beach/menu/"
    },
@@ -635,11 +635,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "f581f33a",
-   "parent": "2fc21ab8",
+   "id": "a0535602",
+   "parent": "21a32201",
    "name": "selector",
    "kind": "step",
-   "start_ms": 8.7,
+   "start_ms": 10.0,
    "input": {
     "ranked": [
      "Sodini's",
@@ -664,11 +664,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "37009483",
-   "parent": "2fc21ab8",
+   "id": "f33985e6",
+   "parent": "21a32201",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 8.7,
+   "start_ms": 10.0,
    "input": {
     "group": {
      "size": 2,
@@ -762,14 +762,14 @@
     "source": "template",
     "message": "For 2 in North Beach on Tue Dec 15 at 7:30 PM, my first choice is Sodini's (North Beach): in North Beach; matches cuisine; open at that time per listed hours.\nBackup: Modi (Financial District): nearby in Financial District; matches cuisine.\nBackup: The Franciscan (Fisherman's Wharf): nearby in Fisherman's Wharf; matches cuisine."
    },
-   "latency_ms": 9.7
+   "latency_ms": 11.3
   },
   {
-   "id": "5adf1435",
-   "parent": "37009483",
+   "id": "a8731b87",
+   "parent": "f33985e6",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 8.9,
+   "start_ms": 10.1,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 2,\n  \"neighborhood\": \"North Beach\",\n  \"date\": \"2026-12-15\",\n  \"time\": \"19:30\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"Sodini's\",\n   \"neighborhood\": \"North Beach\",\n   \"cuisines\": [\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-291-0499\",\n   \"website\": \"https://sodinisgreenvalley.com/\",\n   \"why\": [\n    \"in North Beach\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 17:00-00:00; Sa-Su16:00-00:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"Modi\",\n   \"neighborhood\": \"Financial District\",\n   \"cuisines\": [\n    \"mexican\",\n    \"italian\"\n   ],\n   \"phone\": \"+1 415-757-0245\",\n   \"website\": \"https://www.sfmodi.com/\",\n   \"why\": [\n    \"nearby in Financial District\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Tue Dec 15, 7:30 PM per listed hours 'Mo-Fr 11:30-22:00; Su 16:00-21:30; Sa 12:00-22:00'\"\n    }\n   },\n   \"not_confirmed\": []\n  },\n  {\n   \"name\": \"The Franciscan\",\n   \"neighborhood\": \"Fisherman's Wharf\",\n   \"cuisines\": [\n    \"seafood\",\n    \"sandwich\",\n    \"burger\",\n    \"steak_house\",\n    \"salad\",\n    \"pizza\"\n   ],\n   \"phone\": \"+1 415-362-7733\",\n   \"web"
    },
@@ -781,8 +781,8 @@
   }
  ],
  "meta": {
-  "trace_id": "f65bd07fe49d",
-  "latency_ms": 19,
+  "trace_id": "2a01572a0c00",
+  "latency_ms": 21,
   "web_mode": "replay",
   "web_calls": 9,
   "models_used": [],

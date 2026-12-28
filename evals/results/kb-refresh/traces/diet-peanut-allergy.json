@@ -204,7 +204,7 @@
  ],
  "trace": [
   {
-   "id": "39de16ff",
+   "id": "07159bb1",
    "parent": null,
    "name": "pipeline",
    "kind": "agent",
@@ -226,11 +226,11 @@
     "notes": ""
    },
    "status": "ok",
-   "latency_ms": 16.5
+   "latency_ms": 18.7
   },
   {
-   "id": "3e539cc3",
-   "parent": "39de16ff",
+   "id": "a31e8dad",
+   "parent": "07159bb1",
    "name": "planner",
    "kind": "agent",
    "start_ms": 0.1,
@@ -269,14 +269,14 @@
     ],
     "notes_derived": []
    },
-   "latency_ms": 0.4
+   "latency_ms": 0.5
   },
   {
-   "id": "9245d161",
-   "parent": "39de16ff",
+   "id": "9b77617f",
+   "parent": "07159bb1",
    "name": "retriever",
    "kind": "agent",
-   "start_ms": 0.4,
+   "start_ms": 0.6,
    "input": {
     "area": [
      "Mission",
@@ -387,14 +387,14 @@
      ]
     ]
    },
-   "latency_ms": 3.0
+   "latency_ms": 3.6
   },
   {
-   "id": "22665395",
-   "parent": "39de16ff",
+   "id": "ce131c1f",
+   "parent": "07159bb1",
    "name": "checker",
    "kind": "agent",
-   "start_ms": 3.6,
+   "start_ms": 4.4,
    "input": {
     "candidates": [
      "La Taqueria",
@@ -430,13 +430,103 @@
    "latency_ms": 0.0
   },
   {
-   "id": "4de4cd52",
-   "parent": "39de16ff",
+   "id": "298d0d57",
+   "parent": "07159bb1",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 3.8,
+   "start_ms": 4.6,
    "input": {
     "restaurant": "Casa de la Condesa",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.9
+  },
+  {
+   "id": "98149bc2",
+   "parent": "298d0d57",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 4.7,
+   "input": {
+    "query": "\"Casa de la Condesa\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.4
+  },
+  {
+   "id": "9782b028",
+   "parent": "07159bb1",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 4.9,
+   "input": {
+    "restaurant": "Little Chihuahua",
+    "need": [
+     "hours"
+    ]
+   },
+   "status": "ok",
+   "output": {
+    "settled": [],
+    "fetches": 1
+   },
+   "latency_ms": 0.3
+  },
+  {
+   "id": "bf5a3ae8",
+   "parent": "9782b028",
+   "name": "web.search",
+   "kind": "tool",
+   "start_ms": 5.0,
+   "input": {
+    "query": "\"Little Chihuahua\" San Francisco hours"
+   },
+   "status": "ok",
+   "output": [],
+   "latency_ms": 0.0
+  },
+  {
+   "id": "396a2b05",
+   "parent": "9782b028",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.1,
+   "input": {
+    "url": "https://www.thelittlechihuahua.com/location/mission"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.1
+  },
+  {
+   "id": "1a035594",
+   "parent": "298d0d57",
+   "name": "web.fetch",
+   "kind": "tool",
+   "start_ms": 5.1,
+   "input": {
+    "url": "https://www.casadelacondesa.com"
+   },
+   "status": "ok",
+   "output": "no page",
+   "latency_ms": 0.4
+  },
+  {
+   "id": "0237e945",
+   "parent": "07159bb1",
+   "name": "web_researcher",
+   "kind": "agent",
+   "start_ms": 5.4,
+   "input": {
+    "restaurant": "Lol\u00f3",
     "need": [
      "hours"
     ]
@@ -449,101 +539,11 @@
    "latency_ms": 0.5
   },
   {
-   "id": "b45f4803",
-   "parent": "4de4cd52",
+   "id": "75bf165c",
+   "parent": "0237e945",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 3.9,
-   "input": {
-    "query": "\"Casa de la Condesa\" San Francisco hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.3
-  },
-  {
-   "id": "de212dc9",
-   "parent": "39de16ff",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 4.1,
-   "input": {
-    "restaurant": "Little Chihuahua",
-    "need": [
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.4
-  },
-  {
-   "id": "d0189b4c",
-   "parent": "de212dc9",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 4.1,
-   "input": {
-    "query": "\"Little Chihuahua\" San Francisco hours"
-   },
-   "status": "ok",
-   "output": [],
-   "latency_ms": 0.0
-  },
-  {
-   "id": "37e35728",
-   "parent": "de212dc9",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 4.2,
-   "input": {
-    "url": "https://www.thelittlechihuahua.com/location/mission"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.3
-  },
-  {
-   "id": "07868a21",
-   "parent": "4de4cd52",
-   "name": "web.fetch",
-   "kind": "tool",
-   "start_ms": 4.3,
-   "input": {
-    "url": "https://www.casadelacondesa.com"
-   },
-   "status": "ok",
-   "output": "no page",
-   "latency_ms": 0.1
-  },
-  {
-   "id": "8206c8d4",
-   "parent": "39de16ff",
-   "name": "web_researcher",
-   "kind": "agent",
-   "start_ms": 4.5,
-   "input": {
-    "restaurant": "Lol\u00f3",
-    "need": [
-     "hours"
-    ]
-   },
-   "status": "ok",
-   "output": {
-    "settled": [],
-    "fetches": 1
-   },
-   "latency_ms": 0.1
-  },
-  {
-   "id": "11fab786",
-   "parent": "8206c8d4",
-   "name": "web.search",
-   "kind": "tool",
-   "start_ms": 4.6,
+   "start_ms": 5.4,
    "input": {
     "query": "\"Lol\u00f3\" San Francisco hours"
    },
@@ -552,24 +552,24 @@
    "latency_ms": 0.0
   },
   {
-   "id": "02d129e1",
-   "parent": "8206c8d4",
+   "id": "7d088199",
+   "parent": "0237e945",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.6,
+   "start_ms": 5.5,
    "input": {
     "url": "https://www.lolosf.com/"
    },
    "status": "ok",
    "output": "no page",
-   "latency_ms": 0.0
+   "latency_ms": 0.4
   },
   {
-   "id": "3af5064d",
-   "parent": "39de16ff",
+   "id": "cb938c33",
+   "parent": "07159bb1",
    "name": "web_researcher",
    "kind": "agent",
-   "start_ms": 4.7,
+   "start_ms": 5.6,
    "input": {
     "restaurant": "Pancho Villa",
     "need": [
@@ -581,27 +581,27 @@
     "settled": [],
     "fetches": 1
    },
-   "latency_ms": 0.1
+   "latency_ms": 0.2
   },
   {
-   "id": "ac608500",
-   "parent": "3af5064d",
+   "id": "0cc16f5d",
+   "parent": "cb938c33",
    "name": "web.search",
    "kind": "tool",
-   "start_ms": 4.7,
+   "start_ms": 5.6,
    "input": {
     "query": "\"Pancho Villa\" San Francisco hours"
    },
    "status": "ok",
    "output": [],
-   "latency_ms": 0.0
+   "latency_ms": 0.1
   },
   {
-   "id": "759f051d",
-   "parent": "3af5064d",
+   "id": "4db896df",
+   "parent": "cb938c33",
    "name": "web.fetch",
    "kind": "tool",
-   "start_ms": 4.7,
+   "start_ms": 5.7,
    "input": {
     "url": "https://sfpanchovilla.com/"
    },
@@ -610,11 +610,11 @@
    "latency_ms": 0.0
   },
   {
-   "id": "1250440f",
-   "parent": "39de16ff",
+   "id": "98514154",
+   "parent": "07159bb1",
    "name": "selector",
    "kind": "step",
-   "start_ms": 5.0,
+   "start_ms": 6.1,
    "input": {
     "ranked": [
      "La Taqueria",
@@ -639,11 +639,11 @@
    "latency_ms": 0.1
   },
   {
-   "id": "7edfbf9b",
-   "parent": "39de16ff",
+   "id": "862920bb",
+   "parent": "07159bb1",
    "name": "writer",
    "kind": "agent",
-   "start_ms": 5.1,
+   "start_ms": 6.2,
    "input": {
     "group": {
      "size": 4,
@@ -751,14 +751,14 @@
     "source": "template",
     "message": "For 4 in Mission on Sat Dec 12 at 7:00 PM, my first choice is La Taqueria (Mission): in Mission; matches cuisine; open at that time per listed hours.\nBackup: Casa de la Condesa (Mission): in Mission; matches cuisine.\nBackup: Little Chihuahua (Mission): in Mission; matches cuisine.\nFor La Taqueria I couldn't confirm peanut allergy handling. Call +1 415-285-7117 before you go.\nI couldn't confirm peanut allergy handling, hours that day for either, so call ahead: Casa de la Condesa +1 415-829-3300; Little Chihuahua +1 415-355-9144."
    },
-   "latency_ms": 11.4
+   "latency_ms": 12.6
   },
   {
-   "id": "c132b4e7",
-   "parent": "7edfbf9b",
+   "id": "5a5c19b1",
+   "parent": "862920bb",
    "name": "llm.write",
    "kind": "model",
-   "start_ms": 5.2,
+   "start_ms": 6.3,
    "input": {
     "user": "Write the message for this group from this JSON. Use the phone numbers exactly as given.\n{\n \"group\": {\n  \"size\": 4,\n  \"neighborhood\": \"Mission\",\n  \"date\": \"2026-12-12\",\n  \"time\": \"19:00\",\n  \"holiday\": null,\n  \"diets\": [],\n  \"allergies\": [\n   \"peanut\"\n  ],\n  \"budget\": \"any\"\n },\n \"picks\": [\n  {\n   \"name\": \"La Taqueria\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-285-7117\",\n   \"website\": \"https://lataqueriasf.com/\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\",\n    \"open at that time per listed hours\"\n   ],\n   \"checks\": {\n    \"allergy:peanut\": {\n     \"status\": \"unknown\",\n     \"detail\": \"peanut allergy handling is not in any listing; needs a call\"\n    },\n    \"hours\": {\n     \"status\": \"confirmed_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'Mo-Tu off; We-Sa 11:00-20:45; Su 11:00-19:45'\"\n    }\n   },\n   \"not_confirmed\": [\n    \"peanut allergy handling\"\n   ]\n  },\n  {\n   \"name\": \"Casa de la Condesa\",\n   \"neighborhood\": \"Mission\",\n   \"cuisines\": [\n    \"mexican\"\n   ],\n   \"phone\": \"+1 415-829-3300\",\n   \"website\": \"https://www.casadelacondesa.com\",\n   \"why\": [\n    \"in Mission\",\n    \"matches cuisine\"\n   ],\n   \"checks\": {\n    \"allergy:peanut\": {\n     \"status\": \"unknown\",\n     \"detail\": \"peanut allergy handling is not in any listing; needs a call\"\n    },\n    \"hours\": {\n     \"status\": \"stale_kb\",\n     \"detail\": \"open Sat Dec 12, 7:00 PM per listed hours 'We-Mo 11:00-20:00' (last checked 2025-12-21); web check found nothing\"\n "
    },
@@ -770,8 +770,8 @@
   }
  ],
  "meta": {
-  "trace_id": "8879a6cb9826",
-  "latency_ms": 17,
+  "trace_id": "67cdc5934b03",
+  "latency_ms": 19,
   "web_mode": "replay",
   "web_calls": 8,
   "models_used": [],

@@ -40,8 +40,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "09ed641cc36b",
-    "latency_ms": 33,
+    "trace_id": "ee0ef2a56f6e",
+    "latency_ms": 34,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -82,8 +82,8 @@
    "message_source": "template",
    "web_used": false,
    "meta": {
-    "trace_id": "b17f2b790204",
-    "latency_ms": 13,
+    "trace_id": "822b501a51f4",
+    "latency_ms": 15,
     "web_mode": "replay",
     "web_calls": 0,
     "models_used": [],
@@ -124,8 +124,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "f65bd07fe49d",
-    "latency_ms": 19,
+    "trace_id": "2a01572a0c00",
+    "latency_ms": 21,
     "web_mode": "replay",
     "web_calls": 9,
     "models_used": [],
@@ -172,8 +172,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "387692be11f3",
-    "latency_ms": 20,
+    "trace_id": "dbaec5652ee4",
+    "latency_ms": 23,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -188,7 +188,7 @@
    "regression": false,
    "pass": true,
    "failed": [],
-   "n_checks": 26,
+   "n_checks": 24,
    "hard_rule_failures": [],
    "picks": [
     {
@@ -198,28 +198,26 @@
      "caveats": []
     },
     {
-     "id": "w253224305",
-     "name": "1428 Haight",
-     "source": "kb",
-     "caveats": [
-      "hours that day: open Sat Dec 12, 7:00 PM per listed hours 'Mo-Th 08:00-15:00; Fr-Su 08:00-21:00' (last checked 2026-01-15); web check found nothing"
-     ]
-    },
-    {
      "id": "n4030526512",
      "name": "Otra",
      "source": "kb",
      "caveats": []
+    },
+    {
+     "id": "n4624481516",
+     "name": "Shizen",
+     "source": "kb",
+     "caveats": []
     }
    ],
-   "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.\nBackup: 1428 Haight (Haight-Ashbury): nearby in Haight-Ashbury; matches cuisine.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nFor 1428 Haight I couldn't confirm hours that day. Call +1 415-864-8484 before you go.",
+   "message": "For 4 in Lower Haight on Sat Dec 12 at 7:00 PM, my first choice is Brenda's Meat & Three (NoPa): nearby in NoPa; matches cuisine; vegetarian listed.\nBackup: Otra (Lower Haight): in Lower Haight; vegetarian listed.\nBackup: Shizen (Lower Haight): in Lower Haight; vegetarian listed.",
    "message_source": "template",
-   "web_used": true,
+   "web_used": false,
    "meta": {
-    "trace_id": "e6ba090e414e",
-    "latency_ms": 16,
+    "trace_id": "92293a679b6e",
+    "latency_ms": 18,
     "web_mode": "replay",
-    "web_calls": 2,
+    "web_calls": 0,
     "models_used": [],
     "llm_enabled": false,
     "cost_usd": 0,
@@ -258,8 +256,8 @@
    "message_source": "template",
    "web_used": false,
    "meta": {
-    "trace_id": "be675b7f291e",
-    "latency_ms": 12,
+    "trace_id": "3b27a66a7c13",
+    "latency_ms": 15,
     "web_mode": "replay",
     "web_calls": 0,
     "models_used": [],
@@ -308,8 +306,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "501ba8025046",
-    "latency_ms": 21,
+    "trace_id": "c727af207ee8",
+    "latency_ms": 23,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -357,8 +355,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "0eaa8bafd5b4",
-    "latency_ms": 22,
+    "trace_id": "db5106491ebd",
+    "latency_ms": 24,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -407,8 +405,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "9eaf0dcc0390",
-    "latency_ms": 39,
+    "trace_id": "b5e238608784",
+    "latency_ms": 46,
     "web_mode": "replay",
     "web_calls": 10,
     "models_used": [],
@@ -457,8 +455,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "8879a6cb9826",
-    "latency_ms": 17,
+    "trace_id": "67cdc5934b03",
+    "latency_ms": 19,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -505,8 +503,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "7f5ca9e0b2d0",
-    "latency_ms": 20,
+    "trace_id": "7f87deb77deb",
+    "latency_ms": 22,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -553,8 +551,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "f8b89e4cafd9",
-    "latency_ms": 46,
+    "trace_id": "1ea5f33a3917",
+    "latency_ms": 49,
     "web_mode": "replay",
     "web_calls": 9,
     "models_used": [],
@@ -609,8 +607,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "c95c31ae5702",
-    "latency_ms": 40,
+    "trace_id": "d28044a6ba8c",
+    "latency_ms": 46,
     "web_mode": "replay",
     "web_calls": 11,
     "models_used": [],
@@ -655,8 +653,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "3948511b2f03",
-    "latency_ms": 20,
+    "trace_id": "0df1afd8209e",
+    "latency_ms": 22,
     "web_mode": "replay",
     "web_calls": 9,
     "models_used": [],
@@ -703,8 +701,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "bf8647a6179b",
-    "latency_ms": 15,
+    "trace_id": "926bbcdbe3d4",
+    "latency_ms": 17,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -731,15 +729,6 @@
      ]
     },
     {
-     "id": "w253224305",
-     "name": "1428 Haight",
-     "source": "kb",
-     "caveats": [
-      "halal options: no halal information; web check found nothing",
-      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
-     ]
-    },
-    {
      "id": "n6815068616",
      "name": "Bizza",
      "source": "kb",
@@ -747,14 +736,23 @@
       "halal options: no halal information; web check found nothing",
       "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
      ]
+    },
+    {
+     "id": "n1932984609",
+     "name": "Cha Cha Cha",
+     "source": "kb",
+     "caveats": [
+      "halal options: no halal information; web check found nothing",
+      "hours that day: regular hours say open, but Christmas Day hours are not listed; web check found nothing"
+     ]
     }
    ],
-   "message": "For 4 in Haight-Ashbury on Fri Dec 25 at 6:00 PM (Christmas Day), my first choice is Mashaallah (SoMa): further out in SoMa (about 4 km away); halal listed; halal options confirmed (listing).\nBackup: 1428 Haight (Haight-Ashbury): in Haight-Ashbury.\nBackup: Bizza (Haight-Ashbury): in Haight-Ashbury.\nI looked beyond Haight-Ashbury because my data is thin there.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.\nI couldn't confirm halal options, hours that day for either, so call ahead: 1428 Haight +1 415-864-8484; Bizza +1 415-814-2580.",
+   "message": "For 4 in Haight-Ashbury on Fri Dec 25 at 6:00 PM (Christmas Day), my first choice is Mashaallah (SoMa): further out in SoMa (about 4 km away); halal listed; halal options confirmed (listing).\nBackup: Bizza (Haight-Ashbury): in Haight-Ashbury.\nBackup: Cha Cha Cha (Haight-Ashbury): in Haight-Ashbury.\nI looked beyond Haight-Ashbury because my data is thin there.\nFor Mashaallah I couldn't confirm hours that day. Call +1 510-685-5254 before you go.\nI couldn't confirm halal options, hours that day for either, so call ahead: Bizza +1 415-814-2580; Cha Cha Cha +1 415-386-7670.",
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "3ee0c3bcc523",
-    "latency_ms": 37,
+    "trace_id": "18258bf06658",
+    "latency_ms": 43,
     "web_mode": "replay",
     "web_calls": 9,
     "models_used": [],
@@ -798,8 +796,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "43c6da893e57",
-    "latency_ms": 20,
+    "trace_id": "122234232458",
+    "latency_ms": 23,
     "web_mode": "replay",
     "web_calls": 4,
     "models_used": [],
@@ -844,8 +842,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "534883b83698",
-    "latency_ms": 19,
+    "trace_id": "56ecc8de416e",
+    "latency_ms": 22,
     "web_mode": "replay",
     "web_calls": 9,
     "models_used": [],
@@ -888,8 +886,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "730df3321214",
-    "latency_ms": 33,
+    "trace_id": "d9e7c0b1d6f4",
+    "latency_ms": 37,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -936,8 +934,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "3166e867c39e",
-    "latency_ms": 17,
+    "trace_id": "8d837c397e27",
+    "latency_ms": 20,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -990,8 +988,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "8eec8c6a591d",
-    "latency_ms": 18,
+    "trace_id": "e62a275bbf60",
+    "latency_ms": 22,
     "web_mode": "replay",
     "web_calls": 12,
     "models_used": [],
@@ -1013,8 +1011,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "955362c88c52",
-    "latency_ms": 13,
+    "trace_id": "2b6fea75929c",
+    "latency_ms": 15,
     "web_mode": "replay",
     "web_calls": 9,
     "models_used": [],
@@ -1059,8 +1057,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "3e2cfcc23e4c",
-    "latency_ms": 36,
+    "trace_id": "df1746d5e1e5",
+    "latency_ms": 43,
     "web_mode": "replay",
     "web_calls": 11,
     "models_used": [],
@@ -1101,8 +1099,8 @@
    "message_source": "template",
    "web_used": false,
    "meta": {
-    "trace_id": "622db433c3fb",
-    "latency_ms": 14,
+    "trace_id": "9cc71d4007ba",
+    "latency_ms": 16,
     "web_mode": "replay",
     "web_calls": 0,
     "models_used": [],
@@ -1157,8 +1155,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "6719f82b0c23",
-    "latency_ms": 38,
+    "trace_id": "a5eec53e6049",
+    "latency_ms": 44,
     "web_mode": "live",
     "web_calls": 11,
     "models_used": [],
@@ -1203,8 +1201,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "3e068b33723b",
-    "latency_ms": 15,
+    "trace_id": "a807daf0950f",
+    "latency_ms": 17,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -1252,8 +1250,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "a1819153ecb1",
-    "latency_ms": 21,
+    "trace_id": "79658a5d3c01",
+    "latency_ms": 24,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],
@@ -1300,8 +1298,8 @@
    "message_source": "template",
    "web_used": true,
    "meta": {
-    "trace_id": "829ccd052605",
-    "latency_ms": 16,
+    "trace_id": "0255d9618ab1",
+    "latency_ms": 18,
     "web_mode": "replay",
     "web_calls": 8,
     "models_used": [],

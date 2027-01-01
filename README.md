@@ -102,3 +102,7 @@ NOTES.md             design choices and trade-offs
 ```
 
 Restaurant data © OpenStreetMap contributors, ODbL.
+
+## License
+
+Code is All Rights Reserved, see [LICENSE](LICENSE). The OpenStreetMap data stays under ODbL.

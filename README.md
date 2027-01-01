@@ -6,6 +6,8 @@ A multi-agent planner for group dinners in San Francisco. You tell it where, whe
 
 ![Planner result for 8 people, halal and gluten-free, Bayview, Christmas night](docs/screenshot.png)
 
+![Workflow: Enter the group requirements. Compare venues against cited sources. Review the plan and items to confirm by phone](demo-workflow.gif)
+
 ## Why I built it this way
 
 A wrong restaurant suggestion for a big group is expensive: eight people show up and the place is closed, or there's nothing the celiac friend can eat. So I wanted every claim to be checkable.
